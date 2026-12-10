@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8"><title>D9 harness</title>
+<script src="../live-mirror/d9core.js"></script><script src="../live-mirror/studio-render.js"></script>
+<script>
+// Drives the UNCHANGED live engine (d9core.js + studio-render.js, v2.2.0) exactly as studio.js does.
+window.H = {
+  async init() {
+    const get = u => fetch('../live-mirror/' + u).then(r => r.json());
+    const [w, m] = await Promise.all([get('layers.json'), get('layers-man.json')]);
+    w.character = 'woman';
+    Object.keys(m.expressions || {}).forEach(e => { for (const cat in m.expressions[e]) (m.parts[cat] = m.parts[cat] || []).push({id: 'expr-' + e, L: m.expressions[e][cat], expr: true}); });
+    this.MS = {woman: w, man: m};
+    D9Render.init(this.MS, '../live-mirror/');
+    return {woman: w, man: m};
+  },
+  async png(state, crop, size) {
+    const img = await D9Render.render(state);
+    const c = document.createElement('canvas'); c.width = c.height = 512; c.getContext('2d').putImageData(img, 0, 0);
+    let out = c;
+    if (crop) { out = document.createElement('canvas'); out.width = out.height = size; const x = out.getContext('2d'); x.imageSmoothingEnabled = true; x.imageSmoothingQuality = 'high'; x.drawImage(c, crop[0], crop[1], crop[2], crop[3], 0, 0, size, size); }
+    return out.toDataURL('image/png');
+  }
+};
+</script>
