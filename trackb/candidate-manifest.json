@@ -1,0 +1,127 @@
+{
+ "version": 2,
+ "canvas": 1254,
+ "status": "CANDIDATE",
+ "source": "Grok Track B pilot 2026-12-10",
+ "assets": [
+  {
+   "id": "gk_shoulder_twists",
+   "L": "man-hair-shoulder_twists",
+   "status": "CANDIDATE",
+   "source": "grok-trackb",
+   "pivot": "#181310",
+   "B": "man-hair-shoulder_twists-back",
+   "category": "hair",
+   "character": "man"
+  },
+  {
+   "id": "gk_chin_strap",
+   "L": "man-facial_hair-chin_strap",
+   "status": "CANDIDATE",
+   "source": "grok-trackb",
+   "category": "facial_hair",
+   "character": "man"
+  },
+  {
+   "id": "gk_durag",
+   "L": "man-headwear-durag",
+   "status": "CANDIDATE",
+   "source": "grok-trackb",
+   "S": "man-headwear-durag-sup",
+   "category": "headwear",
+   "character": "man"
+  },
+  {
+   "id": "gk_shades",
+   "L": "man-glasses-shades",
+   "status": "CANDIDATE",
+   "source": "grok-trackb",
+   "category": "glasses",
+   "character": "man"
+  },
+  {
+   "id": "gk_high_puff",
+   "L": "woman-hair-high_puff",
+   "status": "CANDIDATE",
+   "source": "grok-trackb",
+   "pivot": "#110e0c",
+   "category": "hair",
+   "character": "woman"
+  },
+  {
+   "id": "gk_knotless_braids",
+   "L": "woman-hair-knotless_braids",
+   "status": "CANDIDATE",
+   "source": "grok-trackb",
+   "pivot": "#181411",
+   "B": "woman-hair-knotless_braids-back",
+   "category": "hair",
+   "character": "woman"
+  },
+  {
+   "id": "gk_headwrap",
+   "L": "woman-headwear-headwrap",
+   "status": "CANDIDATE",
+   "source": "grok-trackb",
+   "S": "woman-headwear-headwrap-sup",
+   "category": "headwear",
+   "character": "woman"
+  },
+  {
+   "id": "gk_shades_cateye",
+   "L": "woman-glasses-shades_cateye",
+   "status": "CANDIDATE",
+   "source": "grok-trackb",
+   "category": "glasses",
+   "character": "woman"
+  },
+  {
+   "id": "gk_turtleneck",
+   "L": "woman-outfit-turtleneck",
+   "status": "CANDIDATE",
+   "source": "grok-trackb",
+   "category": "outfit",
+   "character": "woman"
+  },
+  {
+   "id": "gk_gold_hoops",
+   "L": "woman-earrings-gold_hoops",
+   "status": "CANDIDATE",
+   "source": "grok-trackb",
+   "category": "earrings",
+   "character": "woman"
+  },
+  {
+   "id": "gk_big_smile",
+   "layers": {
+    "eyes": "woman-expression-big_smile-eyes",
+    "lips": "woman-expression-big_smile-lips"
+   },
+   "status": "CANDIDATE",
+   "category": "expression",
+   "character": "woman"
+  },
+  {
+   "id": "gk_gold_rope",
+   "L": "man-necklaces-gold_rope",
+   "status": "CANDIDATE",
+   "source": "grok-trackb",
+   "category": "necklaces",
+   "character": "man"
+  },
+  {
+   "id": "gk_thumbs_up",
+   "category": "hand",
+   "status": "CANDIDATE",
+   "layers": [
+    "hand-gk_thumbs_up-t0",
+    "hand-gk_thumbs_up-t1",
+    "hand-gk_thumbs_up-t2",
+    "hand-gk_thumbs_up-t3",
+    "hand-gk_thumbs_up-t4",
+    "hand-gk_thumbs_up-t5",
+    "hand-gk_thumbs_up-t6"
+   ]
+  }
+ ]
+}

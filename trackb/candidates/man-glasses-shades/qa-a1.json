@@ -1,0 +1,52 @@
+{
+ "id": "man-glasses-shades",
+ "attempt": 1,
+ "raw": "trackb/raw/man-glasses-shades-a1.jpg",
+ "registration": {
+  "matches": 110,
+  "inliers": 94,
+  "scale": 0.9989,
+  "rot_deg": -0.002,
+  "tx": 0.74,
+  "ty": 1.19,
+  "resid_px_median": 0.476
+ },
+ "issues": [],
+ "notes": [
+  "some drift outside zone (4092 px vs 33722); outside pixels are discarded"
+ ],
+ "purity": {
+  "changed_in_zone": 33722,
+  "changed_outside_zone": 4092,
+  "ratio_out_in": 0.121
+ },
+ "components_dropped_small": 2,
+ "layers": [
+  {
+   "name": "man-glasses-shades",
+   "size": [
+    512,
+    512
+   ],
+   "alpha_px": 6306,
+   "opaque_px": 5215,
+   "bbox": [
+    179,
+    181,
+    336,
+    237
+   ],
+   "border_touch": false,
+   "white_left_px": 0,
+   "components": 1
+  }
+ ],
+ "files": {
+  "main": [
+   "/workspace/d9/sandbox/studio/L/man-glasses-shades-c.png",
+   "/workspace/d9/sandbox/studio/L/man-glasses-shades-m.png"
+  ]
+ },
+ "seconds": 1.6,
+ "auto_pass": true
+}

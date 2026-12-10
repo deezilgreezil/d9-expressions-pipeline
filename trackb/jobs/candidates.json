@@ -1,0 +1,969 @@
+[
+{
+"file": "man-hair-shoulder_twists__solo__t0.png",
+"state": {
+"ch": "man",
+"tone": null,
+"sel": {
+"hair": "gk_shoulder_twists"
+}
+}
+},
+{
+"file": "man-hair-shoulder_twists__solo__t2.png",
+"state": {
+"ch": "man",
+"tone": "2",
+"sel": {
+"hair": "gk_shoulder_twists"
+}
+}
+},
+{
+"file": "man-hair-shoulder_twists__solo__t6.png",
+"state": {
+"ch": "man",
+"tone": "6",
+"sel": {
+"hair": "gk_shoulder_twists"
+}
+}
+},
+{
+"file": "man-hair-shoulder_twists__combo0.png",
+"state": {
+"ch": "man",
+"tone": "1",
+"sel": {
+"hair": "gk_shoulder_twists",
+"brows": "brows_soft",
+"eyes": "eyes_round",
+"noses": "nose_wide",
+"lips": "lips_full",
+"outfit": "blazer",
+"earrings": "drop"
+},
+"hairColor": "auburn",
+"outfitColor": "#3f7a4a"
+}
+},
+{
+"file": "man-hair-shoulder_twists__combo1.png",
+"state": {
+"ch": "man",
+"tone": "4",
+"sel": {
+"hair": "gk_shoulder_twists",
+"brows": "brows_dense",
+"eyes": "eyes_down",
+"noses": "nose_narrow",
+"lips": "pilot-lips"
+},
+"hairColor": "platinum"
+}
+},
+{
+"file": "man-hair-shoulder_twists__combo2.png",
+"state": {
+"ch": "man",
+"tone": "3",
+"sel": {
+"hair": "gk_shoulder_twists",
+"brows": "brows_arched",
+"eyes": "pilot-eyes",
+"noses": "nose_button",
+"lips": "lips_cupid",
+"outfit": "crewneck",
+"earrings": "drop"
+}
+}
+},
+{
+"file": "man-facial_hair-chin_strap__solo__t0.png",
+"state": {
+"ch": "man",
+"tone": null,
+"sel": {
+"facial_hair": "gk_chin_strap"
+}
+}
+},
+{
+"file": "man-facial_hair-chin_strap__solo__t2.png",
+"state": {
+"ch": "man",
+"tone": "2",
+"sel": {
+"facial_hair": "gk_chin_strap"
+}
+}
+},
+{
+"file": "man-facial_hair-chin_strap__solo__t6.png",
+"state": {
+"ch": "man",
+"tone": "6",
+"sel": {
+"facial_hair": "gk_chin_strap"
+}
+}
+},
+{
+"file": "man-facial_hair-chin_strap__combo0.png",
+"state": {
+"ch": "man",
+"tone": "2",
+"sel": {
+"facial_hair": "gk_chin_strap",
+"hair": "buzz",
+"brows": "brows_dense",
+"eyes": "eyes_hooded",
+"noses": "nose_button",
+"lips": "lips_cupid",
+"earrings": "hoop"
+}
+}
+},
+{
+"file": "man-facial_hair-chin_strap__combo1.png",
+"state": {
+"ch": "man",
+"tone": "3",
+"sel": {
+"facial_hair": "gk_chin_strap",
+"hair": "buzz",
+"brows": "brows_soft",
+"eyes": "eyes_wide",
+"noses": "nose_up",
+"lips": "lips_cupid",
+"outfit": "hoodie",
+"earrings": "drop"
+},
+"outfitColor": "#c9a227"
+}
+},
+{
+"file": "man-facial_hair-chin_strap__combo2.png",
+"state": {
+"ch": "man",
+"tone": "4",
+"sel": {
+"facial_hair": "gk_chin_strap",
+"hair": "lineup",
+"brows": "pilot-brows",
+"eyes": "eyes_wide",
+"noses": "nose_up",
+"lips": "lips_cupid",
+"outfit": "hoodie"
+},
+"hairColor": "platinum"
+}
+},
+{
+"file": "man-headwear-durag__solo__t0.png",
+"state": {
+"ch": "man",
+"tone": null,
+"sel": {
+"headwear": "gk_durag"
+}
+}
+},
+{
+"file": "man-headwear-durag__solo__t2.png",
+"state": {
+"ch": "man",
+"tone": "2",
+"sel": {
+"headwear": "gk_durag"
+}
+}
+},
+{
+"file": "man-headwear-durag__solo__t6.png",
+"state": {
+"ch": "man",
+"tone": "6",
+"sel": {
+"headwear": "gk_durag"
+}
+}
+},
+{
+"file": "man-headwear-durag__combo0.png",
+"state": {
+"ch": "man",
+"tone": "3",
+"sel": {
+"headwear": "gk_durag",
+"hair": "short_twists",
+"brows": "pilot-brows",
+"eyes": "eyes_hooded",
+"noses": "nose_button",
+"lips": "lips_wide",
+"earrings": "pearl"
+},
+"hairColor": "gray"
+}
+},
+{
+"file": "man-headwear-durag__combo1.png",
+"state": {
+"ch": "man",
+"tone": "3",
+"sel": {
+"headwear": "gk_durag",
+"hair": "short_twists",
+"brows": "brows_dense",
+"eyes": "eyes_hooded",
+"noses": "nose_sharp",
+"lips": "lips_thin",
+"outfit": "blazer",
+"earrings": "drop",
+"facial_hair": "mustache"
+},
+"outfitColor": "#2f5d8a"
+}
+},
+{
+"file": "man-headwear-durag__combo2.png",
+"state": {
+"ch": "man",
+"tone": "1",
+"sel": {
+"headwear": "gk_durag",
+"hair": "buzz",
+"brows": "brows_dense",
+"eyes": "eyes_down",
+"noses": "pilot-nose",
+"lips": "pilot-lips",
+"outfit": "cardigan",
+"earrings": "diamond"
+},
+"hairColor": "black"
+}
+},
+{
+"file": "man-glasses-shades__solo__t0.png",
+"state": {
+"ch": "man",
+"tone": null,
+"sel": {
+"glasses": "gk_shades"
+}
+}
+},
+{
+"file": "man-glasses-shades__solo__t2.png",
+"state": {
+"ch": "man",
+"tone": "2",
+"sel": {
+"glasses": "gk_shades"
+}
+}
+},
+{
+"file": "man-glasses-shades__solo__t6.png",
+"state": {
+"ch": "man",
+"tone": "6",
+"sel": {
+"glasses": "gk_shades"
+}
+}
+},
+{
+"file": "man-glasses-shades__combo0.png",
+"state": {
+"ch": "man",
+"tone": "6",
+"sel": {
+"glasses": "gk_shades",
+"hair": "long_locs",
+"brows": "pilot-brows",
+"eyes": "eyes_hooded",
+"noses": "nose_button",
+"lips": "pilot-lips",
+"outfit": "cardigan",
+"earrings": "hoop"
+},
+"hairColor": "espresso",
+"outfitColor": "#2f5d8a"
+}
+},
+{
+"file": "man-glasses-shades__combo1.png",
+"state": {
+"ch": "man",
+"tone": "2",
+"sel": {
+"glasses": "gk_shades",
+"hair": "long_locs",
+"brows": "brows_arched",
+"eyes": "pilot-eyes",
+"noses": "nose_wide",
+"lips": "pilot-lips",
+"outfit": "crewneck",
+"earrings": "drop",
+"facial_hair": "goatee"
+},
+"hairColor": "espresso"
+}
+},
+{
+"file": "man-glasses-shades__combo2.png",
+"state": {
+"ch": "man",
+"tone": "1",
+"sel": {
+"glasses": "gk_shades",
+"hair": "fade_waves",
+"brows": "pilot-brows",
+"eyes": "eyes_down",
+"noses": "nose_narrow",
+"lips": "lips_full",
+"outfit": "hoodie",
+"earrings": "stud",
+"facial_hair": "stubble"
+},
+"outfitColor": "#c9a227"
+}
+},
+{
+"file": "woman-hair-high_puff__solo__t0.png",
+"state": {
+"ch": "woman",
+"tone": null,
+"sel": {
+"hair": "gk_high_puff"
+}
+}
+},
+{
+"file": "woman-hair-high_puff__solo__t2.png",
+"state": {
+"ch": "woman",
+"tone": "2",
+"sel": {
+"hair": "gk_high_puff"
+}
+}
+},
+{
+"file": "woman-hair-high_puff__solo__t6.png",
+"state": {
+"ch": "woman",
+"tone": "6",
+"sel": {
+"hair": "gk_high_puff"
+}
+}
+},
+{
+"file": "woman-hair-high_puff__combo0.png",
+"state": {
+"ch": "woman",
+"tone": "2",
+"sel": {
+"hair": "gk_high_puff",
+"brows": "brows_angular",
+"eyes": "pilot-eyes",
+"noses": "nose_button",
+"lips": "lips_cupid"
+}
+}
+},
+{
+"file": "woman-hair-high_puff__combo1.png",
+"state": {
+"ch": "woman",
+"tone": "5",
+"sel": {
+"hair": "gk_high_puff",
+"brows": "brows_soft",
+"eyes": "pilot-eyes",
+"noses": "nose_narrow",
+"lips": "pilot-lips",
+"outfit": "cardigan"
+},
+"hairColor": "honey",
+"outfitColor": "#2f5d8a"
+}
+},
+{
+"file": "woman-hair-high_puff__combo2.png",
+"state": {
+"ch": "woman",
+"tone": "6",
+"sel": {
+"hair": "gk_high_puff",
+"brows": "brows_flat",
+"eyes": "pilot-eyes",
+"noses": "nose_broad",
+"lips": "lips_cupid",
+"earrings": "earrings_creole"
+},
+"hairColor": "gray"
+}
+},
+{
+"file": "woman-hair-knotless_braids__solo__t0.png",
+"state": {
+"ch": "woman",
+"tone": null,
+"sel": {
+"hair": "gk_knotless_braids"
+}
+}
+},
+{
+"file": "woman-hair-knotless_braids__solo__t2.png",
+"state": {
+"ch": "woman",
+"tone": "2",
+"sel": {
+"hair": "gk_knotless_braids"
+}
+}
+},
+{
+"file": "woman-hair-knotless_braids__solo__t6.png",
+"state": {
+"ch": "woman",
+"tone": "6",
+"sel": {
+"hair": "gk_knotless_braids"
+}
+}
+},
+{
+"file": "woman-hair-knotless_braids__combo0.png",
+"state": {
+"ch": "woman",
+"tone": "4",
+"sel": {
+"hair": "gk_knotless_braids",
+"brows": "brows_angular",
+"eyes": "pilot-eyes",
+"noses": "nose_narrow",
+"lips": "lips_thin",
+"outfit": "cardigan"
+}
+}
+},
+{
+"file": "woman-hair-knotless_braids__combo1.png",
+"state": {
+"ch": "woman",
+"tone": "3",
+"sel": {
+"hair": "gk_knotless_braids",
+"brows": "pilot-brows",
+"eyes": "pilot-eyes",
+"noses": "nose_upturned",
+"lips": "lips_thin",
+"outfit": "varsity"
+},
+"hairColor": "copper"
+}
+},
+{
+"file": "woman-hair-knotless_braids__combo2.png",
+"state": {
+"ch": "woman",
+"tone": "4",
+"sel": {
+"hair": "gk_knotless_braids",
+"brows": "brows_soft",
+"eyes": "pilot-eyes",
+"noses": "nose_narrow",
+"lips": "lips_thin",
+"outfit": "crewneck",
+"earrings": "earrings"
+},
+"outfitColor": "#2f5d8a"
+}
+},
+{
+"file": "woman-headwear-headwrap__solo__t0.png",
+"state": {
+"ch": "woman",
+"tone": null,
+"sel": {
+"headwear": "gk_headwrap"
+}
+}
+},
+{
+"file": "woman-headwear-headwrap__solo__t2.png",
+"state": {
+"ch": "woman",
+"tone": "2",
+"sel": {
+"headwear": "gk_headwrap"
+}
+}
+},
+{
+"file": "woman-headwear-headwrap__solo__t6.png",
+"state": {
+"ch": "woman",
+"tone": "6",
+"sel": {
+"headwear": "gk_headwrap"
+}
+}
+},
+{
+"file": "woman-headwear-headwrap__combo0.png",
+"state": {
+"ch": "woman",
+"tone": "5",
+"sel": {
+"headwear": "gk_headwrap",
+"hair": "side_part_bob",
+"brows": "brows_angular",
+"eyes": "pilot-eyes",
+"noses": "nose_narrow",
+"lips": "pilot-lips",
+"earrings": "earrings_drop"
+},
+"hairColor": "black"
+}
+},
+{
+"file": "woman-headwear-headwrap__combo1.png",
+"state": {
+"ch": "woman",
+"tone": "3",
+"sel": {
+"headwear": "gk_headwrap",
+"hair": "loc_updo",
+"brows": "pilot-brows",
+"eyes": "pilot-eyes",
+"noses": "nose_broad",
+"lips": "lips_cupid",
+"outfit": "crewneck"
+},
+"hairColor": "soft black",
+"outfitColor": "#3f7a4a"
+}
+},
+{
+"file": "woman-headwear-headwrap__combo2.png",
+"state": {
+"ch": "woman",
+"tone": "2",
+"sel": {
+"headwear": "gk_headwrap",
+"hair": "side_part_bob",
+"brows": "brows_feathered",
+"eyes": "pilot-eyes",
+"noses": "pilot-nose",
+"lips": "lips_thin"
+}
+}
+},
+{
+"file": "woman-glasses-shades_cateye__solo__t0.png",
+"state": {
+"ch": "woman",
+"tone": null,
+"sel": {
+"glasses": "gk_shades_cateye"
+}
+}
+},
+{
+"file": "woman-glasses-shades_cateye__solo__t2.png",
+"state": {
+"ch": "woman",
+"tone": "2",
+"sel": {
+"glasses": "gk_shades_cateye"
+}
+}
+},
+{
+"file": "woman-glasses-shades_cateye__solo__t6.png",
+"state": {
+"ch": "woman",
+"tone": "6",
+"sel": {
+"glasses": "gk_shades_cateye"
+}
+}
+},
+{
+"file": "woman-glasses-shades_cateye__combo0.png",
+"state": {
+"ch": "woman",
+"tone": "1",
+"sel": {
+"glasses": "gk_shades_cateye",
+"hair": "side_part_bob",
+"brows": "brows_flat",
+"eyes": "pilot-eyes",
+"noses": "nose_button",
+"lips": "pilot-lips",
+"earrings": "earrings_pearl"
+}
+}
+},
+{
+"file": "woman-glasses-shades_cateye__combo1.png",
+"state": {
+"ch": "woman",
+"tone": "5",
+"sel": {
+"glasses": "gk_shades_cateye",
+"hair": "loc_updo",
+"brows": "brows_straight",
+"eyes": "pilot-eyes",
+"noses": "nose_defined",
+"lips": "lips_lower_full",
+"outfit": "cardigan"
+},
+"hairColor": "salt and pepper",
+"outfitColor": "#3f7a4a"
+}
+},
+{
+"file": "woman-glasses-shades_cateye__combo2.png",
+"state": {
+"ch": "woman",
+"tone": "3",
+"sel": {
+"glasses": "gk_shades_cateye",
+"hair": "wash_and_go",
+"brows": "brows_flat",
+"eyes": "pilot-eyes",
+"noses": "pilot-nose",
+"lips": "lips_thin",
+"outfit": "hoodie"
+}
+}
+},
+{
+"file": "woman-outfit-turtleneck__solo__t0.png",
+"state": {
+"ch": "woman",
+"tone": null,
+"sel": {
+"outfit": "gk_turtleneck"
+}
+}
+},
+{
+"file": "woman-outfit-turtleneck__solo__t2.png",
+"state": {
+"ch": "woman",
+"tone": "2",
+"sel": {
+"outfit": "gk_turtleneck"
+}
+}
+},
+{
+"file": "woman-outfit-turtleneck__solo__t6.png",
+"state": {
+"ch": "woman",
+"tone": "6",
+"sel": {
+"outfit": "gk_turtleneck"
+}
+}
+},
+{
+"file": "woman-outfit-turtleneck__combo0.png",
+"state": {
+"ch": "woman",
+"tone": "3",
+"sel": {
+"outfit": "gk_turtleneck",
+"hair": "side_braid",
+"brows": "brows_flat",
+"eyes": "pilot-eyes",
+"noses": "pilot-nose",
+"lips": "lips_thin"
+},
+"hairColor": "soft black",
+"outfitColor": "#2f5d8a"
+}
+},
+{
+"file": "woman-outfit-turtleneck__combo1.png",
+"state": {
+"ch": "woman",
+"tone": "5",
+"sel": {
+"outfit": "gk_turtleneck",
+"hair": "side_braid",
+"brows": "pilot-brows",
+"eyes": "pilot-eyes",
+"noses": "nose_narrow",
+"lips": "lips_round"
+},
+"hairColor": "platinum"
+}
+},
+{
+"file": "woman-outfit-turtleneck__combo2.png",
+"state": {
+"ch": "woman",
+"tone": "4",
+"sel": {
+"outfit": "gk_turtleneck",
+"hair": "wash_and_go",
+"brows": "brows_angular",
+"eyes": "pilot-eyes",
+"noses": "nose_narrow",
+"lips": "lips_thin"
+},
+"outfitColor": "#2f5d8a"
+}
+},
+{
+"file": "woman-earrings-gold_hoops__solo__t0.png",
+"state": {
+"ch": "woman",
+"tone": null,
+"sel": {
+"earrings": "gk_gold_hoops"
+}
+}
+},
+{
+"file": "woman-earrings-gold_hoops__solo__t2.png",
+"state": {
+"ch": "woman",
+"tone": "2",
+"sel": {
+"earrings": "gk_gold_hoops"
+}
+}
+},
+{
+"file": "woman-earrings-gold_hoops__solo__t6.png",
+"state": {
+"ch": "woman",
+"tone": "6",
+"sel": {
+"earrings": "gk_gold_hoops"
+}
+}
+},
+{
+"file": "woman-earrings-gold_hoops__combo0.png",
+"state": {
+"ch": "woman",
+"tone": "6",
+"sel": {
+"earrings": "gk_gold_hoops",
+"hair": "loc_updo",
+"brows": "brows_soft",
+"eyes": "pilot-eyes",
+"noses": "nose_button",
+"lips": "pilot-lips"
+}
+}
+},
+{
+"file": "woman-earrings-gold_hoops__combo1.png",
+"state": {
+"ch": "woman",
+"tone": "6",
+"sel": {
+"earrings": "gk_gold_hoops",
+"hair": "side_part_bob",
+"brows": "brows_straight",
+"eyes": "pilot-eyes",
+"noses": "nose_upturned",
+"lips": "lips_cupid",
+"outfit": "crewneck"
+},
+"outfitColor": "#8a2f3c"
+}
+},
+{
+"file": "woman-earrings-gold_hoops__combo2.png",
+"state": {
+"ch": "woman",
+"tone": "1",
+"sel": {
+"earrings": "gk_gold_hoops",
+"hair": "wash_and_go",
+"brows": "brows_angular",
+"eyes": "pilot-eyes",
+"noses": "nose_defined",
+"lips": "lips_lower_full"
+},
+"hairColor": "platinum"
+}
+},
+{
+"file": "woman-expression-big_smile__solo__t0.png",
+"state": {
+"ch": "woman",
+"tone": null,
+"sel": {
+"eyes": "expr-gk_big_smile",
+"lips": "expr-gk_big_smile"
+}
+}
+},
+{
+"file": "woman-expression-big_smile__solo__t2.png",
+"state": {
+"ch": "woman",
+"tone": "2",
+"sel": {
+"eyes": "expr-gk_big_smile",
+"lips": "expr-gk_big_smile"
+}
+}
+},
+{
+"file": "woman-expression-big_smile__solo__t6.png",
+"state": {
+"ch": "woman",
+"tone": "6",
+"sel": {
+"eyes": "expr-gk_big_smile",
+"lips": "expr-gk_big_smile"
+}
+}
+},
+{
+"file": "woman-expression-big_smile__combo0.png",
+"state": {
+"ch": "woman",
+"tone": "2",
+"sel": {
+"eyes": "expr-gk_big_smile",
+"lips": "expr-gk_big_smile",
+"hair": "side_braid",
+"brows": "brows_flat",
+"noses": "nose_button",
+"outfit": "crewneck",
+"earrings": "earrings_pearl"
+},
+"hairColor": "blonde",
+"outfitColor": "#3f7a4a"
+}
+},
+{
+"file": "woman-expression-big_smile__combo1.png",
+"state": {
+"ch": "woman",
+"tone": "1",
+"sel": {
+"eyes": "expr-gk_big_smile",
+"lips": "expr-gk_big_smile",
+"hair": "side_braid",
+"brows": "pilot-brows",
+"noses": "nose_defined",
+"earrings": "earrings_diamond"
+},
+"hairColor": "dark brown"
+}
+},
+{
+"file": "woman-expression-big_smile__combo2.png",
+"state": {
+"ch": "woman",
+"tone": "5",
+"sel": {
+"eyes": "expr-gk_big_smile",
+"lips": "expr-gk_big_smile",
+"hair": "side_braid",
+"brows": "brows_soft",
+"noses": "nose_upturned",
+"outfit": "cardigan"
+}
+}
+},
+{
+"file": "man-necklaces-gold_rope__solo__t0.png",
+"state": {
+"ch": "man",
+"tone": null,
+"sel": {
+"necklaces": "gk_gold_rope"
+}
+}
+},
+{
+"file": "man-necklaces-gold_rope__solo__t2.png",
+"state": {
+"ch": "man",
+"tone": "2",
+"sel": {
+"necklaces": "gk_gold_rope"
+}
+}
+},
+{
+"file": "man-necklaces-gold_rope__solo__t6.png",
+"state": {
+"ch": "man",
+"tone": "6",
+"sel": {
+"necklaces": "gk_gold_rope"
+}
+}
+},
+{
+"file": "man-necklaces-gold_rope__combo0.png",
+"state": {
+"ch": "man",
+"tone": "4",
+"sel": {
+"necklaces": "gk_gold_rope",
+"hair": "lineup",
+"brows": "brows_angled",
+"eyes": "eyes_down",
+"noses": "nose_wide",
+"lips": "pilot-lips"
+},
+"hairColor": "black"
+}
+},
+{
+"file": "man-necklaces-gold_rope__combo1.png",
+"state": {
+"ch": "man",
+"tone": "6",
+"sel": {
+"necklaces": "gk_gold_rope",
+"hair": "taper",
+"brows": "brows_dense",
+"eyes": "eyes_wide",
+"noses": "nose_up",
+"lips": "lips_cupid",
+"outfit": "hoodie",
+"earrings": "drop",
+"facial_hair": "full_beard"
+},
+"hairColor": "blonde"
+}
+},
+{
+"file": "man-necklaces-gold_rope__combo2.png",
+"state": {
+"ch": "man",
+"tone": "4",
+"sel": {
+"necklaces": "gk_gold_rope",
+"hair": "cornrows",
+"brows": "brows_soft",
+"eyes": "eyes_hooded",
+"noses": "nose_narrow",
+"lips": "pilot-lips",
+"facial_hair": "goatee"
+},
+"hairColor": "soft black"
+}
+}
+]

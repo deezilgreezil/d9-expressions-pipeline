@@ -1,0 +1,107 @@
+{
+ "version": 1,
+ "prompt_prefix": "Edit this exact image. ",
+ "prompt_suffix": " Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, clothing, the same framing, position and scale, and the same plain pure white background. Same glossy 3D stylized cartoon render style and the same soft studio lighting. No text, no extra objects.",
+ "style_reference": "approved bald 3D template of the same character (1254 master, downscaled to 1024 on white)",
+ "assets": [
+  {
+   "id": "man-hair-shoulder_twists",
+   "character": "man",
+   "category": "hair",
+   "variant": "shoulder_twists",
+   "gap": "man back-hair layer",
+   "change": "Give him medium-length natural black two-strand twists that hang down past his ears to just above his shoulders, with a natural hairline at the forehead and the twists falling behind his ears and behind his neck."
+  },
+  {
+   "id": "man-facial_hair-chin_strap",
+   "character": "man",
+   "category": "facial_hair",
+   "variant": "chin_strap",
+   "gap": "new facial hair",
+   "change": "Add a neat short black chin-strap beard that follows the jawline from ear to ear, connected to a thin trimmed mustache. Mouth, lips and expression unchanged."
+  },
+  {
+   "id": "man-headwear-durag",
+   "character": "man",
+   "category": "headwear",
+   "variant": "durag",
+   "gap": "hat-over-hair mask test",
+   "change": "Add a smooth black satin durag tied on his head, covering the top of the head down to the forehead just above the eyebrows, ties tucked behind.",
+   "suppress": "all"
+  },
+  {
+   "id": "man-glasses-shades",
+   "character": "man",
+   "category": "glasses",
+   "variant": "shades",
+   "gap": "fixed sunglasses (opaque lenses)",
+   "change": "Add black rectangular sunglasses with thick black frames and fully opaque, very dark smoked lenses that completely hide his eyes, sitting on his nose at eye level."
+  },
+  {
+   "id": "woman-hair-high_puff",
+   "character": "woman",
+   "category": "hair",
+   "variant": "high_puff",
+   "gap": "new woman hair",
+   "change": "Give her black natural 4C hair pulled up into a big round high puff on top of her head, with smooth edges at the hairline."
+  },
+  {
+   "id": "woman-hair-knotless_braids",
+   "character": "woman",
+   "category": "hair",
+   "variant": "knotless_braids",
+   "gap": "woman back-hair layer",
+   "change": "Give her long black knotless box braids parted in the middle that fall down behind her shoulders and back, a few braids falling behind her ears."
+  },
+  {
+   "id": "woman-headwear-headwrap",
+   "character": "woman",
+   "category": "headwear",
+   "variant": "headwrap",
+   "gap": "woman headwear (none live)",
+   "change": "Add a black fabric African-style headwrap tied with a knot at the top of her head, covering her whole head down to just above her eyebrows.",
+   "suppress": "all"
+  },
+  {
+   "id": "woman-glasses-shades_cateye",
+   "character": "woman",
+   "category": "glasses",
+   "variant": "shades_cateye",
+   "gap": "fixed sunglasses (opaque lenses)",
+   "change": "Add black cat-eye sunglasses with fully opaque, very dark lenses that completely hide her eyes, sitting at eye level."
+  },
+  {
+   "id": "woman-outfit-turtleneck",
+   "character": "woman",
+   "category": "outfit",
+   "variant": "turtleneck",
+   "gap": "new clothing",
+   "change": "Replace her blazer with a chunky oversized black knit turtleneck sweater with the same broad shoulder width and the same bottom edge as the blazer."
+  },
+  {
+   "id": "woman-earrings-gold_hoops",
+   "character": "woman",
+   "category": "earrings",
+   "variant": "gold_hoops",
+   "gap": "new accessory",
+   "change": "Add large thin gold hoop earrings hanging from both earlobes."
+  },
+  {
+   "id": "woman-expression-big_smile",
+   "character": "woman",
+   "category": "expression",
+   "variant": "big_smile",
+   "gap": "woman expressions (none live)",
+   "change": "Change ONLY her facial expression: a big happy open-mouth smile showing her upper teeth, with gently squinted smiling eyes and slightly raised cheeks. Her head must stay exactly the same size, shape and position; do not move or resize the head, ears, neck or body.",
+   "white_ok": true
+  },
+  {
+   "id": "man-necklaces-gold_rope",
+   "character": "man",
+   "category": "necklaces",
+   "variant": "gold_rope",
+   "gap": "new accessory",
+   "change": "Add a thick gold rope chain necklace resting on his chest just below the collar, over the jacket."
+  }
+ ]
+}

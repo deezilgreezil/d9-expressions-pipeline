@@ -1,0 +1,168 @@
+{
+ "hair_back": {
+  "afro": {
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-hair-job3-batch1-2026-12-06/parts/afro/back/delta.png",
+   "src_sha256": "71b4809e58bfa617b24c9132a4eb9dd00da3e88b1c323ef5ba63d8feae82e473",
+   "alpha_px_512": 0,
+   "files": [
+    "/workspace/d9/sandbox/studio/L/man-hair-afro-back-c.png",
+    "/workspace/d9/sandbox/studio/L/man-hair-afro-back-m.png"
+   ]
+  },
+  "braid_back": {
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-hair-job3-batch1-2026-12-06/parts/braid_back/back/delta.png",
+   "src_sha256": "71b4809e58bfa617b24c9132a4eb9dd00da3e88b1c323ef5ba63d8feae82e473",
+   "alpha_px_512": 0,
+   "files": [
+    "/workspace/d9/sandbox/studio/L/man-hair-braid_back-back-c.png",
+    "/workspace/d9/sandbox/studio/L/man-hair-braid_back-back-m.png"
+   ]
+  },
+  "buzz": {
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-hair-job3-batch1-2026-12-06/parts/buzz/back/delta.png",
+   "src_sha256": "71b4809e58bfa617b24c9132a4eb9dd00da3e88b1c323ef5ba63d8feae82e473",
+   "alpha_px_512": 0,
+   "files": [
+    "/workspace/d9/sandbox/studio/L/man-hair-buzz-back-c.png",
+    "/workspace/d9/sandbox/studio/L/man-hair-buzz-back-m.png"
+   ]
+  },
+  "cornrows": {
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-hair-job3-batch1-2026-12-06/parts/cornrows/back/delta.png",
+   "src_sha256": "71b4809e58bfa617b24c9132a4eb9dd00da3e88b1c323ef5ba63d8feae82e473",
+   "alpha_px_512": 0,
+   "files": [
+    "/workspace/d9/sandbox/studio/L/man-hair-cornrows-back-c.png",
+    "/workspace/d9/sandbox/studio/L/man-hair-cornrows-back-m.png"
+   ]
+  },
+  "curly_top": {
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-hair-job3-batch1-2026-12-06/parts/curly_top/back/delta.png",
+   "src_sha256": "71b4809e58bfa617b24c9132a4eb9dd00da3e88b1c323ef5ba63d8feae82e473",
+   "alpha_px_512": 0,
+   "files": [
+    "/workspace/d9/sandbox/studio/L/man-hair-curly_top-back-c.png",
+    "/workspace/d9/sandbox/studio/L/man-hair-curly_top-back-m.png"
+   ]
+  },
+  "fade_waves": {
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-hair-job3-batch1-2026-12-06/parts/fade_waves/back/delta.png",
+   "src_sha256": "71b4809e58bfa617b24c9132a4eb9dd00da3e88b1c323ef5ba63d8feae82e473",
+   "alpha_px_512": 0,
+   "files": [
+    "/workspace/d9/sandbox/studio/L/man-hair-fade_waves-back-c.png",
+    "/workspace/d9/sandbox/studio/L/man-hair-fade_waves-back-m.png"
+   ]
+  },
+  "high_top": {
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-hair-job3-batch1-2026-12-06/parts/high_top/back/delta.png",
+   "src_sha256": "71b4809e58bfa617b24c9132a4eb9dd00da3e88b1c323ef5ba63d8feae82e473",
+   "alpha_px_512": 0,
+   "files": [
+    "/workspace/d9/sandbox/studio/L/man-hair-high_top-back-c.png",
+    "/workspace/d9/sandbox/studio/L/man-hair-high_top-back-m.png"
+   ]
+  },
+  "lineup": {
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-hair-job3-batch1-2026-12-06/parts/lineup/back/delta.png",
+   "src_sha256": "71b4809e58bfa617b24c9132a4eb9dd00da3e88b1c323ef5ba63d8feae82e473",
+   "alpha_px_512": 0,
+   "files": [
+    "/workspace/d9/sandbox/studio/L/man-hair-lineup-back-c.png",
+    "/workspace/d9/sandbox/studio/L/man-hair-lineup-back-m.png"
+   ]
+  },
+  "loc_bun": {
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-hair-job3-batch1-2026-12-06/parts/loc_bun/back/delta.png",
+   "src_sha256": "71b4809e58bfa617b24c9132a4eb9dd00da3e88b1c323ef5ba63d8feae82e473",
+   "alpha_px_512": 0,
+   "files": [
+    "/workspace/d9/sandbox/studio/L/man-hair-loc_bun-back-c.png",
+    "/workspace/d9/sandbox/studio/L/man-hair-loc_bun-back-m.png"
+   ]
+  },
+  "long_locs": {
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-hair-job3-batch1-2026-12-06/parts/long_locs/back/delta.png",
+   "src_sha256": "09e03291045dacd2828857ac476d0c97203ecf91441820b2247272411e607f10",
+   "alpha_px_512": 12341,
+   "files": [
+    "/workspace/d9/sandbox/studio/L/man-hair-long_locs-back-c.png",
+    "/workspace/d9/sandbox/studio/L/man-hair-long_locs-back-m.png"
+   ]
+  },
+  "short_twists": {
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-hair-job3-batch1-2026-12-06/parts/short_twists/back/delta.png",
+   "src_sha256": "71b4809e58bfa617b24c9132a4eb9dd00da3e88b1c323ef5ba63d8feae82e473",
+   "alpha_px_512": 0,
+   "files": [
+    "/workspace/d9/sandbox/studio/L/man-hair-short_twists-back-c.png",
+    "/workspace/d9/sandbox/studio/L/man-hair-short_twists-back-m.png"
+   ]
+  },
+  "taper": {
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-hair-job3-batch1-2026-12-06/parts/taper/back/delta.png",
+   "src_sha256": "71b4809e58bfa617b24c9132a4eb9dd00da3e88b1c323ef5ba63d8feae82e473",
+   "alpha_px_512": 0,
+   "files": [
+    "/workspace/d9/sandbox/studio/L/man-hair-taper-back-c.png",
+    "/workspace/d9/sandbox/studio/L/man-hair-taper-back-m.png"
+   ]
+  }
+ },
+ "hat_suppression": {
+  "beanie": {
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-headwear-job3-batch1-2026-12-06/parts/beanie/headwear/hair-suppression.png",
+   "src_sha256": "69d0ecc4026ec66754c3f2858a3416c6d89b9f08a420b8f200166c5deda9c25b",
+   "weight_px_512": 88576,
+   "files": [
+    "/workspace/d9/sandbox/studio/L/man-headwear-beanie-sup-c.png",
+    "/workspace/d9/sandbox/studio/L/man-headwear-beanie-sup-m.png"
+   ]
+  },
+  "beret": {
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-headwear-job3-batch1-2026-12-06/parts/beret/headwear/hair-suppression.png",
+   "src_sha256": "69d0ecc4026ec66754c3f2858a3416c6d89b9f08a420b8f200166c5deda9c25b",
+   "weight_px_512": 88576,
+   "files": [
+    "/workspace/d9/sandbox/studio/L/man-headwear-beret-sup-c.png",
+    "/workspace/d9/sandbox/studio/L/man-headwear-beret-sup-m.png"
+   ]
+  },
+  "bucket": {
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-headwear-job3-batch1-2026-12-06/parts/bucket/headwear/hair-suppression.png",
+   "src_sha256": "69d0ecc4026ec66754c3f2858a3416c6d89b9f08a420b8f200166c5deda9c25b",
+   "weight_px_512": 88576,
+   "files": [
+    "/workspace/d9/sandbox/studio/L/man-headwear-bucket-sup-c.png",
+    "/workspace/d9/sandbox/studio/L/man-headwear-bucket-sup-m.png"
+   ]
+  },
+  "cap": {
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-headwear-job3-batch1-2026-12-06/parts/cap/headwear/hair-suppression.png",
+   "src_sha256": "69d0ecc4026ec66754c3f2858a3416c6d89b9f08a420b8f200166c5deda9c25b",
+   "weight_px_512": 88576,
+   "files": [
+    "/workspace/d9/sandbox/studio/L/man-headwear-cap-sup-c.png",
+    "/workspace/d9/sandbox/studio/L/man-headwear-cap-sup-m.png"
+   ]
+  },
+  "fedora": {
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-headwear-job3-batch1-2026-12-06/parts/fedora/headwear/hair-suppression.png",
+   "src_sha256": "69d0ecc4026ec66754c3f2858a3416c6d89b9f08a420b8f200166c5deda9c25b",
+   "weight_px_512": 88576,
+   "files": [
+    "/workspace/d9/sandbox/studio/L/man-headwear-fedora-sup-c.png",
+    "/workspace/d9/sandbox/studio/L/man-headwear-fedora-sup-m.png"
+   ]
+  },
+  "flatcap": {
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-headwear-job3-batch1-2026-12-06/parts/flatcap/headwear/hair-suppression.png",
+   "src_sha256": "69d0ecc4026ec66754c3f2858a3416c6d89b9f08a420b8f200166c5deda9c25b",
+   "weight_px_512": 88576,
+   "files": [
+    "/workspace/d9/sandbox/studio/L/man-headwear-flatcap-sup-c.png",
+    "/workspace/d9/sandbox/studio/L/man-headwear-flatcap-sup-m.png"
+   ]
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "id": "woman-expression-big_smile",
+ "attempt": 2,
+ "raw": "trackb/raw/woman-expression-big_smile-a2.jpg",
+ "registration": {
+  "matches": 37,
+  "inliers": 60,
+  "scale": 1.0,
+  "rot_deg": 0.015,
+  "tx": -0.11,
+  "ty": -0.62,
+  "resid_px_median": 0.0,
+  "method": "ecc-silhouette"
+ },
+ "issues": [],
+ "notes": [
+  "some drift outside zone (13447 px vs 28707); outside pixels are discarded",
+  "woman-expression-big_smile-eyes: 8 separate pieces",
+  "woman-expression-big_smile-lips: 8 separate pieces"
+ ],
+ "purity": {
+  "changed_in_zone": 28707,
+  "changed_outside_zone": 13447,
+  "ratio_out_in": 0.468
+ },
+ "components_dropped_small": 9,
+ "layers": [
+  {
+   "name": "woman-expression-big_smile-eyes",
+   "size": [
+    512,
+    512
+   ],
+   "alpha_px": 3549,
+   "opaque_px": 1161,
+   "bbox": [
+    189,
+    162,
+    324,
+    240
+   ],
+   "border_touch": false,
+   "white_left_px": 3,
+   "components": 8
+  },
+  {
+   "name": "woman-expression-big_smile-lips",
+   "size": [
+    512,
+    512
+   ],
+   "alpha_px": 4171,
+   "opaque_px": 2305,
+   "bbox": [
+    185,
+    234,
+    329,
+    305
+   ],
+   "border_touch": false,
+   "white_left_px": 10,
+   "components": 8
+  }
+ ],
+ "files": {
+  "eyes": [
+   "/workspace/d9/sandbox/studio/L/woman-expression-big_smile-eyes-c.png",
+   "/workspace/d9/sandbox/studio/L/woman-expression-big_smile-eyes-m.png"
+  ],
+  "lips": [
+   "/workspace/d9/sandbox/studio/L/woman-expression-big_smile-lips-c.png",
+   "/workspace/d9/sandbox/studio/L/woman-expression-big_smile-lips-m.png"
+  ]
+ },
+ "seconds": 2.6,
+ "auto_pass": true
+}

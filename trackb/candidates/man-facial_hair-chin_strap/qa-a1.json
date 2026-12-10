@@ -1,0 +1,51 @@
+{
+ "id": "man-facial_hair-chin_strap",
+ "attempt": 1,
+ "raw": "trackb/raw/man-facial_hair-chin_strap-a1.jpg",
+ "registration": {
+  "matches": 441,
+  "inliers": 405,
+  "scale": 0.999,
+  "rot_deg": -0.024,
+  "tx": 0.43,
+  "ty": 0.92,
+  "resid_px_median": 0.239,
+  "method": "orb"
+ },
+ "issues": [],
+ "notes": [],
+ "purity": {
+  "changed_in_zone": 27108,
+  "changed_outside_zone": 2686,
+  "ratio_out_in": 0.099
+ },
+ "components_dropped_small": 0,
+ "layers": [
+  {
+   "name": "man-facial_hair-chin_strap",
+   "size": [
+    512,
+    512
+   ],
+   "alpha_px": 5516,
+   "opaque_px": 3883,
+   "bbox": [
+    186,
+    233,
+    325,
+    317
+   ],
+   "border_touch": false,
+   "white_left_px": 0,
+   "components": 1
+  }
+ ],
+ "files": {
+  "main": [
+   "/workspace/d9/sandbox/studio/L/man-facial_hair-chin_strap-c.png",
+   "/workspace/d9/sandbox/studio/L/man-facial_hair-chin_strap-m.png"
+  ]
+ },
+ "seconds": 1.9,
+ "auto_pass": true
+}

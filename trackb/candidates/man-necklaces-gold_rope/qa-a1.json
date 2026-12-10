@@ -1,0 +1,53 @@
+{
+ "id": "man-necklaces-gold_rope",
+ "attempt": 1,
+ "raw": "trackb/raw/man-necklaces-gold_rope-a1.jpg",
+ "registration": {
+  "matches": 545,
+  "inliers": 389,
+  "scale": 0.9982,
+  "rot_deg": -0.045,
+  "tx": 0.69,
+  "ty": 1.77,
+  "resid_px_median": 0.428,
+  "method": "orb"
+ },
+ "issues": [],
+ "notes": [
+  "some drift outside zone (3524 px vs 14336); outside pixels are discarded"
+ ],
+ "purity": {
+  "changed_in_zone": 14336,
+  "changed_outside_zone": 3524,
+  "ratio_out_in": 0.246
+ },
+ "components_dropped_small": 1,
+ "layers": [
+  {
+   "name": "man-necklaces-gold_rope",
+   "size": [
+    512,
+    512
+   ],
+   "alpha_px": 3193,
+   "opaque_px": 1932,
+   "bbox": [
+    169,
+    320,
+    341,
+    426
+   ],
+   "border_touch": false,
+   "white_left_px": 0,
+   "components": 1
+  }
+ ],
+ "files": {
+  "main": [
+   "/workspace/d9/sandbox/studio/L/man-necklaces-gold_rope-c.png",
+   "/workspace/d9/sandbox/studio/L/man-necklaces-gold_rope-m.png"
+  ]
+ },
+ "seconds": 1.7,
+ "auto_pass": true
+}

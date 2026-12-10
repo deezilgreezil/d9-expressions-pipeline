@@ -1,0 +1,78 @@
+{
+ "id": "man-hair-shoulder_twists",
+ "attempt": 1,
+ "raw": "trackb/raw/man-hair-shoulder_twists-a1.jpg",
+ "registration": {
+  "matches": 243,
+  "inliers": 200,
+  "scale": 1.0039,
+  "rot_deg": -0.13,
+  "tx": -4.06,
+  "ty": -3.54,
+  "resid_px_median": 0.823,
+  "method": "orb"
+ },
+ "issues": [],
+ "notes": [
+  "man-hair-shoulder_twists: 122 separate pieces"
+ ],
+ "purity": {
+  "changed_in_zone": 99276,
+  "changed_outside_zone": 3198,
+  "ratio_out_in": 0.032
+ },
+ "components_dropped_small": 21,
+ "specks_removed": 8,
+ "hair_pivot": "#181310",
+ "back_px": 15502,
+ "layers": [
+  {
+   "name": "man-hair-shoulder_twists",
+   "size": [
+    512,
+    512
+   ],
+   "alpha_px": 15930,
+   "opaque_px": 10257,
+   "bbox": [
+    34,
+    92,
+    478,
+    501
+   ],
+   "border_touch": false,
+   "white_left_px": 0,
+   "components": 122
+  },
+  {
+   "name": "man-hair-shoulder_twists-back",
+   "size": [
+    512,
+    512
+   ],
+   "alpha_px": 3398,
+   "opaque_px": 2162,
+   "bbox": [
+    154,
+    195,
+    361,
+    300
+   ],
+   "border_touch": false,
+   "white_left_px": 0,
+   "components": 2
+  }
+ ],
+ "files": {
+  "front": [
+   "/workspace/d9/sandbox/studio/L/man-hair-shoulder_twists-c.png",
+   "/workspace/d9/sandbox/studio/L/man-hair-shoulder_twists-m.png"
+  ],
+  "back": [
+   "/workspace/d9/sandbox/studio/L/man-hair-shoulder_twists-back-c.png",
+   "/workspace/d9/sandbox/studio/L/man-hair-shoulder_twists-back-m.png"
+  ]
+ },
+ "seconds": 2.9,
+ "auto_pass": true
+}

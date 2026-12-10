@@ -1,0 +1,39 @@
+{
+ "id": "hand-thumbs_up",
+ "attempt": 1,
+ "raw": "trackb/raw/hand-thumbs_up-a1.jpg",
+ "fit_scale": 0.505,
+ "bbox_512": [
+  197,
+  175,
+  316,
+  512
+ ],
+ "ref_bbox_512": [
+  191,
+  175,
+  315,
+  512
+ ],
+ "skin_px": 14278,
+ "alpha_px": 27024,
+ "issues": [],
+ "notes": [],
+ "files": [
+  "/workspace/d9/sandbox/studio/L/hand-gk_thumbs_up-t0-c.png",
+  "/workspace/d9/sandbox/studio/L/hand-gk_thumbs_up-t0-m.png",
+  "/workspace/d9/sandbox/studio/L/hand-gk_thumbs_up-t1-c.png",
+  "/workspace/d9/sandbox/studio/L/hand-gk_thumbs_up-t1-m.png",
+  "/workspace/d9/sandbox/studio/L/hand-gk_thumbs_up-t2-c.png",
+  "/workspace/d9/sandbox/studio/L/hand-gk_thumbs_up-t2-m.png",
+  "/workspace/d9/sandbox/studio/L/hand-gk_thumbs_up-t3-c.png",
+  "/workspace/d9/sandbox/studio/L/hand-gk_thumbs_up-t3-m.png",
+  "/workspace/d9/sandbox/studio/L/hand-gk_thumbs_up-t4-c.png",
+  "/workspace/d9/sandbox/studio/L/hand-gk_thumbs_up-t4-m.png",
+  "/workspace/d9/sandbox/studio/L/hand-gk_thumbs_up-t5-c.png",
+  "/workspace/d9/sandbox/studio/L/hand-gk_thumbs_up-t5-m.png",
+  "/workspace/d9/sandbox/studio/L/hand-gk_thumbs_up-t6-c.png",
+  "/workspace/d9/sandbox/studio/L/hand-gk_thumbs_up-t6-m.png"
+ ],
+ "auto_pass": true
+}

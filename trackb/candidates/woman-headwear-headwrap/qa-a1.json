@@ -1,0 +1,52 @@
+{
+ "id": "woman-headwear-headwrap",
+ "attempt": 1,
+ "raw": "trackb/raw/woman-headwear-headwrap-a1.jpg",
+ "registration": {
+  "matches": 520,
+  "inliers": 455,
+  "scale": 0.9987,
+  "rot_deg": -0.028,
+  "tx": -0.14,
+  "ty": 0.57,
+  "resid_px_median": 0.896,
+  "method": "orb"
+ },
+ "issues": [],
+ "notes": [],
+ "purity": {
+  "changed_in_zone": 93765,
+  "changed_outside_zone": 6621,
+  "ratio_out_in": 0.071
+ },
+ "components_dropped_small": 0,
+ "specks_removed": 155,
+ "layers": [
+  {
+   "name": "woman-headwear-headwrap",
+   "size": [
+    512,
+    512
+   ],
+   "alpha_px": 16426,
+   "opaque_px": 14373,
+   "bbox": [
+    158,
+    54,
+    356,
+    255
+   ],
+   "border_touch": false,
+   "white_left_px": 0,
+   "components": 1
+  }
+ ],
+ "files": {
+  "main": [
+   "/workspace/d9/sandbox/studio/L/woman-headwear-headwrap-c.png",
+   "/workspace/d9/sandbox/studio/L/woman-headwear-headwrap-m.png"
+  ]
+ },
+ "seconds": 1.9,
+ "auto_pass": true
+}
