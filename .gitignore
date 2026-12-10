@@ -1,4 +1,12 @@
-node_modules/
+supplied/drive/
+supplied/extracted/
+tools/node_modules/
+_dl.json
+tools/pyenv/
+sandbox/studio/L/
+deliveries/*.zip
 __pycache__/
-qa/renders/
-*.zip
+sandbox/studio/L1254/
+trackb/renders/heroes/
+trackb/heroes/**/*-master-1254.png
+trackb/heroes/**/*-sticker-1024.png

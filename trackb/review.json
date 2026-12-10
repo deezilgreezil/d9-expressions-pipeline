@@ -1,0 +1,80 @@
+{
+ "man-hair-shoulder_twists": {
+  "verdict": "accept",
+  "attempt": 1,
+  "notes": "Front + back layers; back layer 15.5k px at 1254. Residual: faint warm hairline line at the darkest tone (t6)."
+ },
+ "man-facial_hair-chin_strap": {
+  "verdict": "accept",
+  "attempt": 1,
+  "notes": "Recolours with hair colour; reads thin at t6."
+ },
+ "man-headwear-durag": {
+  "verdict": "accept",
+  "attempt": 1,
+  "notes": "Suppress-all hair mask (artistic call: a durag hides all hair)."
+ },
+ "man-glasses-shades": {
+  "verdict": "accept",
+  "attempt": 1,
+  "notes": "Opaque lenses; no ghost eyes at any tone."
+ },
+ "man-necklaces-gold_rope": {
+  "verdict": "accept",
+  "attempt": 1,
+  "notes": "Clean over jacket and hoodie."
+ },
+ "woman-hair-high_puff": {
+  "verdict": "accept",
+  "attempt": 1,
+  "notes": "No back layer needed. Slicked edges read as a band under light hair colours (blonde/gray)."
+ },
+ "woman-hair-knotless_braids": {
+  "verdict": "accept",
+  "attempt": 1,
+  "notes": "Front + back layers (72k px back). Residual: thin outline near the ears at t6."
+ },
+ "woman-headwear-headwrap": {
+  "verdict": "accept",
+  "attempt": 1,
+  "notes": "First woman headwear; suppress-all hair mask."
+ },
+ "woman-glasses-shades_cateye": {
+  "verdict": "accept",
+  "attempt": 1,
+  "notes": "Opaque lenses."
+ },
+ "woman-outfit-turtleneck": {
+  "verdict": "accept",
+  "attempt": 1,
+  "notes": "Covers the template blazer fully (9 px uncovered); tints cleanly."
+ },
+ "woman-earrings-gold_hoops": {
+  "verdict": "accept",
+  "attempt": 1,
+  "notes": "Clean."
+ },
+ "woman-expression-big_smile": {
+  "verdict": "accept",
+  "attempt": 2,
+  "notes": "Attempt 1 REJECTED: generator resized the head (registration scale 0.979, outside 0.97-1.03 with poor residual; face drift 0.9x zone). Attempt 2 accepted; split into eyes + lips region slots. Residual: brows lighter at t6, small chin texture.",
+  "rejected": [
+   {
+    "attempt": 1,
+    "reason": "head resized/shifted by the generator: registration out of tolerance (scale 0.979), drift 37k px outside zone"
+   }
+  ]
+ },
+ "hand-thumbs_up": {
+  "verdict": "out_of_scope",
+  "attempt": 1,
+  "notes": "Sign hand sticker, 7 tones baked with the engine's recolour maths; framing matched to hand-zpb (bbox 197-316 vs 191-315).",
+  "previous_verdict": "accept",
+  "decision": {
+   "date": "2026-12-10",
+   "by": "Deezil (owner, art-call answer t11s5)",
+   "ruling": "No, keep hands to the org signs only. General thumbs-up is out of Phase 1 scope.",
+   "action": "Removed from the candidate set and sandbox manifests; files kept under trackb/archived/rejected/hand-thumbs_up/."
+  }
+ }
+}

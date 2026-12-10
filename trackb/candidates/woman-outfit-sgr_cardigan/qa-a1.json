@@ -1,0 +1,52 @@
+{
+ "id": "woman-outfit-sgr_cardigan",
+ "attempt": 1,
+ "raw": "trackb/raw/woman-outfit-sgr_cardigan-a1.jpg",
+ "registration": {
+  "matches": 724,
+  "inliers": 648,
+  "scale": 0.9997,
+  "rot_deg": 0.015,
+  "tx": 0.4,
+  "ty": 0.38,
+  "resid_px_median": 0.42,
+  "method": "orb"
+ },
+ "issues": [],
+ "notes": [],
+ "purity": {
+  "changed_in_zone": 257193,
+  "changed_outside_zone": 2587,
+  "ratio_out_in": 0.01
+ },
+ "components_dropped_small": 0,
+ "old_garment_uncovered_px": 412,
+ "layers": [
+  {
+   "name": "woman-outfit-sgr_cardigan",
+   "size": [
+    512,
+    512
+   ],
+   "alpha_px": 55317,
+   "opaque_px": 53373,
+   "bbox": [
+    79,
+    322,
+    433,
+    502
+   ],
+   "border_touch": false,
+   "white_left_px": 0,
+   "components": 1
+  }
+ ],
+ "files": {
+  "main": [
+   "/workspace/d9/sandbox/studio/L/woman-outfit-sgr_cardigan-c.png",
+   "/workspace/d9/sandbox/studio/L/woman-outfit-sgr_cardigan-m.png"
+  ]
+ },
+ "seconds": 1.8,
+ "auto_pass": true
+}

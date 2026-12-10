@@ -1,0 +1,56 @@
+{
+ "id": "woman-expression-big_smile",
+ "attempt": 1,
+ "raw": "trackb/raw/woman-expression-big_smile-a1.jpg",
+ "registration": {
+  "matches": 45,
+  "inliers": 22,
+  "scale": 0.9793,
+  "rot_deg": -0.536,
+  "tx": 4.07,
+  "ty": 25.13,
+  "resid_px_median": 0.903
+ },
+ "issues": [
+  "registration failed or out of tolerance",
+  "generation drifted outside the expression zone (37409 px vs 41752 in zone)",
+  "woman-expression-big_smile: 73 px of near-white background left in"
+ ],
+ "notes": [
+  "woman-expression-big_smile: 8 separate pieces"
+ ],
+ "purity": {
+  "changed_in_zone": 41752,
+  "changed_outside_zone": 37409,
+  "ratio_out_in": 0.896
+ },
+ "components_dropped_small": 7,
+ "layers": [
+  {
+   "name": "woman-expression-big_smile",
+   "size": [
+    512,
+    512
+   ],
+   "alpha_px": 10001,
+   "opaque_px": 5819,
+   "bbox": [
+    185,
+    142,
+    329,
+    305
+   ],
+   "border_touch": false,
+   "white_left_px": 73,
+   "components": 8
+  }
+ ],
+ "files": {
+  "main": [
+   "/workspace/d9/sandbox/studio/L/woman-expression-big_smile-c.png",
+   "/workspace/d9/sandbox/studio/L/woman-expression-big_smile-m.png"
+  ]
+ },
+ "seconds": 1.4,
+ "auto_pass": false
+}

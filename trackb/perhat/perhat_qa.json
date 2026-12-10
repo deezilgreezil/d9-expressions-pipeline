@@ -1,0 +1,646 @@
+{
+ "hats": {
+  "man:beanie+afro": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 2131,
+   "after_above_px": 0,
+   "after_hair_visible_px": 620
+  },
+  "man:beanie+gk_shoulder_twists": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 6871,
+   "after_above_px": 0,
+   "after_hair_visible_px": 5744
+  },
+  "man:beanie+high_top": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 0
+  },
+  "man:beanie+loc_bun": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 69,
+   "after_above_px": 0,
+   "after_hair_visible_px": 69
+  },
+  "man:beanie+long_locs": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 13019,
+   "after_above_px": 0,
+   "after_hair_visible_px": 11545
+  },
+  "man:beanie+short_twists": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 155,
+   "after_above_px": 0,
+   "after_hair_visible_px": 135
+  },
+  "man:beret+afro": {
+   "before_above_px": 2,
+   "before_hair_visible_px": 2089,
+   "after_above_px": 0,
+   "after_hair_visible_px": 1765
+  },
+  "man:beret+gk_shoulder_twists": {
+   "before_above_px": 1,
+   "before_hair_visible_px": 6962,
+   "after_above_px": 0,
+   "after_hair_visible_px": 6938
+  },
+  "man:beret+high_top": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 0
+  },
+  "man:beret+loc_bun": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 212,
+   "after_above_px": 0,
+   "after_hair_visible_px": 215
+  },
+  "man:beret+long_locs": {
+   "before_above_px": 2,
+   "before_hair_visible_px": 13057,
+   "after_above_px": 0,
+   "after_hair_visible_px": 12982
+  },
+  "man:beret+short_twists": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 365,
+   "after_above_px": 0,
+   "after_hair_visible_px": 378
+  },
+  "man:bucket+afro": {
+   "before_above_px": 749,
+   "before_hair_visible_px": 1159,
+   "after_above_px": 0,
+   "after_hair_visible_px": 225
+  },
+  "man:bucket+gk_shoulder_twists": {
+   "before_above_px": 433,
+   "before_hair_visible_px": 5687,
+   "after_above_px": 0,
+   "after_hair_visible_px": 5157
+  },
+  "man:bucket+high_top": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 0
+  },
+  "man:bucket+loc_bun": {
+   "before_above_px": 4,
+   "before_hair_visible_px": 76,
+   "after_above_px": 0,
+   "after_hair_visible_px": 70
+  },
+  "man:bucket+long_locs": {
+   "before_above_px": 642,
+   "before_hair_visible_px": 11714,
+   "after_above_px": 0,
+   "after_hair_visible_px": 10847
+  },
+  "man:bucket+short_twists": {
+   "before_above_px": 6,
+   "before_hair_visible_px": 172,
+   "after_above_px": 0,
+   "after_hair_visible_px": 164
+  },
+  "man:cap+afro": {
+   "before_above_px": 6,
+   "before_hair_visible_px": 2444,
+   "after_above_px": 0,
+   "after_hair_visible_px": 922
+  },
+  "man:cap+gk_shoulder_twists": {
+   "before_above_px": 6,
+   "before_hair_visible_px": 7176,
+   "after_above_px": 0,
+   "after_hair_visible_px": 6075
+  },
+  "man:cap+high_top": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 5,
+   "after_above_px": 0,
+   "after_hair_visible_px": 0
+  },
+  "man:cap+loc_bun": {
+   "before_above_px": 6,
+   "before_hair_visible_px": 177,
+   "after_above_px": 0,
+   "after_hair_visible_px": 90
+  },
+  "man:cap+long_locs": {
+   "before_above_px": 6,
+   "before_hair_visible_px": 13331,
+   "after_above_px": 0,
+   "after_hair_visible_px": 11959
+  },
+  "man:cap+short_twists": {
+   "before_above_px": 6,
+   "before_hair_visible_px": 323,
+   "after_above_px": 0,
+   "after_hair_visible_px": 177
+  },
+  "man:fedora+afro": {
+   "before_above_px": 7,
+   "before_hair_visible_px": 1130,
+   "after_above_px": 7,
+   "after_hair_visible_px": 1151
+  },
+  "man:fedora+gk_shoulder_twists": {
+   "before_above_px": 7,
+   "before_hair_visible_px": 6448,
+   "after_above_px": 7,
+   "after_hair_visible_px": 6611
+  },
+  "man:fedora+high_top": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 0
+  },
+  "man:fedora+loc_bun": {
+   "before_above_px": 7,
+   "before_hair_visible_px": 295,
+   "after_above_px": 7,
+   "after_hair_visible_px": 293
+  },
+  "man:fedora+long_locs": {
+   "before_above_px": 7,
+   "before_hair_visible_px": 12357,
+   "after_above_px": 3,
+   "after_hair_visible_px": 12410
+  },
+  "man:fedora+short_twists": {
+   "before_above_px": 7,
+   "before_hair_visible_px": 492,
+   "after_above_px": 7,
+   "after_hair_visible_px": 554
+  },
+  "man:flatcap+afro": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 2337,
+   "after_above_px": 0,
+   "after_hair_visible_px": 1319
+  },
+  "man:flatcap+gk_shoulder_twists": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 7130,
+   "after_above_px": 0,
+   "after_hair_visible_px": 6474
+  },
+  "man:flatcap+high_top": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 0
+  },
+  "man:flatcap+loc_bun": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 141,
+   "after_above_px": 0,
+   "after_hair_visible_px": 138
+  },
+  "man:flatcap+long_locs": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 13267,
+   "after_above_px": 0,
+   "after_hair_visible_px": 12472
+  },
+  "man:flatcap+short_twists": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 266,
+   "after_above_px": 0,
+   "after_hair_visible_px": 259
+  },
+  "woman:rw_beanie+gk_high_puff": {
+   "before_above_px": 18,
+   "before_hair_visible_px": 525,
+   "after_above_px": 0,
+   "after_hair_visible_px": 477
+  },
+  "woman:rw_beanie+gk_knotless_braids": {
+   "before_above_px": 152,
+   "before_hair_visible_px": 17769,
+   "after_above_px": 34,
+   "after_hair_visible_px": 16419
+  },
+  "woman:rw_beanie+loc_updo": {
+   "before_above_px": 23,
+   "before_hair_visible_px": 100,
+   "after_above_px": 0,
+   "after_hair_visible_px": 49
+  },
+  "woman:rw_beanie+side_braid": {
+   "before_above_px": 38,
+   "before_hair_visible_px": 3391,
+   "after_above_px": 0,
+   "after_hair_visible_px": 3052
+  },
+  "woman:rw_beanie+side_part_bob": {
+   "before_above_px": 141,
+   "before_hair_visible_px": 9922,
+   "after_above_px": 35,
+   "after_hair_visible_px": 8552
+  },
+  "woman:rw_beanie+wash_and_go": {
+   "before_above_px": 157,
+   "before_hair_visible_px": 22976,
+   "after_above_px": 34,
+   "after_hair_visible_px": 16857
+  },
+  "woman:rw_beret+gk_high_puff": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 646,
+   "after_above_px": 0,
+   "after_hair_visible_px": 648
+  },
+  "woman:rw_beret+gk_knotless_braids": {
+   "before_above_px": 362,
+   "before_hair_visible_px": 17651,
+   "after_above_px": 359,
+   "after_hair_visible_px": 17699
+  },
+  "woman:rw_beret+loc_updo": {
+   "before_above_px": 3,
+   "before_hair_visible_px": 320,
+   "after_above_px": 48,
+   "after_hair_visible_px": 437
+  },
+  "woman:rw_beret+side_braid": {
+   "before_above_px": 109,
+   "before_hair_visible_px": 3607,
+   "after_above_px": 113,
+   "after_hair_visible_px": 3782
+  },
+  "woman:rw_beret+side_part_bob": {
+   "before_above_px": 337,
+   "before_hair_visible_px": 9730,
+   "after_above_px": 345,
+   "after_hair_visible_px": 9895
+  },
+  "woman:rw_beret+wash_and_go": {
+   "before_above_px": 387,
+   "before_hair_visible_px": 22605,
+   "after_above_px": 384,
+   "after_hair_visible_px": 20891
+  },
+  "woman:rw_bucket+gk_high_puff": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 478,
+   "after_above_px": 0,
+   "after_hair_visible_px": 477
+  },
+  "woman:rw_bucket+gk_knotless_braids": {
+   "before_above_px": 190,
+   "before_hair_visible_px": 16057,
+   "after_above_px": 0,
+   "after_hair_visible_px": 15805
+  },
+  "woman:rw_bucket+loc_updo": {
+   "before_above_px": 5,
+   "before_hair_visible_px": 53,
+   "after_above_px": 0,
+   "after_hair_visible_px": 44
+  },
+  "woman:rw_bucket+side_braid": {
+   "before_above_px": 4,
+   "before_hair_visible_px": 2948,
+   "after_above_px": 0,
+   "after_hair_visible_px": 2940
+  },
+  "woman:rw_bucket+side_part_bob": {
+   "before_above_px": 115,
+   "before_hair_visible_px": 7965,
+   "after_above_px": 0,
+   "after_hair_visible_px": 7795
+  },
+  "woman:rw_bucket+wash_and_go": {
+   "before_above_px": 1332,
+   "before_hair_visible_px": 20556,
+   "after_above_px": 0,
+   "after_hair_visible_px": 16110
+  },
+  "woman:rw_cap+gk_high_puff": {
+   "before_above_px": 46,
+   "before_hair_visible_px": 709,
+   "after_above_px": 6,
+   "after_hair_visible_px": 555
+  },
+  "woman:rw_cap+gk_knotless_braids": {
+   "before_above_px": 44,
+   "before_hair_visible_px": 17909,
+   "after_above_px": 6,
+   "after_hair_visible_px": 16918
+  },
+  "woman:rw_cap+loc_updo": {
+   "before_above_px": 36,
+   "before_hair_visible_px": 306,
+   "after_above_px": 5,
+   "after_hair_visible_px": 179
+  },
+  "woman:rw_cap+side_braid": {
+   "before_above_px": 49,
+   "before_hair_visible_px": 3662,
+   "after_above_px": 6,
+   "after_hair_visible_px": 3307
+  },
+  "woman:rw_cap+side_part_bob": {
+   "before_above_px": 49,
+   "before_hair_visible_px": 10030,
+   "after_above_px": 6,
+   "after_hair_visible_px": 9134
+  },
+  "woman:rw_cap+wash_and_go": {
+   "before_above_px": 49,
+   "before_hair_visible_px": 23186,
+   "after_above_px": 6,
+   "after_hair_visible_px": 18611
+  },
+  "woman:rw_fedora+gk_high_puff": {
+   "before_above_px": 31,
+   "before_hair_visible_px": 728,
+   "after_above_px": 21,
+   "after_hair_visible_px": 671
+  },
+  "woman:rw_fedora+gk_knotless_braids": {
+   "before_above_px": 78,
+   "before_hair_visible_px": 17258,
+   "after_above_px": 68,
+   "after_hair_visible_px": 17234
+  },
+  "woman:rw_fedora+loc_updo": {
+   "before_above_px": 31,
+   "before_hair_visible_px": 390,
+   "after_above_px": 13,
+   "after_hair_visible_px": 340
+  },
+  "woman:rw_fedora+side_braid": {
+   "before_above_px": 31,
+   "before_hair_visible_px": 3556,
+   "after_above_px": 20,
+   "after_hair_visible_px": 3522
+  },
+  "woman:rw_fedora+side_part_bob": {
+   "before_above_px": 78,
+   "before_hair_visible_px": 9473,
+   "after_above_px": 59,
+   "after_hair_visible_px": 9488
+  },
+  "woman:rw_fedora+wash_and_go": {
+   "before_above_px": 78,
+   "before_hair_visible_px": 21571,
+   "after_above_px": 64,
+   "after_hair_visible_px": 20920
+  }
+ },
+ "wrap": {
+  "man:gk_durag+afro": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 0
+  },
+  "man:gk_durag+braid_back": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 0
+  },
+  "man:gk_durag+cornrows": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 0
+  },
+  "man:gk_durag+fade_waves": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 0
+  },
+  "man:gk_durag+gk_shoulder_twists": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 5825
+  },
+  "man:gk_durag+high_top": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 0
+  },
+  "man:gk_durag+loc_bun": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 0
+  },
+  "man:gk_durag+long_locs": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 11485
+  },
+  "man:gk_durag+short_twists": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 0
+  },
+  "woman:gk_headwrap+gk_high_puff": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 0
+  },
+  "woman:gk_headwrap+gk_knotless_braids": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 18,
+   "after_hair_visible_px": 15718
+  },
+  "woman:gk_headwrap+loc_updo": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 0
+  },
+  "woman:gk_headwrap+side_braid": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 3763
+  },
+  "woman:gk_headwrap+side_part_bob": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 0
+  },
+  "woman:gk_headwrap+wash_and_go": {
+   "before_above_px": 0,
+   "before_hair_visible_px": 0,
+   "after_above_px": 0,
+   "after_hair_visible_px": 0
+  }
+ },
+ "summary": {
+  "man_30_pairs_as_in_002 (6 approved hats x 5 approved hairs)": {
+   "pairs": 30,
+   "before_above_px": 1457,
+   "after_above_px": 24,
+   "pairs_leaking_before(>40px)": 2,
+   "pairs_leaking_after(>40px)": 0,
+   "before_hair_visible_px": 90783,
+   "after_hair_visible_px": 80759
+  },
+  "man_all (6 hats x 6 hairs incl. Track B twists)": {
+   "pairs": 36,
+   "before_above_px": 1904,
+   "after_above_px": 31,
+   "pairs_leaking_before(>40px)": 3,
+   "pairs_leaking_after(>40px)": 0,
+   "before_hair_visible_px": 131057,
+   "after_hair_visible_px": 117758
+  },
+  "woman_reissue (5 hats x 6 hairs)": {
+   "pairs": 30,
+   "before_above_px": 3973,
+   "after_above_px": 1632,
+   "pairs_leaking_before(>40px)": 18,
+   "pairs_leaking_after(>40px)": 8,
+   "before_hair_visible_px": 266077,
+   "after_hair_visible_px": 242808
+  },
+  "leaking_after": {
+   "woman:rw_beret+gk_knotless_braids": 359,
+   "woman:rw_beret+loc_updo": 48,
+   "woman:rw_beret+side_braid": 113,
+   "woman:rw_beret+side_part_bob": 345,
+   "woman:rw_beret+wash_and_go": 384,
+   "woman:rw_fedora+gk_knotless_braids": 68,
+   "woman:rw_fedora+side_part_bob": 59,
+   "woman:rw_fedora+wash_and_go": 64
+  },
+  "leaking_before": {
+   "man:bucket+afro": 749,
+   "man:bucket+gk_shoulder_twists": 433,
+   "man:bucket+long_locs": 642,
+   "woman:rw_beanie+gk_knotless_braids": 152,
+   "woman:rw_beanie+side_part_bob": 141,
+   "woman:rw_beanie+wash_and_go": 157,
+   "woman:rw_beret+gk_knotless_braids": 362,
+   "woman:rw_beret+side_braid": 109,
+   "woman:rw_beret+side_part_bob": 337,
+   "woman:rw_beret+wash_and_go": 387,
+   "woman:rw_bucket+gk_knotless_braids": 190,
+   "woman:rw_bucket+side_part_bob": 115,
+   "woman:rw_bucket+wash_and_go": 1332,
+   "woman:rw_cap+gk_high_puff": 46,
+   "woman:rw_cap+gk_knotless_braids": 44,
+   "woman:rw_cap+side_braid": 49,
+   "woman:rw_cap+side_part_bob": 49,
+   "woman:rw_cap+wash_and_go": 49,
+   "woman:rw_fedora+gk_knotless_braids": 78,
+   "woman:rw_fedora+side_part_bob": 78,
+   "woman:rw_fedora+wash_and_go": 78
+  }
+ },
+ "wrap_summary": {
+  "man:gk_durag+afro": {
+   "long": false,
+   "before_visible_px": 0,
+   "after_visible_px": 0,
+   "after_above_px": 0
+  },
+  "man:gk_durag+braid_back": {
+   "long": false,
+   "before_visible_px": 0,
+   "after_visible_px": 0,
+   "after_above_px": 0
+  },
+  "man:gk_durag+cornrows": {
+   "long": false,
+   "before_visible_px": 0,
+   "after_visible_px": 0,
+   "after_above_px": 0
+  },
+  "man:gk_durag+fade_waves": {
+   "long": false,
+   "before_visible_px": 0,
+   "after_visible_px": 0,
+   "after_above_px": 0
+  },
+  "man:gk_durag+gk_shoulder_twists": {
+   "long": true,
+   "before_visible_px": 0,
+   "after_visible_px": 5825,
+   "after_above_px": 0
+  },
+  "man:gk_durag+high_top": {
+   "long": false,
+   "before_visible_px": 0,
+   "after_visible_px": 0,
+   "after_above_px": 0
+  },
+  "man:gk_durag+loc_bun": {
+   "long": false,
+   "before_visible_px": 0,
+   "after_visible_px": 0,
+   "after_above_px": 0
+  },
+  "man:gk_durag+long_locs": {
+   "long": true,
+   "before_visible_px": 0,
+   "after_visible_px": 11485,
+   "after_above_px": 0
+  },
+  "man:gk_durag+short_twists": {
+   "long": false,
+   "before_visible_px": 0,
+   "after_visible_px": 0,
+   "after_above_px": 0
+  },
+  "woman:gk_headwrap+gk_high_puff": {
+   "long": false,
+   "before_visible_px": 0,
+   "after_visible_px": 0,
+   "after_above_px": 0
+  },
+  "woman:gk_headwrap+gk_knotless_braids": {
+   "long": true,
+   "before_visible_px": 0,
+   "after_visible_px": 15718,
+   "after_above_px": 18
+  },
+  "woman:gk_headwrap+loc_updo": {
+   "long": false,
+   "before_visible_px": 0,
+   "after_visible_px": 0,
+   "after_above_px": 0
+  },
+  "woman:gk_headwrap+side_braid": {
+   "long": true,
+   "before_visible_px": 0,
+   "after_visible_px": 3763,
+   "after_above_px": 0
+  },
+  "woman:gk_headwrap+side_part_bob": {
+   "long": false,
+   "before_visible_px": 0,
+   "after_visible_px": 0,
+   "after_above_px": 0
+  },
+  "woman:gk_headwrap+wash_and_go": {
+   "long": false,
+   "before_visible_px": 0,
+   "after_visible_px": 0,
+   "after_above_px": 0
+  }
+ }
+}

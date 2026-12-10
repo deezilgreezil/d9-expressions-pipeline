@@ -1,0 +1,149 @@
+{
+ "policy": "Built-in image generation only (included in the Grok Bot subscription). No paid image API. Cost $0.",
+ "calls": [
+  {
+   "when": "2026-12-10 ~14:20 CST",
+   "task": "D9-GROK-001 feasibility test",
+   "count": 1
+  },
+  {
+   "when": "2026-12-10 14:48",
+   "task": "D9-GROK-002 Track B pilot",
+   "id": "man-headwear-durag",
+   "attempt": 1
+  },
+  {
+   "when": "2026-12-10 14:55",
+   "task": "D9-GROK-002 Track B pilot",
+   "id": "man-hair-shoulder_twists",
+   "attempt": 1
+  },
+  {
+   "when": "2026-12-10 14:55",
+   "task": "D9-GROK-002 Track B pilot",
+   "id": "man-facial_hair-chin_strap",
+   "attempt": 1
+  },
+  {
+   "when": "2026-12-10 14:55",
+   "task": "D9-GROK-002 Track B pilot",
+   "id": "man-glasses-shades",
+   "attempt": 1
+  },
+  {
+   "when": "2026-12-10 14:55",
+   "task": "D9-GROK-002 Track B pilot",
+   "id": "woman-hair-high_puff",
+   "attempt": 1
+  },
+  {
+   "when": "2026-12-10 14:55",
+   "task": "D9-GROK-002 Track B pilot",
+   "id": "woman-hair-knotless_braids",
+   "attempt": 1
+  },
+  {
+   "when": "2026-12-10 14:55",
+   "task": "D9-GROK-002 Track B pilot",
+   "id": "woman-headwear-headwrap",
+   "attempt": 1
+  },
+  {
+   "when": "2026-12-10 14:55",
+   "task": "D9-GROK-002 Track B pilot",
+   "id": "woman-glasses-shades_cateye",
+   "attempt": 1
+  },
+  {
+   "when": "2026-12-10 14:55",
+   "task": "D9-GROK-002 Track B pilot",
+   "id": "woman-outfit-turtleneck",
+   "attempt": 1
+  },
+  {
+   "when": "2026-12-10 14:55",
+   "task": "D9-GROK-002 Track B pilot",
+   "id": "woman-earrings-gold_hoops",
+   "attempt": 1
+  },
+  {
+   "when": "2026-12-10 14:55",
+   "task": "D9-GROK-002 Track B pilot",
+   "id": "woman-expression-big_smile",
+   "attempt": 1
+  },
+  {
+   "when": "2026-12-10 14:55",
+   "task": "D9-GROK-002 Track B pilot",
+   "id": "man-necklaces-gold_rope",
+   "attempt": 1
+  },
+  {
+   "when": "2026-12-10 14:59",
+   "task": "D9-GROK-002 Track B pilot",
+   "id": "woman-expression-big_smile",
+   "attempt": 2
+  },
+  {
+   "when": "2026-12-10 15:06",
+   "task": "D9-GROK-002 Track B pilot",
+   "id": "hand-thumbs_up",
+   "attempt": 1
+  },
+  {
+   "when": "2026-12-10 15:35 CST",
+   "task": "D9-GROK-003 Phase 1 hero garments",
+   "id": "man-outfit-kap_varsity",
+   "attempt": 1,
+   "raw": "trackb/raw/man-outfit-kap_varsity-a1.jpg",
+   "prompt": "Edit this exact image. Replace his black varsity jacket with a deep crimson red varsity jacket (crimson #A6192E) with cream white (#F5F0E1) ribbed knit collar, cuffs and waistband with thin crimson stripes, and cream snap buttons, over the same black t-shirt. Plain smooth chest panels. Same broad shoulder width, same sleeve length and the same bottom edge as the original jacket. Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, bald head, the same framing, position and scale, and the same plain pure white background. Same glossy stylized polished 3D animated-movie character render style (NOT photorealistic, NOT flat illustration) and the same soft studio lighting. Absolutely no letters, no text, no numbers, no logos, no patches or emblems anywhere on the clothing."
+  },
+  {
+   "when": "2026-12-10 15:35 CST",
+   "task": "D9-GROK-003 Phase 1 hero garments",
+   "id": "man-outfit-opp_varsity",
+   "attempt": 1,
+   "raw": "trackb/raw/man-outfit-opp_varsity-a1.jpg",
+   "prompt": "Edit this exact image. Replace his black varsity jacket with a royal purple varsity jacket (purple #5B2C86) with old gold (#D4AF37) ribbed knit collar, cuffs and waistband with thin purple stripes, and gold snap buttons, over the same black t-shirt. Plain smooth chest panels. Same broad shoulder width, same sleeve length and the same bottom edge as the original jacket. Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, bald head, the same framing, position and scale, and the same plain pure white background. Same glossy stylized polished 3D animated-movie character render style (NOT photorealistic, NOT flat illustration) and the same soft studio lighting. Absolutely no letters, no text, no numbers, no logos, no patches or emblems anywhere on the clothing."
+  },
+  {
+   "when": "2026-12-10 15:35 CST",
+   "task": "D9-GROK-003 Phase 1 hero garments",
+   "id": "man-outfit-apa_varsity",
+   "attempt": 1,
+   "raw": "trackb/raw/man-outfit-apa_varsity-a1.jpg",
+   "prompt": "Edit this exact image. Replace his black varsity jacket with a black varsity jacket (black #141414) with old gold (#D4AF37) ribbed knit collar, cuffs and waistband with thin black stripes, and gold snap buttons, over the same black t-shirt. Plain smooth chest panels. Same broad shoulder width, same sleeve length and the same bottom edge as the original jacket. Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, bald head, the same framing, position and scale, and the same plain pure white background. Same glossy stylized polished 3D animated-movie character render style (NOT photorealistic, NOT flat illustration) and the same soft studio lighting. Absolutely no letters, no text, no numbers, no logos, no patches or emblems anywhere on the clothing."
+  },
+  {
+   "when": "2026-12-10 15:35 CST",
+   "task": "D9-GROK-003 Phase 1 hero garments",
+   "id": "man-outfit-ipt_varsity",
+   "attempt": 1,
+   "raw": "trackb/raw/man-outfit-ipt_varsity-a1.jpg",
+   "prompt": "Edit this exact image. Replace his black varsity jacket with a dark chocolate brown varsity jacket (brown #5A3E2B) with gilded gold (#D4AF37) ribbed knit collar, cuffs and waistband with thin brown stripes, and gold snap buttons, over the same black t-shirt. Plain smooth chest panels. Same broad shoulder width, same sleeve length and the same bottom edge as the original jacket. Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, bald head, the same framing, position and scale, and the same plain pure white background. Same glossy stylized polished 3D animated-movie character render style (NOT photorealistic, NOT flat illustration) and the same soft studio lighting. Absolutely no letters, no text, no numbers, no logos, no patches or emblems anywhere on the clothing."
+  },
+  {
+   "when": "2026-12-10 15:35 CST",
+   "task": "D9-GROK-003 Phase 1 hero garments",
+   "id": "woman-outfit-zpb_blazer",
+   "attempt": 1,
+   "raw": "trackb/raw/woman-outfit-zpb_blazer-a1.jpg",
+   "prompt": "Edit this exact image. Replace her black blazer with a royal blue tailored blazer (royal blue #003DA5) with crisp white (#FFFFFF) piping along the lapel edges, over the same black top. Plain smooth fabric. Same broad shoulder width, same lapel shape and the same bottom edge as the original blazer. Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, bald head, the same framing, position and scale, and the same plain pure white background. Same glossy stylized polished 3D animated-movie character render style (NOT photorealistic, NOT flat illustration) and the same soft studio lighting. Absolutely no letters, no text, no numbers, no logos, no patches or emblems anywhere on the clothing."
+  },
+  {
+   "when": "2026-12-10 15:35 CST",
+   "task": "D9-GROK-003 Phase 1 hero garments",
+   "id": "woman-outfit-sgr_cardigan",
+   "attempt": 1,
+   "raw": "trackb/raw/woman-outfit-sgr_cardigan-a1.jpg",
+   "prompt": "Edit this exact image. Replace her black blazer with a royal blue fine-knit cardigan jacket (royal blue #0033A0) with a bright gold (#FFD100) ribbed knit trim band along the front opening and neckline, open over the same black top. Same broad shoulder width and the same bottom edge as the original blazer. Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, bald head, the same framing, position and scale, and the same plain pure white background. Same glossy stylized polished 3D animated-movie character render style (NOT photorealistic, NOT flat illustration) and the same soft studio lighting. Absolutely no letters, no text, no numbers, no logos, no patches or emblems anywhere on the clothing."
+  }
+ ],
+ "totals": {
+  "calls": 21,
+  "D9-GROK-001": 1,
+  "D9-GROK-002": 14,
+  "D9-GROK-003": 6,
+  "cost_usd": 0
+ }
+}

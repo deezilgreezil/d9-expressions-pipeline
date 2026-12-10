@@ -1,0 +1,54 @@
+{
+ "id": "woman-outfit-turtleneck",
+ "attempt": 1,
+ "raw": "trackb/raw/woman-outfit-turtleneck-a1.jpg",
+ "registration": {
+  "matches": 711,
+  "inliers": 562,
+  "scale": 0.9999,
+  "rot_deg": 0.08,
+  "tx": 0.96,
+  "ty": 0.47,
+  "resid_px_median": 0.854,
+  "method": "orb"
+ },
+ "issues": [],
+ "notes": [
+  "some drift outside zone (29360 px vs 129359); outside pixels are discarded"
+ ],
+ "purity": {
+  "changed_in_zone": 129359,
+  "changed_outside_zone": 29360,
+  "ratio_out_in": 0.227
+ },
+ "components_dropped_small": 0,
+ "old_garment_uncovered_px": 9,
+ "layers": [
+  {
+   "name": "woman-outfit-turtleneck",
+   "size": [
+    512,
+    512
+   ],
+   "alpha_px": 56680,
+   "opaque_px": 54858,
+   "bbox": [
+    75,
+    322,
+    437,
+    502
+   ],
+   "border_touch": false,
+   "white_left_px": 0,
+   "components": 1
+  }
+ ],
+ "files": {
+  "main": [
+   "/workspace/d9/sandbox/studio/L/woman-outfit-turtleneck-c.png",
+   "/workspace/d9/sandbox/studio/L/woman-outfit-turtleneck-m.png"
+  ]
+ },
+ "seconds": 2.0,
+ "auto_pass": true
+}

@@ -1,0 +1,57 @@
+{
+ "id": "woman-hair-high_puff",
+ "attempt": 1,
+ "raw": "trackb/raw/woman-hair-high_puff-a1.jpg",
+ "registration": {
+  "matches": 432,
+  "inliers": 400,
+  "scale": 0.9984,
+  "rot_deg": 0.016,
+  "tx": 1.11,
+  "ty": 0.46,
+  "resid_px_median": 0.233,
+  "method": "orb"
+ },
+ "issues": [],
+ "notes": [
+  "no hair behind the body silhouette: no back layer",
+  "woman-hair-high_puff: 11 separate pieces"
+ ],
+ "purity": {
+  "changed_in_zone": 135636,
+  "changed_outside_zone": 0,
+  "ratio_out_in": 0.0
+ },
+ "components_dropped_small": 57,
+ "specks_removed": 6,
+ "hair_pivot": "#110e0c",
+ "back_px": 0,
+ "layers": [
+  {
+   "name": "woman-hair-high_puff",
+   "size": [
+    512,
+    512
+   ],
+   "alpha_px": 21941,
+   "opaque_px": 19470,
+   "bbox": [
+    87,
+    7,
+    431,
+    500
+   ],
+   "border_touch": false,
+   "white_left_px": 0,
+   "components": 11
+  }
+ ],
+ "files": {
+  "front": [
+   "/workspace/d9/sandbox/studio/L/woman-hair-high_puff-c.png",
+   "/workspace/d9/sandbox/studio/L/woman-hair-high_puff-m.png"
+  ]
+ },
+ "seconds": 2.5,
+ "auto_pass": true
+}

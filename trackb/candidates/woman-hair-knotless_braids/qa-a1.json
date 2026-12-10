@@ -1,0 +1,78 @@
+{
+ "id": "woman-hair-knotless_braids",
+ "attempt": 1,
+ "raw": "trackb/raw/woman-hair-knotless_braids-a1.jpg",
+ "registration": {
+  "matches": 390,
+  "inliers": 347,
+  "scale": 1.0208,
+  "rot_deg": 0.159,
+  "tx": -10.85,
+  "ty": -12.09,
+  "resid_px_median": 0.776,
+  "method": "orb"
+ },
+ "issues": [],
+ "notes": [
+  "woman-hair-knotless_braids: 100 separate pieces"
+ ],
+ "purity": {
+  "changed_in_zone": 164488,
+  "changed_outside_zone": 14166,
+  "ratio_out_in": 0.086
+ },
+ "components_dropped_small": 17,
+ "specks_removed": 5,
+ "hair_pivot": "#181411",
+ "back_px": 72427,
+ "layers": [
+  {
+   "name": "woman-hair-knotless_braids",
+   "size": [
+    512,
+    512
+   ],
+   "alpha_px": 19236,
+   "opaque_px": 10592,
+   "bbox": [
+    76,
+    90,
+    435,
+    506
+   ],
+   "border_touch": false,
+   "white_left_px": 0,
+   "components": 100
+  },
+  {
+   "name": "woman-hair-knotless_braids-back",
+   "size": [
+    512,
+    512
+   ],
+   "alpha_px": 14559,
+   "opaque_px": 11178,
+   "bbox": [
+    76,
+    203,
+    435,
+    506
+   ],
+   "border_touch": false,
+   "white_left_px": 0,
+   "components": 4
+  }
+ ],
+ "files": {
+  "front": [
+   "/workspace/d9/sandbox/studio/L/woman-hair-knotless_braids-c.png",
+   "/workspace/d9/sandbox/studio/L/woman-hair-knotless_braids-m.png"
+  ],
+  "back": [
+   "/workspace/d9/sandbox/studio/L/woman-hair-knotless_braids-back-c.png",
+   "/workspace/d9/sandbox/studio/L/woman-hair-knotless_braids-back-m.png"
+  ]
+ },
+ "seconds": 2.8,
+ "auto_pass": true
+}

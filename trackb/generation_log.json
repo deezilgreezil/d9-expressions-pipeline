@@ -1,0 +1,111 @@
+[
+ {
+  "id": "man-headwear-durag",
+  "attempt": 1,
+  "prompt": "Edit this exact image. Add a smooth black satin durag tied on his head, covering the top of the head down to the forehead just above the eyebrows, ties tucked behind. (feasibility wording)",
+  "raw": "trackb/raw/man-headwear-durag-a1.jpg",
+  "mtime_local": "2026-12-10 14:48"
+ },
+ {
+  "id": "man-hair-shoulder_twists",
+  "prompt": "Edit this exact image. Give him medium-length natural black two-strand twists that hang down past his ears to just above his shoulders, with a natural hairline at the forehead and the twists falling behind his ears and behind his neck. Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, clothing, the same framing, position and scale, and the same plain pure white background. Same glossy 3D stylized cartoon render style and the same soft studio lighting. No text, no extra objects.",
+  "attempt": 1,
+  "at": "2026-12-10T20:55:37.056Z",
+  "raw": "trackb/raw/man-hair-shoulder_twists-a1.jpg",
+  "mtime_local": "2026-12-10 14:55"
+ },
+ {
+  "id": "man-facial_hair-chin_strap",
+  "prompt": "Edit this exact image. Add a neat short black chin-strap beard that follows the jawline from ear to ear, connected to a thin trimmed mustache. Mouth, lips and expression unchanged. Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, clothing, the same framing, position and scale, and the same plain pure white background. Same glossy 3D stylized cartoon render style and the same soft studio lighting. No text, no extra objects.",
+  "attempt": 1,
+  "at": "2026-12-10T20:55:37.056Z",
+  "raw": "trackb/raw/man-facial_hair-chin_strap-a1.jpg",
+  "mtime_local": "2026-12-10 14:55"
+ },
+ {
+  "id": "man-glasses-shades",
+  "prompt": "Edit this exact image. Add black rectangular sunglasses with thick black frames and fully opaque, very dark smoked lenses that completely hide his eyes, sitting on his nose at eye level. Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, clothing, the same framing, position and scale, and the same plain pure white background. Same glossy 3D stylized cartoon render style and the same soft studio lighting. No text, no extra objects.",
+  "attempt": 1,
+  "at": "2026-12-10T20:55:37.056Z",
+  "raw": "trackb/raw/man-glasses-shades-a1.jpg",
+  "mtime_local": "2026-12-10 14:55"
+ },
+ {
+  "id": "woman-hair-high_puff",
+  "prompt": "Edit this exact image. Give her black natural 4C hair pulled up into a big round high puff on top of her head, with smooth edges at the hairline. Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, clothing, the same framing, position and scale, and the same plain pure white background. Same glossy 3D stylized cartoon render style and the same soft studio lighting. No text, no extra objects.",
+  "attempt": 1,
+  "at": "2026-12-10T20:55:37.056Z",
+  "raw": "trackb/raw/woman-hair-high_puff-a1.jpg",
+  "mtime_local": "2026-12-10 14:55"
+ },
+ {
+  "id": "woman-hair-knotless_braids",
+  "prompt": "Edit this exact image. Give her long black knotless box braids parted in the middle that fall down behind her shoulders and back, a few braids falling behind her ears. Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, clothing, the same framing, position and scale, and the same plain pure white background. Same glossy 3D stylized cartoon render style and the same soft studio lighting. No text, no extra objects.",
+  "attempt": 1,
+  "at": "2026-12-10T20:55:37.056Z",
+  "raw": "trackb/raw/woman-hair-knotless_braids-a1.jpg",
+  "mtime_local": "2026-12-10 14:55"
+ },
+ {
+  "id": "woman-headwear-headwrap",
+  "prompt": "Edit this exact image. Add a black fabric African-style headwrap tied with a knot at the top of her head, covering her whole head down to just above her eyebrows. Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, clothing, the same framing, position and scale, and the same plain pure white background. Same glossy 3D stylized cartoon render style and the same soft studio lighting. No text, no extra objects.",
+  "attempt": 1,
+  "at": "2026-12-10T20:55:37.056Z",
+  "raw": "trackb/raw/woman-headwear-headwrap-a1.jpg",
+  "mtime_local": "2026-12-10 14:55"
+ },
+ {
+  "id": "woman-glasses-shades_cateye",
+  "prompt": "Edit this exact image. Add black cat-eye sunglasses with fully opaque, very dark lenses that completely hide her eyes, sitting at eye level. Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, clothing, the same framing, position and scale, and the same plain pure white background. Same glossy 3D stylized cartoon render style and the same soft studio lighting. No text, no extra objects.",
+  "attempt": 1,
+  "at": "2026-12-10T20:55:37.056Z",
+  "raw": "trackb/raw/woman-glasses-shades_cateye-a1.jpg",
+  "mtime_local": "2026-12-10 14:55"
+ },
+ {
+  "id": "woman-outfit-turtleneck",
+  "prompt": "Edit this exact image. Replace her blazer with a chunky oversized black knit turtleneck sweater with the same broad shoulder width and the same bottom edge as the blazer. Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, clothing, the same framing, position and scale, and the same plain pure white background. Same glossy 3D stylized cartoon render style and the same soft studio lighting. No text, no extra objects.",
+  "attempt": 1,
+  "at": "2026-12-10T20:55:37.056Z",
+  "raw": "trackb/raw/woman-outfit-turtleneck-a1.jpg",
+  "mtime_local": "2026-12-10 14:55"
+ },
+ {
+  "id": "woman-earrings-gold_hoops",
+  "prompt": "Edit this exact image. Add large thin gold hoop earrings hanging from both earlobes. Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, clothing, the same framing, position and scale, and the same plain pure white background. Same glossy 3D stylized cartoon render style and the same soft studio lighting. No text, no extra objects.",
+  "attempt": 1,
+  "at": "2026-12-10T20:55:37.056Z",
+  "raw": "trackb/raw/woman-earrings-gold_hoops-a1.jpg",
+  "mtime_local": "2026-12-10 14:55"
+ },
+ {
+  "id": "woman-expression-big_smile",
+  "prompt": "Edit this exact image. Change only her facial expression to a big happy open-mouth smile showing her upper teeth, with slightly squinted smiling eyes and raised cheeks. Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, clothing, the same framing, position and scale, and the same plain pure white background. Same glossy 3D stylized cartoon render style and the same soft studio lighting. No text, no extra objects.",
+  "attempt": 1,
+  "at": "2026-12-10T20:55:37.056Z",
+  "raw": "trackb/raw/woman-expression-big_smile-a1.jpg",
+  "mtime_local": "2026-12-10 14:55"
+ },
+ {
+  "id": "man-necklaces-gold_rope",
+  "prompt": "Edit this exact image. Add a thick gold rope chain necklace resting on his chest just below the collar, over the jacket. Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, clothing, the same framing, position and scale, and the same plain pure white background. Same glossy 3D stylized cartoon render style and the same soft studio lighting. No text, no extra objects.",
+  "attempt": 1,
+  "at": "2026-12-10T20:55:37.056Z",
+  "raw": "trackb/raw/man-necklaces-gold_rope-a1.jpg",
+  "mtime_local": "2026-12-10 14:55"
+ },
+ {
+  "id": "woman-expression-big_smile",
+  "attempt": 2,
+  "prompt": "Edit this exact image. Change ONLY her facial expression: a big happy open-mouth smile showing her upper teeth, with gently squinted smiling eyes and slightly raised cheeks. Her head must stay exactly the same size, shape and position; do not move or resize the head, ears, neck or body. Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, clothing, the same framing, position and scale, and the same plain pure white background. Same glossy 3D stylized cartoon render style and the same soft studio lighting. No text, no extra objects.",
+  "raw": "trackb/raw/woman-expression-big_smile-a2.jpg",
+  "mtime_local": "2026-12-10 14:59"
+ },
+ {
+  "id": "hand-thumbs_up",
+  "attempt": 1,
+  "prompt": "(see tools/pipeline/hand.py header; reference: approved hand-zpb t0)",
+  "raw": "trackb/raw/hand-thumbs_up-a1.jpg",
+  "mtime_local": "2026-12-10 15:06"
+ }
+]

@@ -1,0 +1,153 @@
+{
+ "version": 1,
+ "note": "D9-GROK-003 Phase 1 hero garments (STICKER-PHASE1-MANIFEST sec. 2.1 / 6 Batch 1). Org-dressed, letter-free chest, studio palette from the Gemini studio ORGS table (d9-studio-dec8). Every garment is an edit of the approved universal template (MODULAR-ENGINE-v2 C1: varsity for men, blazer/cardigan for women).",
+ "prompt_prefix": "Edit this exact image. ",
+ "prompt_suffix": " Keep EVERYTHING else pixel-identical: the same face, eyes, brows, nose, lips, skin, ears, bald head, the same framing, position and scale, and the same plain pure white background. Same glossy stylized polished 3D animated-movie character render style (NOT photorealistic, NOT flat illustration) and the same soft studio lighting. Absolutely no letters, no text, no numbers, no logos, no patches or emblems anywhere on the clothing.",
+ "assets": [
+  {
+   "id": "man-outfit-kap_varsity",
+   "character": "man",
+   "category": "outfit",
+   "variant": "kap_varsity",
+   "org": "kap",
+   "gap": "Phase 1 hero: Kappa Alpha Psi (man), studio palette crimson #A6192E / cream #F5F0E1",
+   "change": "Replace his black varsity jacket with a deep crimson red varsity jacket (crimson #A6192E) with cream white (#F5F0E1) ribbed knit collar, cuffs and waistband with thin crimson stripes, and cream snap buttons, over the same black t-shirt. Plain smooth chest panels. Same broad shoulder width, same sleeve length and the same bottom edge as the original jacket."
+  },
+  {
+   "id": "man-outfit-opp_varsity",
+   "character": "man",
+   "category": "outfit",
+   "variant": "opp_varsity",
+   "org": "opp",
+   "gap": "Phase 1 hero: Omega Psi Phi (man), studio palette purple #5B2C86 / old gold #D4AF37",
+   "change": "Replace his black varsity jacket with a royal purple varsity jacket (purple #5B2C86) with old gold (#D4AF37) ribbed knit collar, cuffs and waistband with thin purple stripes, and gold snap buttons, over the same black t-shirt. Plain smooth chest panels. Same broad shoulder width, same sleeve length and the same bottom edge as the original jacket."
+  },
+  {
+   "id": "man-outfit-apa_varsity",
+   "character": "man",
+   "category": "outfit",
+   "variant": "apa_varsity",
+   "org": "apa",
+   "gap": "Phase 1 hero: Alpha Phi Alpha (man), studio palette black #141414 / old gold #D4AF37 (Master Prompt v2 replication: black and old-gold)",
+   "change": "Replace his black varsity jacket with a black varsity jacket (black #141414) with old gold (#D4AF37) ribbed knit collar, cuffs and waistband with thin black stripes, and gold snap buttons, over the same black t-shirt. Plain smooth chest panels. Same broad shoulder width, same sleeve length and the same bottom edge as the original jacket."
+  },
+  {
+   "id": "man-outfit-ipt_varsity",
+   "character": "man",
+   "category": "outfit",
+   "variant": "ipt_varsity",
+   "org": "ipt",
+   "gap": "Phase 1 hero: Iota Phi Theta (man), studio palette charcoal brown #5A3E2B / gilded gold #D4AF37",
+   "change": "Replace his black varsity jacket with a dark chocolate brown varsity jacket (brown #5A3E2B) with gilded gold (#D4AF37) ribbed knit collar, cuffs and waistband with thin brown stripes, and gold snap buttons, over the same black t-shirt. Plain smooth chest panels. Same broad shoulder width, same sleeve length and the same bottom edge as the original jacket."
+  },
+  {
+   "id": "woman-outfit-zpb_blazer",
+   "character": "woman",
+   "category": "outfit",
+   "variant": "zpb_blazer",
+   "org": "zpb",
+   "gap": "Phase 1 hero: Zeta Phi Beta (woman), studio palette royal blue #003DA5 / white #FFFFFF",
+   "change": "Replace her black blazer with a royal blue tailored blazer (royal blue #003DA5) with crisp white (#FFFFFF) piping along the lapel edges, over the same black top. Plain smooth fabric. Same broad shoulder width, same lapel shape and the same bottom edge as the original blazer."
+  },
+  {
+   "id": "woman-outfit-sgr_cardigan",
+   "character": "woman",
+   "category": "outfit",
+   "variant": "sgr_cardigan",
+   "org": "sgr",
+   "gap": "Phase 1 hero: Sigma Gamma Rho (woman), studio palette royal blue #0033A0 / gold #FFD100",
+   "change": "Replace her black blazer with a royal blue fine-knit cardigan jacket (royal blue #0033A0) with a bright gold (#FFD100) ribbed knit trim band along the front opening and neckline, open over the same black top. Same broad shoulder width and the same bottom edge as the original blazer."
+  }
+ ],
+ "source_swatches": "Gemini studio ORGS table (03 Deliveries - Gemini (Studio)/d9-studio-dec8-2026-12-08/index.html). The artifact's own studio definitions are not in the supplied files; confirm swatches.",
+ "source_letters": "STICKER-PHASE1-MANIFEST sec. 1.1 (grounded in ASSET-POOL sec. 3)",
+ "font": {
+  "classic": "supplied/extracted/handoff/D9-Expressions-handoff/store-demo/fonts/tinos-greek-700-normal.woff2"
+ },
+ "heroes": [
+  {
+   "org": "apa",
+   "name": "Alpha Phi Alpha",
+   "letters": "ΑΦΑ",
+   "ch": "man",
+   "primary": "#D4AF37",
+   "accent": "#141414",
+   "outfit": "gk_apa_varsity",
+   "hair": "short_twists",
+   "letter_fill": "#D4AF37",
+   "letter_outline": "#141414"
+  },
+  {
+   "org": "kap",
+   "name": "Kappa Alpha Psi",
+   "letters": "ΚΑΨ",
+   "ch": "man",
+   "primary": "#A6192E",
+   "accent": "#F5F0E1",
+   "outfit": "gk_kap_varsity",
+   "hair": "fade_waves",
+   "letter_fill": "#F5F0E1",
+   "letter_outline": "#141414"
+  },
+  {
+   "org": "opp",
+   "name": "Omega Psi Phi",
+   "letters": "ΩΨΦ",
+   "ch": "man",
+   "primary": "#5B2C86",
+   "accent": "#D4AF37",
+   "outfit": "gk_opp_varsity",
+   "hair": "high_top",
+   "letter_fill": "#D4AF37",
+   "letter_outline": "#141414"
+  },
+  {
+   "org": "ipt",
+   "name": "Iota Phi Theta",
+   "letters": "ΙΦΘ",
+   "ch": "man",
+   "primary": "#5A3E2B",
+   "accent": "#D4AF37",
+   "outfit": "gk_ipt_varsity",
+   "hair": "curly_top",
+   "letter_fill": "#D4AF37",
+   "letter_outline": "#141414"
+  },
+  {
+   "org": "zpb",
+   "name": "Zeta Phi Beta",
+   "letters": "ΖΦΒ",
+   "ch": "woman",
+   "primary": "#003DA5",
+   "accent": "#FFFFFF",
+   "outfit": "gk_zpb_blazer",
+   "hair": "wash_and_go",
+   "letter_fill": "#FFFFFF",
+   "letter_outline": "#141414"
+  },
+  {
+   "org": "sgr",
+   "name": "Sigma Gamma Rho",
+   "letters": "ΣΓΡ",
+   "ch": "woman",
+   "primary": "#0033A0",
+   "accent": "#FFD100",
+   "outfit": "gk_sgr_cardigan",
+   "hair": "side_part_bob",
+   "letter_fill": "#FFD100",
+   "letter_outline": "#141414"
+  }
+ ],
+ "poses": {
+  "man": {
+   "base": "smile",
+   "wink": "wink",
+   "blink": "blink",
+   "laugh": "laugh",
+   "kiss": "kiss"
+  },
+  "woman": {
+   "base": null
+  }
+ }
+}

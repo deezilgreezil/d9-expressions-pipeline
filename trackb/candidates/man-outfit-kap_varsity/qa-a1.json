@@ -1,0 +1,52 @@
+{
+ "id": "man-outfit-kap_varsity",
+ "attempt": 1,
+ "raw": "trackb/raw/man-outfit-kap_varsity-a1.jpg",
+ "registration": {
+  "matches": 514,
+  "inliers": 468,
+  "scale": 1.0006,
+  "rot_deg": 0.015,
+  "tx": -0.14,
+  "ty": 1.66,
+  "resid_px_median": 0.763,
+  "method": "orb"
+ },
+ "issues": [],
+ "notes": [],
+ "purity": {
+  "changed_in_zone": 367382,
+  "changed_outside_zone": 6757,
+  "ratio_out_in": 0.018
+ },
+ "components_dropped_small": 0,
+ "old_garment_uncovered_px": 75,
+ "layers": [
+  {
+   "name": "man-outfit-kap_varsity",
+   "size": [
+    512,
+    512
+   ],
+   "alpha_px": 68058,
+   "opaque_px": 65679,
+   "bbox": [
+    32,
+    328,
+    479,
+    504
+   ],
+   "border_touch": false,
+   "white_left_px": 0,
+   "components": 3
+  }
+ ],
+ "files": {
+  "main": [
+   "/workspace/d9/sandbox/studio/L/man-outfit-kap_varsity-c.png",
+   "/workspace/d9/sandbox/studio/L/man-outfit-kap_varsity-m.png"
+  ]
+ },
+ "seconds": 2.1,
+ "auto_pass": true
+}

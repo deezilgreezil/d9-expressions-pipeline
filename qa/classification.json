@@ -1,0 +1,1757 @@
+{
+ "classes": [
+  {
+   "layer": "brows-brows_angular",
+   "character": "woman",
+   "category": "brows",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "brows-brows_feathered",
+   "character": "woman",
+   "category": "brows",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "brows-brows_flat",
+   "character": "woman",
+   "category": "brows",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "brows-brows_soft",
+   "character": "woman",
+   "category": "brows",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "brows-brows_straight",
+   "character": "woman",
+   "category": "brows",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "brows-pilot-brows",
+   "character": "woman",
+   "category": "brows",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "earrings-earrings",
+   "character": "woman",
+   "category": "earrings",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "earrings-earrings_creole",
+   "character": "woman",
+   "category": "earrings",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "earrings-earrings_diamond",
+   "character": "woman",
+   "category": "earrings",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "earrings-earrings_drop",
+   "character": "woman",
+   "category": "earrings",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "earrings-earrings_pearl",
+   "character": "woman",
+   "category": "earrings",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "eyes-pilot-eyes",
+   "character": "woman",
+   "category": "eyes",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "glasses-cat_eye",
+   "character": "woman",
+   "category": "glasses",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "glasses-glasses",
+   "character": "woman",
+   "category": "glasses",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "glasses-glasses_aviator",
+   "character": "woman",
+   "category": "glasses",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "glasses-glasses_square",
+   "character": "woman",
+   "category": "glasses",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "glasses-glasses_sunglasses",
+   "character": "woman",
+   "category": "glasses",
+   "class": "defective",
+   "reason": "eyes and lashes visible through the dark lenses (\"sunglasses iris ghosting\", the open quality call in GROK-README)",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hair-loc_updo",
+   "character": "woman",
+   "category": "hair",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hair-side_braid",
+   "character": "woman",
+   "category": "hair",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hair-side_part_bob",
+   "character": "woman",
+   "category": "hair",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hair-wash_and_go",
+   "character": "woman",
+   "category": "hair",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hairback-loc_updo",
+   "character": "woman",
+   "category": "hairback",
+   "class": "incomplete",
+   "reason": "back-hair layer is empty (alpha 0); harmless, probably intended for an updo",
+   "technical_issues": [
+    "empty: alpha is zero everywhere"
+   ],
+   "notes": []
+  },
+  {
+   "layer": "hairback-side_braid",
+   "character": "woman",
+   "category": "hairback",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hairback-side_part_bob",
+   "character": "woman",
+   "category": "hairback",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hairback-wash_and_go",
+   "character": "woman",
+   "category": "hairback",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-aka-t0",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-aka-t1",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-aka-t2",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-aka-t3",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-aka-t4",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-aka-t5",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-aka-t6",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-apa-t0",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-apa-t1",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-apa-t2",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-apa-t3",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-apa-t4",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-apa-t5",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-apa-t6",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-dst-t0",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-dst-t1",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-dst-t2",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-dst-t3",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-dst-t4",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-dst-t5",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-dst-t6",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-ipt-t0",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-ipt-t1",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-ipt-t2",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-ipt-t3",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-ipt-t4",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-ipt-t5",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-ipt-t6",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-kap-t0",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-kap-t1",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-kap-t2",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-kap-t3",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-kap-t4",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-kap-t5",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-kap-t6",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-opp-t0",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-opp-t1",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-opp-t2",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-opp-t3",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-opp-t4",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-opp-t5",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-opp-t6",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-pbs-t0",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-pbs-t1",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-pbs-t2",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-pbs-t3",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-pbs-t4",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-pbs-t5",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-pbs-t6",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-sgr-t0",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-sgr-t1",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-sgr-t2",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-sgr-t3",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-sgr-t4",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-sgr-t5",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-sgr-t6",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-zpb-t0",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-zpb-t1",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-zpb-t2",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-zpb-t3",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-zpb-t4",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-zpb-t5",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "hand-zpb-t6",
+   "character": "shared",
+   "category": "hand",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "lips-lips_cupid",
+   "character": "woman",
+   "category": "lips",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "lips-lips_lower_full",
+   "character": "woman",
+   "category": "lips",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "lips-lips_round",
+   "character": "woman",
+   "category": "lips",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "lips-lips_thin",
+   "character": "woman",
+   "category": "lips",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "lips-pilot-lips",
+   "character": "woman",
+   "category": "lips",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-brows-brows_angled",
+   "character": "man",
+   "category": "brows",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-brows-brows_arched",
+   "character": "man",
+   "category": "brows",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-brows-brows_dense",
+   "character": "man",
+   "category": "brows",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-brows-brows_flat",
+   "character": "man",
+   "category": "brows",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-brows-brows_soft",
+   "character": "man",
+   "category": "brows",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-brows-pilot-brows",
+   "character": "man",
+   "category": "brows",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-earrings-diamond",
+   "character": "man",
+   "category": "earrings",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-earrings-drop",
+   "character": "man",
+   "category": "earrings",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-earrings-hoop",
+   "character": "man",
+   "category": "earrings",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-earrings-pearl",
+   "character": "man",
+   "category": "earrings",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-earrings-stud",
+   "character": "man",
+   "category": "earrings",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-expr-blink-brows",
+   "character": "man",
+   "category": "expr_brows",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-expr-blink-eyes",
+   "character": "man",
+   "category": "expr_eyes",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-expr-blink-lips",
+   "character": "man",
+   "category": "expr_lips",
+   "class": "unknown",
+   "reason": "light rim along the upper lip line, strongest at tone 1 (seam score step about 20/255 at the patch edge). Verify: highlight or halo?",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-expr-kiss-brows",
+   "character": "man",
+   "category": "expr_brows",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-expr-kiss-eyes",
+   "character": "man",
+   "category": "expr_eyes",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-expr-kiss-lips",
+   "character": "man",
+   "category": "expr_lips",
+   "class": "unknown",
+   "reason": "light rim along the upper lip line, strongest at tone 1 (seam score step about 20/255 at the patch edge). Verify: highlight or halo?",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-expr-laugh-brows",
+   "character": "man",
+   "category": "expr_brows",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-expr-laugh-eyes",
+   "character": "man",
+   "category": "expr_eyes",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-expr-laugh-lips",
+   "character": "man",
+   "category": "expr_lips",
+   "class": "unknown",
+   "reason": "light rim along the upper lip line, strongest at tone 1 (seam score step about 20/255 at the patch edge). Verify: highlight or halo?",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-expr-smile-brows",
+   "character": "man",
+   "category": "expr_brows",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-expr-smile-eyes",
+   "character": "man",
+   "category": "expr_eyes",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-expr-smile-lips",
+   "character": "man",
+   "category": "expr_lips",
+   "class": "unknown",
+   "reason": "light rim along the upper lip line, strongest at tone 1 (seam score step about 20/255 at the patch edge). Verify: highlight or halo?",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-expr-wink-brows",
+   "character": "man",
+   "category": "expr_brows",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-expr-wink-eyes",
+   "character": "man",
+   "category": "expr_eyes",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-expr-wink-lips",
+   "character": "man",
+   "category": "expr_lips",
+   "class": "unknown",
+   "reason": "light rim along the upper lip line, strongest at tone 1 (seam score step about 20/255 at the patch edge). Verify: highlight or halo?",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-eyes-eyes_down",
+   "character": "man",
+   "category": "eyes",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-eyes-eyes_hooded",
+   "character": "man",
+   "category": "eyes",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-eyes-eyes_round",
+   "character": "man",
+   "category": "eyes",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-eyes-eyes_wide",
+   "character": "man",
+   "category": "eyes",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-eyes-pilot-eyes",
+   "character": "man",
+   "category": "eyes",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-facial_hair-full_beard",
+   "character": "man",
+   "category": "facial_hair",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-facial_hair-goatee",
+   "character": "man",
+   "category": "facial_hair",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-facial_hair-mustache",
+   "character": "man",
+   "category": "facial_hair",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-facial_hair-stubble",
+   "character": "man",
+   "category": "facial_hair",
+   "class": "unknown",
+   "reason": "barely follows Hair colour (low m.B hair weight); CHANGELOG 2.2.0 says it blends from the edges. Needs an artistic call",
+   "technical_issues": [
+    "facial hair: few px carry hair weight (m.B), will not recolour"
+   ],
+   "notes": []
+  },
+  {
+   "layer": "man-glasses-aviator",
+   "character": "man",
+   "category": "glasses",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-glasses-round",
+   "character": "man",
+   "category": "glasses",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-glasses-square",
+   "character": "man",
+   "category": "glasses",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-glasses-sunglasses",
+   "character": "man",
+   "category": "glasses",
+   "class": "defective",
+   "reason": "eyes visible through the dark lenses (same ghosting as the woman's pair)",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-glasses-wire",
+   "character": "man",
+   "category": "glasses",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-hair-afro",
+   "character": "man",
+   "category": "hair",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-hair-braid_back",
+   "character": "man",
+   "category": "hair",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-hair-buzz",
+   "character": "man",
+   "category": "hair",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-hair-cornrows",
+   "character": "man",
+   "category": "hair",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-hair-curly_top",
+   "character": "man",
+   "category": "hair",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-hair-fade_waves",
+   "character": "man",
+   "category": "hair",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-hair-high_top",
+   "character": "man",
+   "category": "hair",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-hair-lineup",
+   "character": "man",
+   "category": "hair",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-hair-loc_bun",
+   "character": "man",
+   "category": "hair",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-hair-long_locs",
+   "character": "man",
+   "category": "hair",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": [
+    "alignment outlier vs man/hair peers: centroid offset (-1,+52) px"
+   ]
+  },
+  {
+   "layer": "man-hair-short_twists",
+   "character": "man",
+   "category": "hair",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-hair-taper",
+   "character": "man",
+   "category": "hair",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-hairback-long_locs",
+   "character": "man",
+   "category": "hairback",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-headwear-beanie",
+   "character": "man",
+   "category": "headwear",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-headwear-beret",
+   "character": "man",
+   "category": "headwear",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-headwear-bucket",
+   "character": "man",
+   "category": "headwear",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-headwear-cap",
+   "character": "man",
+   "category": "headwear",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-headwear-fedora",
+   "character": "man",
+   "category": "headwear",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-headwear-flatcap",
+   "character": "man",
+   "category": "headwear",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-lips-lips_cupid",
+   "character": "man",
+   "category": "lips",
+   "class": "unknown",
+   "reason": "light rim along the upper lip line, strongest at tone 1 (seam score step about 20/255 at the patch edge). Verify: highlight or halo?",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-lips-lips_full",
+   "character": "man",
+   "category": "lips",
+   "class": "unknown",
+   "reason": "light rim along the upper lip line, strongest at tone 1 (seam score step about 20/255 at the patch edge). Verify: highlight or halo?",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-lips-lips_thin",
+   "character": "man",
+   "category": "lips",
+   "class": "unknown",
+   "reason": "light rim along the upper lip line, strongest at tone 1 (seam score step about 20/255 at the patch edge). Verify: highlight or halo?",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-lips-lips_wide",
+   "character": "man",
+   "category": "lips",
+   "class": "unknown",
+   "reason": "light rim along the upper lip line, strongest at tone 1 (seam score step about 20/255 at the patch edge). Verify: highlight or halo?",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-lips-pilot-lips",
+   "character": "man",
+   "category": "lips",
+   "class": "unknown",
+   "reason": "light rim along the upper lip line, strongest at tone 1 (seam score step about 20/255 at the patch edge). Verify: highlight or halo?",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-model",
+   "character": "man",
+   "category": "model",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-necklaces-chain",
+   "character": "man",
+   "category": "necklaces",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-necklaces-cuban",
+   "character": "man",
+   "category": "necklaces",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-necklaces-pearl_chain",
+   "character": "man",
+   "category": "necklaces",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-necklaces-pendant",
+   "character": "man",
+   "category": "necklaces",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": [
+    "alignment outlier vs man/necklaces peers: centroid offset (+1,+46) px"
+   ]
+  },
+  {
+   "layer": "man-necklaces-silver",
+   "character": "man",
+   "category": "necklaces",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-noses-nose_button",
+   "character": "man",
+   "category": "noses",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-noses-nose_narrow",
+   "character": "man",
+   "category": "noses",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-noses-nose_sharp",
+   "character": "man",
+   "category": "noses",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-noses-nose_up",
+   "character": "man",
+   "category": "noses",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-noses-nose_wide",
+   "character": "man",
+   "category": "noses",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-noses-pilot-nose",
+   "character": "man",
+   "category": "noses",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-outfit-blazer",
+   "character": "man",
+   "category": "outfit",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-outfit-cardigan",
+   "character": "man",
+   "category": "outfit",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-outfit-crewneck",
+   "character": "man",
+   "category": "outfit",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "man-outfit-hoodie",
+   "character": "man",
+   "category": "outfit",
+   "class": "likely-approved (provenance to re-verify)",
+   "reason": "converted from APPROVED pool packs per CHANGELOG 2.1/2.2 but bytes differ from the Dec 8 L pack; no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "model",
+   "character": "woman",
+   "category": "model",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "necklaces-necklace",
+   "character": "woman",
+   "category": "necklaces",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "necklaces-necklace_chain",
+   "character": "woman",
+   "category": "necklaces",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "necklaces-necklace_pearl",
+   "character": "woman",
+   "category": "necklaces",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "necklaces-necklace_pendant",
+   "character": "woman",
+   "category": "necklaces",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "necklaces-necklace_silver",
+   "character": "woman",
+   "category": "necklaces",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "noses-nose_broad",
+   "character": "woman",
+   "category": "noses",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "noses-nose_button",
+   "character": "woman",
+   "category": "noses",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "noses-nose_defined",
+   "character": "woman",
+   "category": "noses",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "noses-nose_narrow",
+   "character": "woman",
+   "category": "noses",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "noses-nose_upturned",
+   "character": "woman",
+   "category": "noses",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "noses-pilot-nose",
+   "character": "woman",
+   "category": "noses",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "outfit-cardigan",
+   "character": "woman",
+   "category": "outfit",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "outfit-crewneck",
+   "character": "woman",
+   "category": "outfit",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "outfit-hoodie",
+   "character": "woman",
+   "category": "outfit",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  },
+  {
+   "layer": "outfit-varsity",
+   "character": "woman",
+   "category": "outfit",
+   "class": "likely-approved",
+   "reason": "byte-identical to the APPROVED Dec 8 L pack (00 Specs and Briefs); no visual issue found",
+   "technical_issues": [],
+   "notes": []
+  }
+ ],
+ "system_findings": [
+  {
+   "id": "HEADWEAR-HAIR",
+   "severity": "High",
+   "finding": "No hat-suppresses-hair-front rule in live d9core.js (MODULAR-ENGINE-v2 B4 requires one per headwear asset). By visual count, roughly 18-24 of 78 man hat x hair pairs show poke-through: afro, curly_top and loc_bun with every hat, plus some twists and high-top pairs. The APPROVED Dec 8 man L pack carries headwear-beanie-suppress-afro-m.png and a \"suppress\" key in its layers.json, but live dropped both and the live engine has no suppress support.",
+   "evidence": "qa/contact_sheets/hats_x_hair_man.png, qa/renders/zoom/zoom_sheet.png"
+  },
+  {
+   "id": "TONE-EDGE",
+   "severity": "High",
+   "finding": "Unrecoloured or orange rim at the hairline, temples, ears, under the nose and around the lips at tone 6 (and a light rim at tone 1). Faint rectangular face-part patch lines on the woman at tone 6. Matches the \"man forehead/eye-line seam in v2.2.0\" in GROK-DEPLOY. Fails the STICKER-PHASE1 tone 1/6 safeguard.",
+   "evidence": "qa/renders/zoom2/z.png, qa/renders/zoom/tones_zoom.png, qa/seam_check.json"
+  },
+  {
+   "id": "MAN-HAIRBACK",
+   "severity": "Medium",
+   "finding": "APPROVED man L pack has back-hair layers for all 12 styles; live ships only long_locs (CHANGELOG: \"ship without a back layer, as delivered\"). Conflict between the pack and live.",
+   "evidence": "qa/live_vs_supplied_L.json"
+  },
+  {
+   "id": "EXPORT-SIZE",
+   "severity": "Medium",
+   "finding": "Live export is 512x512 only; STICKER-PHASE1 3.5 requires master native (1254) + 1024x1024. No 1254 masters on the server.",
+   "evidence": "live-mirror/studio.js stickerCanvas()"
+  },
+  {
+   "id": "WOMAN-LAG",
+   "severity": "Medium",
+   "finding": "Woman live library trails the pool: 4 of 9 pre-expansion hair, eyes pilot only, no headwear or expressions; the 2.2.1 package (77 parts) built Dec 8 is not deployed.",
+   "evidence": "GROK-DEPLOY-2026-12-08.md"
+  },
+  {
+   "id": "TONE0",
+   "severity": "Low (artistic)",
+   "finding": "Native pivot shade (#bd805b, shown as Shade 4) is visibly more orange than the ladder around it.",
+   "evidence": "qa/contact_sheets/tones_*.png"
+  },
+  {
+   "id": "PACK-CORRUPT",
+   "severity": "Low",
+   "finding": "Supplied Drive pack D9-LIVE-3D-woman-approved-parts-L-2026-12-08.zip has a truncated hand-zpb-t4-c.png (32,768 bytes, undecodable). The live copy is fine.",
+   "evidence": "qa/live_vs_supplied_L.json"
+  }
+ ]
+}

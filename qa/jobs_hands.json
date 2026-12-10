@@ -1,0 +1,1136 @@
+[
+ {
+  "file": "hand__aka__t0.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 0,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "aka"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__aka__t1.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 1,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "aka"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__aka__t2.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 2,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "aka"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__aka__t3.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 3,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "aka"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__aka__t4.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 4,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "aka"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__aka__t5.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 5,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "aka"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__aka__t6.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 6,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "aka"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__apa__t0.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 0,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "apa"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__apa__t1.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 1,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "apa"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__apa__t2.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 2,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "apa"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__apa__t3.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 3,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "apa"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__apa__t4.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 4,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "apa"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__apa__t5.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 5,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "apa"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__apa__t6.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 6,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "apa"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__dst__t0.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 0,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "dst"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__dst__t1.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 1,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "dst"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__dst__t2.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 2,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "dst"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__dst__t3.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 3,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "dst"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__dst__t4.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 4,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "dst"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__dst__t5.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 5,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "dst"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__dst__t6.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 6,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "dst"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__ipt__t0.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 0,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "ipt"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__ipt__t1.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 1,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "ipt"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__ipt__t2.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 2,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "ipt"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__ipt__t3.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 3,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "ipt"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__ipt__t4.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 4,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "ipt"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__ipt__t5.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 5,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "ipt"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__ipt__t6.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 6,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "ipt"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__kap__t0.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 0,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "kap"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__kap__t1.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 1,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "kap"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__kap__t2.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 2,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "kap"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__kap__t3.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 3,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "kap"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__kap__t4.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 4,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "kap"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__kap__t5.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 5,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "kap"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__kap__t6.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 6,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "kap"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__opp__t0.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 0,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "opp"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__opp__t1.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 1,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "opp"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__opp__t2.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 2,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "opp"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__opp__t3.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 3,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "opp"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__opp__t4.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 4,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "opp"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__opp__t5.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 5,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "opp"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__opp__t6.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 6,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "opp"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__pbs__t0.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 0,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "pbs"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__pbs__t1.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 1,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "pbs"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__pbs__t2.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 2,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "pbs"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__pbs__t3.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 3,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "pbs"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__pbs__t4.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 4,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "pbs"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__pbs__t5.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 5,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "pbs"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__pbs__t6.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 6,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "pbs"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__sgr__t0.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 0,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "sgr"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__sgr__t1.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 1,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "sgr"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__sgr__t2.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 2,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "sgr"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__sgr__t3.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 3,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "sgr"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__sgr__t4.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 4,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "sgr"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__sgr__t5.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 5,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "sgr"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__sgr__t6.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 6,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "sgr"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__zpb__t0.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 0,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "zpb"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__zpb__t1.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 1,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "zpb"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__zpb__t2.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 2,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "zpb"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__zpb__t3.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 3,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "zpb"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__zpb__t4.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 4,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "zpb"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__zpb__t5.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 5,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "zpb"
+  },
+  "size": 512
+ },
+ {
+  "file": "hand__zpb__t6.png",
+  "state": {
+   "ch": "woman",
+   "sel": {
+    "brows": "pilot-brows",
+    "noses": "pilot-nose",
+    "lips": "pilot-lips",
+    "eyes": "pilot-eyes",
+    "hair": "wash_and_go"
+   },
+   "tone": 6,
+   "hairColor": null,
+   "outfitColor": null,
+   "hand": "zpb"
+  },
+  "size": 512
+ }
+]

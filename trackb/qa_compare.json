@@ -1,0 +1,1999 @@
+{
+ "hat_poke_px": {
+  "beanie+afro": {
+   "before": 6843,
+   "after": 0
+  },
+  "beanie+gk_shoulder_twists": {
+   "before": null,
+   "after": 0
+  },
+  "beanie+high_top": {
+   "before": 878,
+   "after": 0
+  },
+  "beanie+loc_bun": {
+   "before": 4591,
+   "after": 0
+  },
+  "beanie+long_locs": {
+   "before": 2842,
+   "after": 0
+  },
+  "beanie+short_twists": {
+   "before": 1315,
+   "after": 0
+  },
+  "beret+afro": {
+   "before": 6879,
+   "after": 2
+  },
+  "beret+gk_shoulder_twists": {
+   "before": null,
+   "after": 1
+  },
+  "beret+high_top": {
+   "before": 603,
+   "after": 0
+  },
+  "beret+loc_bun": {
+   "before": 4136,
+   "after": 0
+  },
+  "beret+long_locs": {
+   "before": 2328,
+   "after": 2
+  },
+  "beret+short_twists": {
+   "before": 741,
+   "after": 0
+  },
+  "bucket+afro": {
+   "before": 8932,
+   "after": 749
+  },
+  "bucket+gk_shoulder_twists": {
+   "before": null,
+   "after": 433
+  },
+  "bucket+high_top": {
+   "before": 124,
+   "after": 0
+  },
+  "bucket+loc_bun": {
+   "before": 3634,
+   "after": 4
+  },
+  "bucket+long_locs": {
+   "before": 3242,
+   "after": 642
+  },
+  "bucket+short_twists": {
+   "before": 555,
+   "after": 6
+  },
+  "cap+afro": {
+   "before": 6630,
+   "after": 6
+  },
+  "cap+gk_shoulder_twists": {
+   "before": null,
+   "after": 6
+  },
+  "cap+high_top": {
+   "before": 1134,
+   "after": 0
+  },
+  "cap+loc_bun": {
+   "before": 4898,
+   "after": 6
+  },
+  "cap+long_locs": {
+   "before": 2859,
+   "after": 6
+  },
+  "cap+short_twists": {
+   "before": 1522,
+   "after": 6
+  },
+  "fedora+afro": {
+   "before": 5913,
+   "after": 7
+  },
+  "fedora+gk_shoulder_twists": {
+   "before": null,
+   "after": 7
+  },
+  "fedora+high_top": {
+   "before": 1304,
+   "after": 0
+  },
+  "fedora+loc_bun": {
+   "before": 1968,
+   "after": 7
+  },
+  "fedora+long_locs": {
+   "before": 1755,
+   "after": 7
+  },
+  "fedora+short_twists": {
+   "before": 1550,
+   "after": 7
+  },
+  "flatcap+afro": {
+   "before": 7344,
+   "after": 0
+  },
+  "flatcap+gk_shoulder_twists": {
+   "before": null,
+   "after": 0
+  },
+  "flatcap+high_top": {
+   "before": 1418,
+   "after": 0
+  },
+  "flatcap+loc_bun": {
+   "before": 5089,
+   "after": 0
+  },
+  "flatcap+long_locs": {
+   "before": 3314,
+   "after": 0
+  },
+  "flatcap+short_twists": {
+   "before": 1763,
+   "after": 0
+  },
+  "gk_durag+afro": {
+   "before": null,
+   "after": 0
+  },
+  "gk_durag+gk_shoulder_twists": {
+   "before": null,
+   "after": 0
+  },
+  "gk_durag+high_top": {
+   "before": null,
+   "after": 0
+  },
+  "gk_durag+loc_bun": {
+   "before": null,
+   "after": 0
+  },
+  "gk_durag+long_locs": {
+   "before": null,
+   "after": 0
+  },
+  "gk_durag+short_twists": {
+   "before": null,
+   "after": 0
+  }
+ },
+ "tone_rim_t6_px": {
+  "man:afro": {
+   "before": 0,
+   "after": 0,
+   "track": "A"
+  },
+  "man:beard-full_beard": {
+   "before": 2,
+   "after": 0,
+   "track": "A"
+  },
+  "man:beard-gk_chin_strap": {
+   "before": 1,
+   "after": 0,
+   "track": "B"
+  },
+  "man:beard-goatee": {
+   "before": 27,
+   "after": 19,
+   "track": "A"
+  },
+  "man:beard-mustache": {
+   "before": 0,
+   "after": 0,
+   "track": "A"
+  },
+  "man:beard-stubble": {
+   "before": 0,
+   "after": 0,
+   "track": "A"
+  },
+  "man:braid_back": {
+   "before": 147,
+   "after": 128,
+   "track": "A"
+  },
+  "man:buzz": {
+   "before": 44,
+   "after": 11,
+   "track": "A"
+  },
+  "man:cornrows": {
+   "before": 158,
+   "after": 117,
+   "track": "A"
+  },
+  "man:curly_top": {
+   "before": 168,
+   "after": 129,
+   "track": "A"
+  },
+  "man:fade_waves": {
+   "before": 357,
+   "after": 265,
+   "track": "A"
+  },
+  "man:gk_shoulder_twists": {
+   "before": 1,
+   "after": 0,
+   "track": "B"
+  },
+  "man:high_top": {
+   "before": 31,
+   "after": 21,
+   "track": "A"
+  },
+  "man:lineup": {
+   "before": 44,
+   "after": 24,
+   "track": "A"
+  },
+  "man:loc_bun": {
+   "before": 59,
+   "after": 45,
+   "track": "A"
+  },
+  "man:long_locs": {
+   "before": 16,
+   "after": 13,
+   "track": "A"
+  },
+  "man:short_twists": {
+   "before": 0,
+   "after": 0,
+   "track": "A"
+  },
+  "man:taper": {
+   "before": 147,
+   "after": 80,
+   "track": "A"
+  },
+  "woman:gk_high_puff": {
+   "before": 0,
+   "after": 0,
+   "track": "B"
+  },
+  "woman:gk_knotless_braids": {
+   "before": 0,
+   "after": 0,
+   "track": "B"
+  },
+  "woman:loc_updo": {
+   "before": 6,
+   "after": 0,
+   "track": "A"
+  },
+  "woman:side_braid": {
+   "before": 0,
+   "after": 0,
+   "track": "A"
+  },
+  "woman:side_part_bob": {
+   "before": 1,
+   "after": 0,
+   "track": "A"
+  },
+  "woman:wash_and_go": {
+   "before": 0,
+   "after": 0,
+   "track": "A"
+  }
+ },
+ "layer_qa": [
+  {
+   "ch": "woman",
+   "cat": "noses",
+   "L": "noses-nose_broad",
+   "track": "A",
+   "alpha_px": 3552,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "noses",
+   "L": "noses-nose_button",
+   "track": "A",
+   "alpha_px": 3552,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "noses",
+   "L": "noses-nose_defined",
+   "track": "A",
+   "alpha_px": 3552,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "noses",
+   "L": "noses-nose_narrow",
+   "track": "A",
+   "alpha_px": 3552,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "noses",
+   "L": "noses-nose_upturned",
+   "track": "A",
+   "alpha_px": 3552,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "noses",
+   "L": "noses-pilot-nose",
+   "track": "A",
+   "alpha_px": 3552,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "lips",
+   "L": "lips-lips_cupid",
+   "track": "A",
+   "alpha_px": 4257,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "lips",
+   "L": "lips-lips_lower_full",
+   "track": "A",
+   "alpha_px": 4259,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "lips",
+   "L": "lips-lips_round",
+   "track": "A",
+   "alpha_px": 4258,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "lips",
+   "L": "lips-lips_thin",
+   "track": "A",
+   "alpha_px": 4253,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "lips",
+   "L": "lips-pilot-lips",
+   "track": "A",
+   "alpha_px": 4257,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "eyes",
+   "L": "eyes-pilot-eyes",
+   "track": "A",
+   "alpha_px": 6991,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "brows",
+   "L": "brows-brows_angular",
+   "track": "A",
+   "alpha_px": 4978,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "brows",
+   "L": "brows-brows_feathered",
+   "track": "A",
+   "alpha_px": 4987,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "brows",
+   "L": "brows-brows_flat",
+   "track": "A",
+   "alpha_px": 4988,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "brows",
+   "L": "brows-brows_soft",
+   "track": "A",
+   "alpha_px": 4987,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "brows",
+   "L": "brows-brows_straight",
+   "track": "A",
+   "alpha_px": 4987,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "brows",
+   "L": "brows-pilot-brows",
+   "track": "A",
+   "alpha_px": 4983,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "hair",
+   "L": "hair-loc_updo",
+   "track": "A",
+   "alpha_px": 12394,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 1,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "hair-back",
+   "L": "hairback-loc_updo",
+   "track": "A",
+   "alpha_px": 0,
+   "empty": true,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "hair",
+   "L": "hair-side_braid",
+   "track": "A",
+   "alpha_px": 13094,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 24,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "hair-back",
+   "L": "hairback-side_braid",
+   "track": "A",
+   "alpha_px": 4275,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "hair",
+   "L": "hair-side_part_bob",
+   "track": "A",
+   "alpha_px": 14825,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 57,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "hair-back",
+   "L": "hairback-side_part_bob",
+   "track": "A",
+   "alpha_px": 8947,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "hair",
+   "L": "hair-wash_and_go",
+   "track": "A",
+   "alpha_px": 26690,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 13,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "hair-back",
+   "L": "hairback-wash_and_go",
+   "track": "A",
+   "alpha_px": 19269,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "hair",
+   "L": "woman-hair-high_puff",
+   "track": "B",
+   "alpha_px": 21941,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 7,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "hair",
+   "L": "woman-hair-knotless_braids",
+   "track": "B",
+   "alpha_px": 19236,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 75,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "hair-back",
+   "L": "woman-hair-knotless_braids-back",
+   "track": "B",
+   "alpha_px": 14559,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "outfit",
+   "L": "outfit-cardigan",
+   "track": "A",
+   "alpha_px": 52470,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "outfit",
+   "L": "outfit-crewneck",
+   "track": "A",
+   "alpha_px": 51136,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "outfit",
+   "L": "outfit-hoodie",
+   "track": "A",
+   "alpha_px": 54670,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "outfit",
+   "L": "outfit-varsity",
+   "track": "A",
+   "alpha_px": 51791,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "outfit",
+   "L": "woman-outfit-turtleneck",
+   "track": "B",
+   "alpha_px": 56680,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "glasses",
+   "L": "glasses-cat_eye",
+   "track": "A",
+   "alpha_px": 2242,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 53,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "glasses",
+   "L": "glasses-glasses",
+   "track": "A",
+   "alpha_px": 560,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 10,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "glasses",
+   "L": "glasses-glasses_aviator",
+   "track": "A",
+   "alpha_px": 811,
+   "empty": false,
+   "border": false,
+   "white_px": 3,
+   "stray_lt8px": 23,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "glasses",
+   "L": "glasses-glasses_square",
+   "track": "A",
+   "alpha_px": 2167,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 47,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "glasses",
+   "L": "glasses-glasses_sunglasses",
+   "track": "A",
+   "alpha_px": 5242,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 5,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "glasses",
+   "L": "woman-glasses-shades_cateye",
+   "track": "B",
+   "alpha_px": 6708,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "earrings",
+   "L": "earrings-earrings",
+   "track": "A",
+   "alpha_px": 125,
+   "empty": false,
+   "border": false,
+   "white_px": 1,
+   "stray_lt8px": 1,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "earrings",
+   "L": "earrings-earrings_creole",
+   "track": "A",
+   "alpha_px": 276,
+   "empty": false,
+   "border": false,
+   "white_px": 3,
+   "stray_lt8px": 10,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "earrings",
+   "L": "earrings-earrings_diamond",
+   "track": "A",
+   "alpha_px": 141,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 16,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "earrings",
+   "L": "earrings-earrings_drop",
+   "track": "A",
+   "alpha_px": 671,
+   "empty": false,
+   "border": false,
+   "white_px": 15,
+   "stray_lt8px": 4,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "earrings",
+   "L": "earrings-earrings_pearl",
+   "track": "A",
+   "alpha_px": 214,
+   "empty": false,
+   "border": false,
+   "white_px": 8,
+   "stray_lt8px": 7,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "earrings",
+   "L": "woman-earrings-gold_hoops",
+   "track": "B",
+   "alpha_px": 1865,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "necklaces",
+   "L": "necklaces-necklace",
+   "track": "A",
+   "alpha_px": 310,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "necklaces",
+   "L": "necklaces-necklace_chain",
+   "track": "A",
+   "alpha_px": 1909,
+   "empty": false,
+   "border": false,
+   "white_px": 5,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "necklaces",
+   "L": "necklaces-necklace_pearl",
+   "track": "A",
+   "alpha_px": 768,
+   "empty": false,
+   "border": false,
+   "white_px": 22,
+   "stray_lt8px": 1,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "necklaces",
+   "L": "necklaces-necklace_pendant",
+   "track": "A",
+   "alpha_px": 338,
+   "empty": false,
+   "border": false,
+   "white_px": 6,
+   "stray_lt8px": 1,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "necklaces",
+   "L": "necklaces-necklace_silver",
+   "track": "A",
+   "alpha_px": 242,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "headwear",
+   "L": "woman-headwear-headwrap",
+   "track": "B",
+   "alpha_px": 16426,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "expression-eyes",
+   "L": "woman-expression-big_smile-eyes",
+   "track": "B",
+   "alpha_px": 3549,
+   "empty": false,
+   "border": false,
+   "white_px": 3,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "woman",
+   "cat": "expression-lips",
+   "L": "woman-expression-big_smile-lips",
+   "track": "B",
+   "alpha_px": 4171,
+   "empty": false,
+   "border": false,
+   "white_px": 22,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "brows",
+   "L": "man-brows-pilot-brows",
+   "track": "A",
+   "alpha_px": 5150,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "brows",
+   "L": "man-brows-brows_angled",
+   "track": "A",
+   "alpha_px": 5153,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "brows",
+   "L": "man-brows-brows_arched",
+   "track": "A",
+   "alpha_px": 5172,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "brows",
+   "L": "man-brows-brows_dense",
+   "track": "A",
+   "alpha_px": 5156,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "brows",
+   "L": "man-brows-brows_flat",
+   "track": "A",
+   "alpha_px": 5142,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "brows",
+   "L": "man-brows-brows_soft",
+   "track": "A",
+   "alpha_px": 5146,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "eyes",
+   "L": "man-eyes-pilot-eyes",
+   "track": "A",
+   "alpha_px": 6220,
+   "empty": false,
+   "border": false,
+   "white_px": 5,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "eyes",
+   "L": "man-eyes-eyes_down",
+   "track": "A",
+   "alpha_px": 6226,
+   "empty": false,
+   "border": false,
+   "white_px": 4,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "eyes",
+   "L": "man-eyes-eyes_hooded",
+   "track": "A",
+   "alpha_px": 6222,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "eyes",
+   "L": "man-eyes-eyes_round",
+   "track": "A",
+   "alpha_px": 6221,
+   "empty": false,
+   "border": false,
+   "white_px": 6,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "eyes",
+   "L": "man-eyes-eyes_wide",
+   "track": "A",
+   "alpha_px": 6222,
+   "empty": false,
+   "border": false,
+   "white_px": 8,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "noses",
+   "L": "man-noses-pilot-nose",
+   "track": "A",
+   "alpha_px": 3073,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "noses",
+   "L": "man-noses-nose_button",
+   "track": "A",
+   "alpha_px": 3073,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "noses",
+   "L": "man-noses-nose_narrow",
+   "track": "A",
+   "alpha_px": 3073,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "noses",
+   "L": "man-noses-nose_sharp",
+   "track": "A",
+   "alpha_px": 3073,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "noses",
+   "L": "man-noses-nose_up",
+   "track": "A",
+   "alpha_px": 3073,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "noses",
+   "L": "man-noses-nose_wide",
+   "track": "A",
+   "alpha_px": 3073,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "lips",
+   "L": "man-lips-pilot-lips",
+   "track": "A",
+   "alpha_px": 4776,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "lips",
+   "L": "man-lips-lips_cupid",
+   "track": "A",
+   "alpha_px": 4776,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "lips",
+   "L": "man-lips-lips_full",
+   "track": "A",
+   "alpha_px": 4776,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "lips",
+   "L": "man-lips-lips_thin",
+   "track": "A",
+   "alpha_px": 4776,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "lips",
+   "L": "man-lips-lips_wide",
+   "track": "A",
+   "alpha_px": 4776,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "glasses",
+   "L": "man-glasses-aviator",
+   "track": "A",
+   "alpha_px": 1653,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 6,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "glasses",
+   "L": "man-glasses-round",
+   "track": "A",
+   "alpha_px": 3438,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 48,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "glasses",
+   "L": "man-glasses-square",
+   "track": "A",
+   "alpha_px": 3451,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 46,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "glasses",
+   "L": "man-glasses-sunglasses",
+   "track": "A",
+   "alpha_px": 5137,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 5,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "glasses",
+   "L": "man-glasses-wire",
+   "track": "A",
+   "alpha_px": 1333,
+   "empty": false,
+   "border": false,
+   "white_px": 5,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "glasses",
+   "L": "man-glasses-shades",
+   "track": "B",
+   "alpha_px": 6306,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "earrings",
+   "L": "man-earrings-diamond",
+   "track": "A",
+   "alpha_px": 559,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 19,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "earrings",
+   "L": "man-earrings-drop",
+   "track": "A",
+   "alpha_px": 735,
+   "empty": false,
+   "border": false,
+   "white_px": 6,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "earrings",
+   "L": "man-earrings-hoop",
+   "track": "A",
+   "alpha_px": 382,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 6,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "earrings",
+   "L": "man-earrings-pearl",
+   "track": "A",
+   "alpha_px": 438,
+   "empty": false,
+   "border": false,
+   "white_px": 3,
+   "stray_lt8px": 15,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "earrings",
+   "L": "man-earrings-stud",
+   "track": "A",
+   "alpha_px": 374,
+   "empty": false,
+   "border": false,
+   "white_px": 2,
+   "stray_lt8px": 17,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "headwear",
+   "L": "man-headwear-beanie",
+   "track": "A",
+   "alpha_px": 10302,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 5,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "headwear",
+   "L": "man-headwear-beret",
+   "track": "A",
+   "alpha_px": 11499,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 5,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "headwear",
+   "L": "man-headwear-bucket",
+   "track": "A",
+   "alpha_px": 12791,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 8,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "headwear",
+   "L": "man-headwear-cap",
+   "track": "A",
+   "alpha_px": 9662,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 5,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "headwear",
+   "L": "man-headwear-fedora",
+   "track": "A",
+   "alpha_px": 16107,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 1,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "headwear",
+   "L": "man-headwear-flatcap",
+   "track": "A",
+   "alpha_px": 9655,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 5,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "headwear",
+   "L": "man-headwear-durag",
+   "track": "B",
+   "alpha_px": 8961,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 1,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "necklaces",
+   "L": "man-necklaces-chain",
+   "track": "A",
+   "alpha_px": 894,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "necklaces",
+   "L": "man-necklaces-cuban",
+   "track": "A",
+   "alpha_px": 3525,
+   "empty": false,
+   "border": false,
+   "white_px": 88,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "necklaces",
+   "L": "man-necklaces-pearl_chain",
+   "track": "A",
+   "alpha_px": 706,
+   "empty": false,
+   "border": false,
+   "white_px": 10,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "necklaces",
+   "L": "man-necklaces-pendant",
+   "track": "A",
+   "alpha_px": 1466,
+   "empty": false,
+   "border": false,
+   "white_px": 4,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "necklaces",
+   "L": "man-necklaces-silver",
+   "track": "A",
+   "alpha_px": 674,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 1,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "necklaces",
+   "L": "man-necklaces-gold_rope",
+   "track": "B",
+   "alpha_px": 3193,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "hair",
+   "L": "man-hair-afro",
+   "track": "A",
+   "alpha_px": 17844,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "hair",
+   "L": "man-hair-braid_back",
+   "track": "A",
+   "alpha_px": 5432,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "hair",
+   "L": "man-hair-buzz",
+   "track": "A",
+   "alpha_px": 4993,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "hair",
+   "L": "man-hair-cornrows",
+   "track": "A",
+   "alpha_px": 5805,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "hair",
+   "L": "man-hair-curly_top",
+   "track": "A",
+   "alpha_px": 10695,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "hair",
+   "L": "man-hair-fade_waves",
+   "track": "A",
+   "alpha_px": 5721,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "hair",
+   "L": "man-hair-high_top",
+   "track": "A",
+   "alpha_px": 6155,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "hair",
+   "L": "man-hair-lineup",
+   "track": "A",
+   "alpha_px": 4948,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "hair",
+   "L": "man-hair-loc_bun",
+   "track": "A",
+   "alpha_px": 9988,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "hair",
+   "L": "man-hair-long_locs",
+   "track": "A",
+   "alpha_px": 19058,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "hair-back",
+   "L": "man-hair-long_locs-back",
+   "track": "A+",
+   "alpha_px": 12341,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "hair",
+   "L": "man-hair-short_twists",
+   "track": "A",
+   "alpha_px": 8266,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "hair",
+   "L": "man-hair-taper",
+   "track": "A",
+   "alpha_px": 6729,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "hair",
+   "L": "man-hair-shoulder_twists",
+   "track": "B",
+   "alpha_px": 15930,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 100,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "hair-back",
+   "L": "man-hair-shoulder_twists-back",
+   "track": "B",
+   "alpha_px": 3398,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "outfit",
+   "L": "man-outfit-blazer",
+   "track": "A",
+   "alpha_px": 64288,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "outfit",
+   "L": "man-outfit-cardigan",
+   "track": "A",
+   "alpha_px": 65004,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "outfit",
+   "L": "man-outfit-crewneck",
+   "track": "A",
+   "alpha_px": 64876,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "outfit",
+   "L": "man-outfit-hoodie",
+   "track": "A",
+   "alpha_px": 65812,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "facial_hair",
+   "L": "man-facial_hair-full_beard",
+   "track": "A",
+   "alpha_px": 7710,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "facial_hair",
+   "L": "man-facial_hair-goatee",
+   "track": "A",
+   "alpha_px": 2069,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "facial_hair",
+   "L": "man-facial_hair-mustache",
+   "track": "A",
+   "alpha_px": 1947,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "facial_hair",
+   "L": "man-facial_hair-stubble",
+   "track": "A",
+   "alpha_px": 6971,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "facial_hair",
+   "L": "man-facial_hair-chin_strap",
+   "track": "B",
+   "alpha_px": 5516,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "expression-lips",
+   "L": "man-expr-smile-lips",
+   "track": "A",
+   "alpha_px": 4776,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "expression-eyes",
+   "L": "man-expr-smile-eyes",
+   "track": "A",
+   "alpha_px": 6228,
+   "empty": false,
+   "border": false,
+   "white_px": 6,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "expression-brows",
+   "L": "man-expr-smile-brows",
+   "track": "A",
+   "alpha_px": 5175,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "expression-lips",
+   "L": "man-expr-wink-lips",
+   "track": "A",
+   "alpha_px": 4776,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "expression-eyes",
+   "L": "man-expr-wink-eyes",
+   "track": "A",
+   "alpha_px": 6221,
+   "empty": false,
+   "border": false,
+   "white_px": 7,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "expression-brows",
+   "L": "man-expr-wink-brows",
+   "track": "A",
+   "alpha_px": 5146,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "expression-lips",
+   "L": "man-expr-blink-lips",
+   "track": "A",
+   "alpha_px": 4776,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "expression-eyes",
+   "L": "man-expr-blink-eyes",
+   "track": "A",
+   "alpha_px": 6220,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "expression-brows",
+   "L": "man-expr-blink-brows",
+   "track": "A",
+   "alpha_px": 5144,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "expression-lips",
+   "L": "man-expr-laugh-lips",
+   "track": "A",
+   "alpha_px": 4776,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "expression-eyes",
+   "L": "man-expr-laugh-eyes",
+   "track": "A",
+   "alpha_px": 6230,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "expression-brows",
+   "L": "man-expr-laugh-brows",
+   "track": "A",
+   "alpha_px": 5181,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "expression-lips",
+   "L": "man-expr-kiss-lips",
+   "track": "A",
+   "alpha_px": 4776,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "expression-eyes",
+   "L": "man-expr-kiss-eyes",
+   "track": "A",
+   "alpha_px": 6223,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  },
+  {
+   "ch": "man",
+   "cat": "expression-brows",
+   "L": "man-expr-kiss-brows",
+   "track": "A",
+   "alpha_px": 5133,
+   "empty": false,
+   "border": false,
+   "white_px": 0,
+   "stray_lt8px": 0,
+   "size_ok": true
+  }
+ ],
+ "summary": {
+  "A": {
+   "layers": 124,
+   "empty": 1,
+   "size_ok": 124,
+   "touch_border": 0,
+   "with_white_px>50": 1,
+   "with_stray_specks": 31,
+   "missing_files": 0
+  },
+  "B": {
+   "layers": 15,
+   "empty": 0,
+   "size_ok": 15,
+   "touch_border": 0,
+   "with_white_px>50": 0,
+   "with_stray_specks": 4,
+   "missing_files": 0
+  },
+  "rim_t6": {
+   "A_before_total": 1207,
+   "A_after_total": 852,
+   "B_before_total": 2,
+   "B_after_total": 0,
+   "n_A": 20,
+   "n_B": 4
+  },
+  "hat_poke": {
+   "pairs_compared": 30,
+   "before_total_px": 96104,
+   "after_total_px": 1457,
+   "pairs_with_poke_before(>40px)": 30,
+   "pairs_with_poke_after(>40px)": 2
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "id": "man-outfit-apa_varsity",
+ "attempt": 1,
+ "raw": "trackb/raw/man-outfit-apa_varsity-a1.jpg",
+ "registration": {
+  "matches": 492,
+  "inliers": 415,
+  "scale": 1.0005,
+  "rot_deg": 0.028,
+  "tx": 0.03,
+  "ty": 2.16,
+  "resid_px_median": 0.667,
+  "method": "orb"
+ },
+ "issues": [],
+ "notes": [],
+ "purity": {
+  "changed_in_zone": 34136,
+  "changed_outside_zone": 2725,
+  "ratio_out_in": 0.08
+ },
+ "components_dropped_small": 0,
+ "old_garment_uncovered_px": 411,
+ "layers": [
+  {
+   "name": "man-outfit-apa_varsity",
+   "size": [
+    512,
+    512
+   ],
+   "alpha_px": 68048,
+   "opaque_px": 65849,
+   "bbox": [
+    33,
+    328,
+    480,
+    504
+   ],
+   "border_touch": false,
+   "white_left_px": 0,
+   "components": 1
+  }
+ ],
+ "files": {
+  "main": [
+   "/workspace/d9/sandbox/studio/L/man-outfit-apa_varsity-c.png",
+   "/workspace/d9/sandbox/studio/L/man-outfit-apa_varsity-m.png"
+  ]
+ },
+ "seconds": 2.0,
+ "auto_pass": true
+}
