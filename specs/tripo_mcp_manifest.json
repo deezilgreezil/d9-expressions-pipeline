@@ -1,0 +1,950 @@
+{
+ "batch": "starseed-mcp",
+ "characters": [
+  {
+   "slug": "male-earthbound-001",
+   "name": "ST_CHAR_MALE_EARTHBOUND_001",
+   "source_png": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_png/ST_CHAR_MALE_EARTHBOUND_001.png",
+   "source_png_bytes": 681104,
+   "generation_task_id": "01a24e94-9381-7ac9-89ea-494f4f0e7dff",
+   "generation_status": "success",
+   "generated_model_id": "01a24e95-2450-70e7-ba82-1496ca12bbac",
+   "rig_task_id": "01a24e95-84bf-723b-adb9-3445ca719255",
+   "rig_status": "success",
+   "rigged_model_id": "01a24e96-d815-7af1-b812-81ae5a3c2665",
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_CHAR_MALE_EARTHBOUND_001/ST_CHAR_MALE_EARTHBOUND_001.fbx",
+     "bytes": 1149756,
+     "format": "fbx",
+     "source": "rigged model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_CHAR_MALE_EARTHBOUND_001/ST_CHAR_MALE_EARTHBOUND_001.glb",
+     "bytes": 552920,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a24e97-cef3-7dd6-b737-1f02914f849e",
+     "export_id": "01a24e97-e9da-7d0a-b9e2-f33ddd873383"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_CHAR_MALE_EARTHBOUND_001.fbx",
+     "drive_file_id": "1yAkf8tpexhHa-HiM0GDJJJJG_cp2YUkT"
+    },
+    {
+     "name": "ST_CHAR_MALE_EARTHBOUND_001.glb",
+     "drive_file_id": "1xvGL6sK4kQldK-CgXw4Jy2GTuY3dzeIq"
+    }
+   ],
+   "failure": null
+  },
+  {
+   "slug": "male-awakened-002",
+   "name": "ST_CHAR_MALE_AWAKENED_001",
+   "source_png": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_png/ST_CHAR_MALE_AWAKENED_001.png",
+   "source_png_bytes": 771719,
+   "generation_task_id": "01a24e98-d3e8-7c8c-b9db-6b9101e050ce",
+   "generation_status": "success",
+   "generated_model_id": "01a24e99-8f95-7ed9-a49e-ca7a5ea1b276",
+   "rig_task_id": "01a24e99-b419-70de-a442-f1f9c711466f",
+   "rig_status": "success",
+   "rigged_model_id": "01a24e99-df92-74f8-a5a6-7b1bfa6dd2ca",
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_CHAR_MALE_AWAKENED_001/ST_CHAR_MALE_AWAKENED_001.fbx",
+     "bytes": 1422412,
+     "format": "fbx",
+     "source": "model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_CHAR_MALE_AWAKENED_001/ST_CHAR_MALE_AWAKENED_001.glb",
+     "bytes": 780224,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a24e9a-3023-792f-b035-6d53bd07e0af",
+     "export_id": "01a24e9a-4a94-75e8-9071-7932687e76ff"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_CHAR_MALE_AWAKENED_001.fbx",
+     "drive_file_id": "107sm6iabfmjVpdhMA5sQe815ekwGGSBU"
+    },
+    {
+     "name": "ST_CHAR_MALE_AWAKENED_001.glb",
+     "drive_file_id": "1FG33yiWrc8KxH2ctmW-NWFR7XiEdScBb"
+    }
+   ],
+   "failure": null
+  },
+  {
+   "slug": "male-ascended-003",
+   "name": "ST_CHAR_MALE_ASCENDED_001",
+   "source_png": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_png/ST_CHAR_MALE_ASCENDED_001.png",
+   "source_png_bytes": 812706,
+   "generation_task_id": "01a24e9a-c469-7f09-9452-8a320ae8bb37",
+   "generation_status": "success",
+   "generated_model_id": "01a24e9b-a373-7d12-a6b4-f53c1ba844e4",
+   "rig_task_id": "01a24e9c-0969-764f-b7e7-a5185f6ccad5",
+   "rig_status": "success",
+   "rigged_model_id": "01a24e9c-4b3c-73f2-9960-c0f608ce19f4",
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_CHAR_MALE_ASCENDED_001/ST_CHAR_MALE_ASCENDED_001.fbx",
+     "bytes": 1461548,
+     "format": "fbx",
+     "source": "model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_CHAR_MALE_ASCENDED_001/ST_CHAR_MALE_ASCENDED_001.glb",
+     "bytes": 809708,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a24e9c-904d-7591-a514-8639cdd257a2",
+     "export_id": "01a24e9c-a2c7-7447-971e-6312fca3f0a5"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_CHAR_MALE_ASCENDED_001.fbx",
+     "drive_file_id": "1hom_m9mKnDmCU8cc-TJ_cn0yC6FbNPF9"
+    },
+    {
+     "name": "ST_CHAR_MALE_ASCENDED_001.glb",
+     "drive_file_id": "1ijJKulQR6ssXiFHaLxiqz0yo_FGlKGKD"
+    }
+   ],
+   "failure": null
+  },
+  {
+   "slug": "female-earthbound-004",
+   "name": "ST_CHAR_FEMALE_EARTHBOUND_001",
+   "source_png": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_png/ST_CHAR_FEMALE_EARTHBOUND_001.png",
+   "source_png_bytes": 556325,
+   "generation_task_id": "01a24e9d-2b7e-76d2-bb12-d3d8beac87cc",
+   "generation_status": "success",
+   "generated_model_id": "01a24e9d-e177-76ef-bfcd-835f8ffb4c0d",
+   "rig_task_id": "01a24e9e-062e-72c9-b2b1-5196da2b124a",
+   "rig_status": "success",
+   "rigged_model_id": "01a24e9f-a8f9-73c4-b61c-2ac9118d5295",
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_CHAR_FEMALE_EARTHBOUND_001/ST_CHAR_FEMALE_EARTHBOUND_001.fbx",
+     "bytes": 1171916,
+     "format": "fbx",
+     "source": "rigged model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_CHAR_FEMALE_EARTHBOUND_001/ST_CHAR_FEMALE_EARTHBOUND_001.glb",
+     "bytes": 534068,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a24ea9-a8c9-7abf-b251-c0016d1628a6",
+     "export_id": "01a24ea9-be8f-73bd-be47-756bd80c7c48"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_CHAR_FEMALE_EARTHBOUND_001.fbx",
+     "drive_file_id": "1ivN_TEf_y6OGC10W0g4KY4EPPkr-msNn"
+    },
+    {
+     "name": "ST_CHAR_FEMALE_EARTHBOUND_001.glb",
+     "drive_file_id": "1Xg2R-XB5B6Fg6W92BNbbxnrmvKmSAT2S"
+    }
+   ],
+   "failure": null
+  },
+  {
+   "slug": "female-awakened-005",
+   "name": "ST_CHAR_FEMALE_AWAKENED_001",
+   "source_png": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_png/ST_CHAR_FEMALE_AWAKENED_001.png",
+   "source_png_bytes": 686610,
+   "generation_task_id": "01a24eaa-29d8-786b-aec6-86bfb251bb16",
+   "generation_status": "success",
+   "generated_model_id": "01a24eac-32e8-73f8-8ee7-0091dea09c0d",
+   "rig_task_id": "01a24eac-85e5-78c7-aa4d-658ec35c4e72",
+   "rig_status": "success",
+   "rigged_model_id": "01a24ead-6e23-76bd-9c92-8025d3793fb6",
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_CHAR_FEMALE_AWAKENED_001/ST_CHAR_FEMALE_AWAKENED_001.fbx",
+     "bytes": 1384284,
+     "format": "fbx",
+     "source": "model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_CHAR_FEMALE_AWAKENED_001/ST_CHAR_FEMALE_AWAKENED_001.glb",
+     "bytes": 742368,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a24ead-9771-7be0-a670-1a7e7089b718",
+     "export_id": "01a24ead-a939-7377-9e5b-1026f3db9f5e"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_CHAR_FEMALE_AWAKENED_001.fbx",
+     "drive_file_id": "10PzjXoTLEp9jZJvDX1ohxs2p_gK4UDV5"
+    },
+    {
+     "name": "ST_CHAR_FEMALE_AWAKENED_001.glb",
+     "drive_file_id": "1zzfpY57nBeSYMGPgX-Td3fDYCPaR5pNx"
+    }
+   ],
+   "failure": null
+  },
+  {
+   "slug": "female-ascended-006",
+   "name": "ST_CHAR_FEMALE_ASCENDED_001",
+   "source_png": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_png/ST_CHAR_FEMALE_ASCENDED_001.png",
+   "source_png_bytes": 718148,
+   "generation_task_id": "01a24eae-0a70-75ce-8ce8-7e146bf75062",
+   "generation_status": "success",
+   "generated_model_id": "01a24eae-949d-7a0b-805e-d03744bc5d2a",
+   "rig_task_id": "01a24eae-bdf4-7b1f-aa12-54909d624b2e",
+   "rig_status": "success",
+   "rigged_model_id": "01a24eae-e5a0-76d8-8022-26d75a008b1e",
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_CHAR_FEMALE_ASCENDED_001/ST_CHAR_FEMALE_ASCENDED_001.fbx",
+     "bytes": 1438796,
+     "format": "fbx",
+     "source": "model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_CHAR_FEMALE_ASCENDED_001/ST_CHAR_FEMALE_ASCENDED_001.glb",
+     "bytes": 807876,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a24eaf-2859-7861-ab11-a517885d1df0",
+     "export_id": "01a24eaf-3af3-74d8-8158-78c0e8d68e12"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_CHAR_FEMALE_ASCENDED_001.fbx",
+     "drive_file_id": "1cI02ILqtrAiZem199q_s5aWQ3u6gFb-D"
+    },
+    {
+     "name": "ST_CHAR_FEMALE_ASCENDED_001.glb",
+     "drive_file_id": "1upg63I4fTFyDiWd0Wmkaqy3MdTAt-hQC"
+    }
+   ],
+   "failure": null
+  },
+  {
+   "slug": "muse-007",
+   "name": "ST_CHAR_MUSE_001",
+   "source_png": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_png/ST_CHAR_MUSE_001.png",
+   "source_png_bytes": 730771,
+   "generation_task_id": "01a24eaf-9660-7f06-9b9b-68f518a38340",
+   "generation_status": "success",
+   "generated_model_id": "01a24eb0-4e08-73e1-a07c-8b9a771bdcfa",
+   "rig_task_id": "01a24eb0-a11c-743c-87bb-fb171f4a7acb",
+   "rig_status": "success",
+   "rigged_model_id": "01a24eb0-e665-774d-a67c-577c897d350b",
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_CHAR_MUSE_001/ST_CHAR_MUSE_001.fbx",
+     "bytes": 1430764,
+     "format": "fbx",
+     "source": "model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_CHAR_MUSE_001/ST_CHAR_MUSE_001.glb",
+     "bytes": 774676,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a24eb1-0d58-7c8f-9dbb-f7e1b992d65a",
+     "export_id": "01a24eb1-2a14-7906-b714-dc4ffb20b7de"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_CHAR_MUSE_001.fbx",
+     "drive_file_id": "1attUHlzwG7kSXU1UZBlYlfPYDuK-IHZ7"
+    },
+    {
+     "name": "ST_CHAR_MUSE_001.glb",
+     "drive_file_id": "1x6uxFMQmc3nsMsUWEtexmqPR_2sEsGdk"
+    }
+   ],
+   "failure": null
+  }
+ ],
+ "batch_status": "BATCH 3 COMPLETE (Dec 7, 2026 ~08:19-08:23 CT): all 4 addons done. Guardian + Healer completed in the first window (gen + rig + FBX + GLB, in Drive). Merchant RECOVERED in the second window: rig task 01a25083-f106-7cc2-9efc-5791e19c5666 had succeeded server-side (06:41 CT) \u2014 recovered by ID, never resubmitted; FBX 1,281,148 B + GLB 660,272 B in Drive. Star Tree generated fresh in the second window (Smart Mesh Nexus-v2.0, quad, 10k, texture on, NO rig): FBX 1,047,836 B + GLB 650,548 B in Drive. All Drive sizes verified byte-for-byte. Total delivered via MCP: 19 assets (7 characters + 12 NPC/env), 13 rigged. Motion preset catalogue (101 biped) saved to tripo-batch/motion-presets-2026-12-07.json \u2014 no retargeting done yet, awaiting Deezil's combat-animation decision. Prior state: FINAL LEG COMPLETE (Dec 7, ~04:36 UTC) \u2014 15 assets each with FBX+GLB local and in Drive.",
+ "drive_folder": {
+  "name": "3D Models",
+  "id": "1rstnLanPVHb9wRNcpz7Ig6LRDgByhyqY",
+  "parent": "STARSEED \u2014 Assets (1D5239gW9LZltg5QmLu8TBVat9uHz2A9l)"
+ },
+ "manifest_drive_file_id": "1vImZypot9rAZ661023YrJvoE6H2QlG2B",
+ "addons": [
+  {
+   "slug": "elder-001",
+   "name": "ST_NPC_ELDER_001",
+   "source_png": "/home/hatch/workspace/STARSEED/quality-control/npc-env-round1/ST_NPC_ELDER_001.png",
+   "source_png_bytes": 877579,
+   "generation_task_id": "01a24eb1-83d1-7346-9673-4e0e0a492851",
+   "generation_status": "success",
+   "generated_model_id": "01a24eb2-4519-7433-9c27-47a5c1f037d4",
+   "rig_task_id": "01a24eb2-8e55-70cb-b715-c10118b92ccb",
+   "rig_status": "success",
+   "rigged_model_id": "01a24eb2-b55d-7256-bafa-d3df1eeb0731",
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_NPC_ELDER_001/ST_NPC_ELDER_001.fbx",
+     "bytes": 1311180,
+     "format": "fbx",
+     "source": "model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_NPC_ELDER_001/ST_NPC_ELDER_001.glb",
+     "bytes": 684528,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a24eb2-fad9-73b3-96d7-e79eb96cad45",
+     "export_id": "01a24eb3-0e20-7111-a2a3-787ace5e3648"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_NPC_ELDER_001.fbx",
+     "drive_file_id": "1iIg2-QUd25l0Z89IBA1YB1ZwT3-_xpKn"
+    },
+    {
+     "name": "ST_NPC_ELDER_001.glb",
+     "drive_file_id": "1Ffe7NqHgDQFyJmBEgEXULhgNc8aTfFxo"
+    }
+   ],
+   "failure": null
+  },
+  {
+   "slug": "apprentice-001",
+   "name": "ST_NPC_APPRENTICE_001",
+   "source_png": "/home/hatch/workspace/STARSEED/quality-control/npc-env-round1/ST_NPC_APPRENTICE_001.png",
+   "source_png_bytes": 647660,
+   "generation_task_id": "01a24eb3-7760-72f8-8969-fc0415927067",
+   "generation_status": "success",
+   "generated_model_id": "01a24eb4-3851-7c45-85e7-39a4e30f31a7",
+   "rig_task_id": "01a24eb4-80de-7b12-bad7-732735fb8eaa",
+   "rig_status": "success",
+   "rigged_model_id": "01a24eb4-ab27-7874-bae9-8241e0681cc4",
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_NPC_APPRENTICE_001/ST_NPC_APPRENTICE_001.fbx",
+     "bytes": 1270684,
+     "format": "fbx",
+     "source": "model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_NPC_APPRENTICE_001/ST_NPC_APPRENTICE_001.glb",
+     "bytes": 597648,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a24eb4-ed1a-7cb6-b4d0-4445a39c66a0",
+     "export_id": "01a24eb5-051e-7bd7-811e-c647cc2ce857"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_NPC_APPRENTICE_001.fbx",
+     "drive_file_id": "1G6hr4aywfqy-KCqqjek7W6MD9j9UxK-m"
+    },
+    {
+     "name": "ST_NPC_APPRENTICE_001.glb",
+     "drive_file_id": "1lXmT9mfPncPf4J9LHzrrL3Okqos0ZB_O"
+    }
+   ],
+   "failure": null
+  },
+  {
+   "slug": "dwelling-001",
+   "name": "ST_ENV_DWELLING_001",
+   "source_png": "/home/hatch/workspace/STARSEED/quality-control/npc-env-round1/ST_ENV_DWELLING_001.png",
+   "source_png_bytes": 1250543,
+   "generation_task_id": "01a24eb5-61f0-7583-88b7-ba4e9f7c410e",
+   "generation_status": "success",
+   "generated_model_id": "01a24eb6-3381-7e46-8d7c-b0cb0e3ef7e2",
+   "rig_task_id": null,
+   "rig_status": null,
+   "rigged_model_id": null,
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_ENV_DWELLING_001/ST_ENV_DWELLING_001.fbx",
+     "bytes": 1221308,
+     "format": "fbx",
+     "source": "model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_ENV_DWELLING_001/ST_ENV_DWELLING_001.glb",
+     "bytes": 808476,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a24ebf-723e-7671-a6c5-4088e257069c",
+     "export_id": "01a24ebf-8337-77eb-beb4-f50fcdd9bab0"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_ENV_DWELLING_001.fbx",
+     "drive_file_id": "1YUHyIXY0B25HhXTApwgyaMJjDKCeX_Px"
+    },
+    {
+     "name": "ST_ENV_DWELLING_001.glb",
+     "drive_file_id": "1YhaJP9TJUAXrC6wj9Eu_6_PASnbZgOQu"
+    }
+   ],
+   "failure": null
+  },
+  {
+   "slug": "portal-001",
+   "name": "ST_ENV_PORTAL_001",
+   "source_png": "/home/hatch/workspace/STARSEED/quality-control/npc-env-round1/ST_ENV_PORTAL_001.png",
+   "source_png_bytes": 1201596,
+   "generation_task_id": "01a24ec0-1278-7626-8ab4-18646e72d657",
+   "generation_status": "success",
+   "generated_model_id": "01a24ec0-d68e-7b79-8bf9-0d9b7dfc44a7",
+   "rig_task_id": null,
+   "rig_status": null,
+   "rigged_model_id": null,
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_ENV_PORTAL_001/ST_ENV_PORTAL_001.fbx",
+     "bytes": 846764,
+     "format": "fbx",
+     "source": "model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_ENV_PORTAL_001/ST_ENV_PORTAL_001.glb",
+     "bytes": 449580,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a24ec1-1732-713d-80cf-cc1ff49b0e68",
+     "export_id": "01a24ec1-28aa-7e73-820c-0c7d68a3ab7b"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_ENV_PORTAL_001.fbx",
+     "drive_file_id": "11R522Ih-0csd4dxawYTgKfqdvA2xWUGR"
+    },
+    {
+     "name": "ST_ENV_PORTAL_001.glb",
+     "drive_file_id": "1ukHi_Y1a61E7P0EYaB3Zkyfon_DDhnnL"
+    }
+   ],
+   "failure": null
+  },
+  {
+   "slug": "tower-001",
+   "name": "ST_ENV_TOWER_001",
+   "source_png": "/home/hatch/workspace/STARSEED/quality-control/npc-env-round1/ST_ENV_TOWER_001.png",
+   "source_png_bytes": 970077,
+   "generation_task_id": "01a24ec1-a363-7b18-b188-e859dd9441ad",
+   "generation_status": "success",
+   "generated_model_id": "01a24ec2-52b1-766c-99c6-cec9d75154dc",
+   "rig_task_id": null,
+   "rig_status": null,
+   "rigged_model_id": null,
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_ENV_TOWER_001/ST_ENV_TOWER_001.fbx",
+     "bytes": 1119948,
+     "format": "fbx",
+     "source": "model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_ENV_TOWER_001/ST_ENV_TOWER_001.glb",
+     "bytes": 771612,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a24ec2-90a6-7a98-861e-79b9d6b557b8",
+     "export_id": "01a24ec2-a644-7c22-b34a-b153e58b0b1a"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_ENV_TOWER_001.fbx",
+     "drive_file_id": "1SBcb-nGgbi5K4gBaI6dAj4eULduqBpIZ"
+    },
+    {
+     "name": "ST_ENV_TOWER_001.glb",
+     "drive_file_id": "1FkTAooKzGMIu7yESDNbvX5zOo5ffrs0L"
+    }
+   ],
+   "failure": null
+  },
+  {
+   "slug": "scout-001",
+   "name": "ST_NPC_SCOUT_001",
+   "source_png": "/home/hatch/workspace/STARSEED/quality-control/npc-env-round1/regen/ST_NPC_SCOUT_001.png",
+   "source_png_bytes": 856513,
+   "generation_task_id": "01a24ec3-17c6-7769-9b1d-55fec87d6fb8",
+   "generation_status": "success",
+   "generated_model_id": "01a24ec3-fb6c-7695-b124-035c6270501f",
+   "rig_task_id": "01a24ec4-3626-7bad-ae27-ea5cdc347d22",
+   "rig_status": "success",
+   "rigged_model_id": "01a24ec6-1c03-7695-9118-0630d48d1f0f",
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_NPC_SCOUT_001/ST_NPC_SCOUT_001.fbx",
+     "bytes": 1306556,
+     "format": "fbx",
+     "source": "rigged model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_NPC_SCOUT_001/ST_NPC_SCOUT_001.glb",
+     "bytes": 671680,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a24ec6-68f9-75b5-b061-0117a9565155",
+     "export_id": "01a24ec6-7dfa-7ea5-80c2-c510030a761c"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_NPC_SCOUT_001.fbx",
+     "drive_file_id": "1ZcmnRUoq9PMs2Qbr8w2CbkhGlfJpu0q4"
+    },
+    {
+     "name": "ST_NPC_SCOUT_001.glb",
+     "drive_file_id": "1MiAMy9TOe5XA9ZyFxigWEew5p0F6esf0"
+    }
+   ],
+   "failure": null
+  },
+  {
+   "slug": "stall-001",
+   "name": "ST_ENV_STALL_001",
+   "source_png": "/home/hatch/workspace/STARSEED/quality-control/npc-env-round1/regen/ST_ENV_STALL_001.png",
+   "source_png_bytes": 972254,
+   "generation_task_id": "01a24ec6-f09c-71d5-a7a9-759a7454c57a",
+   "generation_status": "success",
+   "generated_model_id": "01a24ec7-b206-73e1-b89a-298c9ecd14ba",
+   "rig_task_id": null,
+   "rig_status": null,
+   "rigged_model_id": null,
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_ENV_STALL_001/ST_ENV_STALL_001.fbx",
+     "bytes": 935836,
+     "format": "fbx",
+     "source": "model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_ENV_STALL_001/ST_ENV_STALL_001.glb",
+     "bytes": 511928,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a24ec7-d1bc-7dc3-a06f-c68e53b08e98",
+     "export_id": "01a24ec7-e218-7aa8-b44e-bd618ff3db67"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_ENV_STALL_001.fbx",
+     "drive_file_id": "1EKYXAJmAC_IfRdXEX35ZDRmL2ROjYJaB"
+    },
+    {
+     "name": "ST_ENV_STALL_001.glb",
+     "drive_file_id": "1tTakx21Sk4pMQMGF-h-3Pm83WgM1iCCD"
+    }
+   ],
+   "failure": null
+  },
+  {
+   "slug": "shrine-001",
+   "name": "ST_ENV_SHRINE_001",
+   "source_png": "/home/hatch/workspace/STARSEED/quality-control/npc-env-round1/regen/ST_ENV_SHRINE_001.png",
+   "source_png_bytes": 1170842,
+   "generation_task_id": "01a24ec8-4735-7b40-8490-82dbbd4e6adb",
+   "generation_status": "success",
+   "generated_model_id": "01a24ec8-dde0-73f2-8219-42886bdaf84e",
+   "rig_task_id": null,
+   "rig_status": null,
+   "rigged_model_id": null,
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_ENV_SHRINE_001/ST_ENV_SHRINE_001.fbx",
+     "bytes": 1006188,
+     "format": "fbx",
+     "source": "model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_ENV_SHRINE_001/ST_ENV_SHRINE_001.glb",
+     "bytes": 655376,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a24ec9-2d76-724f-9e7e-068e903975c6",
+     "export_id": "01a24ec9-381d-74da-9a59-1f9bb64721f0"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_ENV_SHRINE_001.fbx",
+     "drive_file_id": "1LUdTbvC8180NucEimneYjfomC80g8y-r"
+    },
+    {
+     "name": "ST_ENV_SHRINE_001.glb",
+     "drive_file_id": "1yQP0bu_8E3luOjl56GNBPp3eTeLlVZMG"
+    }
+   ],
+   "failure": null
+  },
+  {
+   "slug": "guardian-001",
+   "name": "ST_NPC_GUARDIAN_001",
+   "source_png": "/home/hatch/workspace/STARSEED/quality-control/npc-env-round1/ST_NPC_GUARDIAN_001.png",
+   "source_png_bytes": 848930,
+   "generation_task_id": "01a2507b-7cb9-775b-b051-3f285e4acf08",
+   "generation_status": "success",
+   "generated_model_id": "01a2507c-345a-7bab-b1c9-fca415c81a20",
+   "rig_task_id": "01a2507c-715a-71ac-b330-a2b55c4d7469",
+   "rig_status": "success",
+   "rigged_model_id": "01a2507f-5d7a-7d2e-b35c-a6556960d7bc",
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_NPC_GUARDIAN_001/ST_NPC_GUARDIAN_001.fbx",
+     "bytes": 346728,
+     "format": "fbx",
+     "source": "rigged model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_NPC_GUARDIAN_001/ST_NPC_GUARDIAN_001.glb",
+     "bytes": 430080,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a2507f-7d88-78ff-a4f1-9586a4f293db",
+     "export_id": "01a2507f-8fc9-7e49-92aa-b0f4d733a662"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_NPC_GUARDIAN_001.fbx",
+     "drive_file_id": "1JaaRgO5uy7DEZ2IywHjXRzObpGWcrbrF"
+    },
+    {
+     "name": "ST_NPC_GUARDIAN_001.glb",
+     "drive_file_id": "16HSfS4cnZN8AdUquhNYiRII_Ig9sXd47"
+    }
+   ],
+   "failure": null
+  },
+  {
+   "slug": "healer-001",
+   "name": "ST_NPC_HEALER_001",
+   "source_png": "/home/hatch/workspace/STARSEED/quality-control/npc-env-round1/ST_NPC_HEALER_001.png",
+   "source_png_bytes": 778850,
+   "generation_task_id": "01a2507f-f0e1-71ce-9234-7e150acef5c2",
+   "generation_status": "success",
+   "generated_model_id": "01a25081-de46-7613-aa52-97ea6be0e20c",
+   "rig_task_id": "01a25082-2ce1-7bc3-85b9-9080cb998c23",
+   "rig_status": "success",
+   "rigged_model_id": "01a25082-54cc-7006-a13d-9a8fe7ca2a0f",
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_NPC_HEALER_001/ST_NPC_HEALER_001.fbx",
+     "bytes": 1024000,
+     "format": "fbx",
+     "source": "rigged model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_NPC_HEALER_001/ST_NPC_HEALER_001.glb",
+     "bytes": 172165,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a25082-93c4-76d2-9296-5d4a6687cc8a",
+     "export_id": "01a25082-acbb-7077-8bdb-b0ed469a3514"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_NPC_HEALER_001.fbx",
+     "drive_file_id": "1wLKiH2i4pdOmPSW9268fnJNj_N9whf2r"
+    },
+    {
+     "name": "ST_NPC_HEALER_001.glb",
+     "drive_file_id": "1i_PhtsvfM0gw6XUamXuxKjPRbfkf2Z6a"
+    }
+   ],
+   "failure": null
+  },
+  {
+   "slug": "merchant-001",
+   "name": "ST_NPC_MERCHANT_001",
+   "source_png": "/home/hatch/workspace/STARSEED/quality-control/npc-env-round1/ST_NPC_MERCHANT_001.png",
+   "source_png_bytes": 883998,
+   "generation_task_id": "01a25083-0b78-7ae3-9331-2c6e73ba215c",
+   "generation_status": "success",
+   "generated_model_id": "01a25083-c5d0-7207-8aea-fb4a8fef642c",
+   "rig_task_id": "01a25083-f106-7cc2-9efc-5791e19c5666",
+   "rig_status": "success",
+   "rigged_model_id": "01a25086-376d-7727-85c6-baeb4e8f1ac8",
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_NPC_MERCHANT_001/ST_NPC_MERCHANT_001.fbx",
+     "bytes": 1281148,
+     "format": "fbx",
+     "source": "rigged model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_NPC_MERCHANT_001/ST_NPC_MERCHANT_001.glb",
+     "bytes": 660272,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a250df-d720-788b-94bb-76b57d8808b0",
+     "export_id": "01a250df-ed01-721a-bc9a-83b9faf90cfc"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_NPC_MERCHANT_001.fbx",
+     "drive_file_id": "1ObUaGQfpf5ehYcH-9gBoITzAx_UfyABL"
+    },
+    {
+     "name": "ST_NPC_MERCHANT_001.glb",
+     "drive_file_id": "1FXeB0aGL3fmTykc3cpss2YorlHcrjhRm"
+    }
+   ],
+   "failure": null,
+   "recovery_note": "Rig task recovered by ID on Dec 7 ~08:19 CT after reconnect \u2014 it had completed server-side at 12:41:43Z Dec 7 (06:41 CT), before the 401 was observed. Never resubmitted."
+  },
+  {
+   "slug": "startree-001",
+   "name": "ST_ENV_STARTREE_001",
+   "source_png": "/home/hatch/workspace/STARSEED/quality-control/npc-env-round1/ST_ENV_STARTREE_001.png",
+   "source_png_bytes": 1140375,
+   "generation_task_id": "01a250e0-2347-7a7b-b991-71cf1a572556",
+   "generation_status": "success",
+   "generated_model_id": "01a250e1-0da0-7e19-97e4-73ee0da348e2",
+   "rig_task_id": null,
+   "rig_status": null,
+   "rigged_model_id": null,
+   "files": [
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_ENV_STARTREE_001/ST_ENV_STARTREE_001.fbx",
+     "bytes": 1047836,
+     "format": "fbx",
+     "source": "model_url (native)"
+    },
+    {
+     "file": "/home/hatch/workspace/STARSEED/production/tripo-batch/starseed_3d_mcp/ST_ENV_STARTREE_001/ST_ENV_STARTREE_001.glb",
+     "bytes": 650548,
+     "format": "glb",
+     "source": "tripo_export_model",
+     "export_task_id": "01a250e1-5f61-74e1-a4d1-049915b2080f",
+     "export_id": "01a250e1-7870-7a8a-9f9b-903f7ba5373c"
+    }
+   ],
+   "drive_files": [
+    {
+     "name": "ST_ENV_STARTREE_001.fbx",
+     "drive_file_id": "1_gTnzgIu-KGuMN0XxgneFQlpvvxlbSf1"
+    },
+    {
+     "name": "ST_ENV_STARTREE_001.glb",
+     "drive_file_id": "1Q0DwbLTeJchdTI2MKETtxPtv29gNaidc"
+    }
+   ],
+   "failure": null
+  },
+  {
+   "type": "animation_load",
+   "name": "ST_CHAR_MALE_EARTHBOUND_001_ANIMATED",
+   "source_rigged_model_id": "01a24e96-d815-7af1-b812-81ae5a3c2665",
+   "date": "2026-12-07",
+   "retargets": [
+    {
+     "preset": "idle",
+     "motion_id": "preset:biped:idle",
+     "idempotency_key": "st-anim-001-idle-20261207",
+     "task_id": "01a250e4-b3b5-7471-8fbf-ac92f89d269c",
+     "status": "success"
+    },
+    {
+     "preset": "standing_relax",
+     "motion_id": "preset:biped:standing_relax",
+     "idempotency_key": "st-anim-001-standing_relax-20261207",
+     "task_id": "01a250e4-e7e6-7e67-b41b-2d75fa22b903",
+     "status": "success"
+    },
+    {
+     "preset": "walk",
+     "motion_id": "preset:biped:walk",
+     "idempotency_key": "st-anim-001-walk-20261207",
+     "task_id": "01a250e5-5452-7933-bcc5-34eac2ce7bf1",
+     "status": "success"
+    },
+    {
+     "preset": "run",
+     "motion_id": "preset:biped:run",
+     "idempotency_key": "st-anim-001-run-20261207",
+     "task_id": "01a250e5-86de-7abe-8892-fb9710f18cdc",
+     "status": "success"
+    },
+    {
+     "preset": "jump",
+     "motion_id": "preset:biped:jump",
+     "idempotency_key": "st-anim-001-jump-20261207",
+     "task_id": "01a250e5-ba80-749b-b781-43d3d208755b",
+     "status": "success"
+    },
+    {
+     "preset": "jump_down",
+     "motion_id": "preset:biped:jump_down",
+     "idempotency_key": "st-anim-001-jump_down-20261207",
+     "task_id": "01a250e5-ef96-7b08-a5c0-1ef1da21e896",
+     "status": "success"
+    },
+    {
+     "preset": "flip",
+     "motion_id": "preset:biped:flip",
+     "idempotency_key": "st-anim-001-flip-20261207",
+     "task_id": "01a250e6-0e83-73c9-8b25-a97756c4f8a3",
+     "status": "success"
+    },
+    {
+     "preset": "dive",
+     "motion_id": "preset:biped:dive",
+     "idempotency_key": "st-anim-001-dive-20261207",
+     "task_id": "01a250e6-3016-7cdf-8a29-ca27e57bb31b",
+     "status": "success"
+    },
+    {
+     "preset": "slash",
+     "motion_id": "preset:biped:slash",
+     "idempotency_key": "st-anim-001-slash-20261207",
+     "task_id": "01a250e6-4d8b-72e9-9645-26c7e3e0b1da",
+     "status": "success"
+    },
+    {
+     "preset": "chop",
+     "motion_id": "preset:biped:chop",
+     "idempotency_key": "st-anim-001-chop-20261207",
+     "task_id": "01a250e6-9301-7010-969d-525fea4d80f2",
+     "status": "success"
+    },
+    {
+     "preset": "box_01",
+     "motion_id": "preset:biped:box_01",
+     "idempotency_key": "st-anim-001-box_01-20261207",
+     "task_id": "01a250e6-b516-715e-b2ad-0f1e1f483ea9",
+     "status": "success"
+    },
+    {
+     "preset": "box_02",
+     "motion_id": "preset:biped:box_02",
+     "idempotency_key": "st-anim-001-box_02-20261207",
+     "task_id": "01a250e6-faca-7629-b47d-0b759a71acce",
+     "status": "success"
+    },
+    {
+     "preset": "box_03",
+     "motion_id": "preset:biped:box_03",
+     "idempotency_key": "st-anim-001-box_03-20261207",
+     "task_id": "01a250e7-196e-75d8-b21f-e626bdaa3e2e",
+     "status": "success"
+    },
+    {
+     "preset": "front_kick_01",
+     "motion_id": "preset:biped:front_kick_01",
+     "idempotency_key": "st-anim-001-front_kick_01-20261207",
+     "task_id": "01a250e7-610f-77f6-a6e2-14f0966dc70a",
+     "status": "success"
+    },
+    {
+     "preset": "front_kick_02",
+     "motion_id": "preset:biped:front_kick_02",
+     "idempotency_key": "st-anim-001-front_kick_02-20261207",
+     "task_id": "01a250e7-a56d-75cc-9fa5-da75fa2fcf1f",
+     "status": "success"
+    },
+    {
+     "preset": "shoot",
+     "motion_id": "preset:biped:shoot",
+     "idempotency_key": "st-anim-001-shoot-20261207",
+     "task_id": "01a250e7-c180-74f1-a80b-6366de7ca4a6",
+     "status": "success"
+    },
+    {
+     "preset": "cast_a_spell",
+     "motion_id": "preset:biped:cast_a_spell",
+     "idempotency_key": "st-anim-001-cast_a_spell-20261207",
+     "task_id": "01a250e7-f327-7951-b27f-0c07c4b45038",
+     "status": "success"
+    },
+    {
+     "preset": "hit_to_head",
+     "motion_id": "preset:biped:hit_to_head",
+     "idempotency_key": "st-anim-001-hit_to_head-20261207",
+     "task_id": "01a250e8-102b-778a-82eb-bdc6dea9061a",
+     "status": "success"
+    },
+    {
+     "preset": "hit_to_side",
+     "motion_id": "preset:biped:hit_to_side",
+     "idempotency_key": "st-anim-001-hit_to_side-20261207",
+     "task_id": "01a250e8-315d-7d88-b59a-90048f51df41",
+     "status": "success"
+    },
+    {
+     "preset": "hit_to_body_01",
+     "motion_id": "preset:biped:hit_to_body_01",
+     "idempotency_key": "st-anim-001-hit_to_body_01-20261207",
+     "task_id": "01a250e8-8b25-726a-8d47-a59c60fc61a3",
+     "status": "success"
+    },
+    {
+     "preset": "hit_to_body_02",
+     "motion_id": "preset:biped:hit_to_body_02",
+     "idempotency_key": "st-anim-001-hit_to_body_02-20261207",
+     "task_id": "01a250e8-d0f2-73f1-8d63-41ebe5237a85",
+     "status": "success"
+    },
+    {
+     "preset": "hit_to_stomach",
+     "motion_id": "preset:biped:hit_to_stomach",
+     "idempotency_key": "st-anim-001-hit_to_stomach-20261207",
+     "task_id": "01a250e9-5008-7c57-8637-77f042b95349",
+     "status": "success"
+    },
+    {
+     "preset": "hurt",
+     "motion_id": "preset:biped:hurt",
+     "idempotency_key": "st-anim-001-hurt-20261207",
+     "task_id": "01a250e9-714e-713e-9082-4b6d532ff9b5",
+     "status": "success"
+    },
+    {
+     "preset": "fall",
+     "motion_id": "preset:biped:fall",
+     "idempotency_key": "st-anim-001-fall-20261207",
+     "task_id": "01a250e9-92c3-7e24-bd1d-13ae33ae46f5",
+     "status": "success"
+    }
+   ],
+   "retarget_count": 24,
+   "estimated_credits": 240,
+   "exports": {
+    "glb": {
+     "task_id": "01a250e9-e672-7e2f-8def-76d641c9213b",
+     "status": "success",
+     "export_id": "01a250eb-e3ef-7b98-92c3-f05d330b6f07",
+     "idempotency_key": "st-anim-001-export-glb-20261207",
+     "downloaded": false
+    },
+    "fbx": {
+     "task_id": "01a250eb-f82b-7857-8bfc-2d065f4fde77",
+     "status": "submitted_unknown_401",
+     "idempotency_key": "st-anim-001-export-fbx-20261207",
+     "downloaded": false
+    }
+   },
+   "failure": "OAuth login died (HTTP 401) while polling the FBX export, after the GLB export succeeded server-side. RECOVERY (next live window, do NOT resubmit anything): 1) tripo_get_model_export 01a250eb-e3ef-7b98-92c3-f05d330b6f07 -> download GLB. 2) tripo_get_model_task 01a250eb-f82b-7857-8bfc-2d065f4fde77 -> if success, tripo_get_model_export for its export_id -> download FBX. 3) Verify GLB animations array (count/names, Meshopt decoder if EXT_meshopt_compression). 4) Save both to starseed_3d_mcp/ST_CHAR_MALE_EARTHBOUND_001_ANIMATED/ and upload to Drive folder 1rstnLanPVHb9wRNcpz7Ig6LRDgByhyqY."
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>D9 parts check (team only)</title><meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="A private test bench for the D9 Expressions sticker engine. Swap every approved part on the 3D woman (hair, brows, nose, lips, glasses, earrings, necklaces, outfits and outfit colours, sign hands) and change skin tone and hair colour, with a live preview. A one-tap check renders every option and marks each one as working or not. Character customizer, avatar builder, parts tester.">
+<style>
+/* VOICE: workshop bench, calm and exact; this is for checking, not selling
+   IDEA: a proof sheet on the cutting table, live sticker on the left, every option as a thumbnail strip
+   PICTURE: the live 512 render, large, on a die-cut style mat
+   COLOUR and TYPE: the D9 Studio's own ink, gold and sand; Georgia titles, system text
+   LAYOUT: preview and controls side by side above 900px, stacked below; proof sheet underneath */
+:root{color-scheme:light dark;--bg:light-dark(#f7f5f0,#16130f);--ink:light-dark(#201c18,#f1ebe1);--mut:light-dark(#6c6257,#b5aa9b);
+ --card:light-dark(#ffffff,#211d18);--line:light-dark(#e5ded2,#3a332b);--gold:#e1b762;--sand:light-dark(#e9dfcb,#3a3127);--ok:light-dark(#1e7a46,#6fd49b);--bad:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif;overflow-x:clip}
+header{background:#201c18;color:#fff;padding:14px max(4vw,14px);border-bottom:3px solid var(--gold);display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline}
+header h1{font:700 clamp(24px,3.4vw,34px)/1.05 Georgia,serif;margin:0}header span{color:#e5d8c7;font-size:14px}
+main{max-width:1240px;margin:auto;padding:18px max(3vw,12px) 40px}
+.bench{display:grid;grid-template-columns:minmax(0,520px) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:900px){.bench{grid-template-columns:minmax(0,1fr)}}
+.mat{position:sticky;top:10px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px}
+@media(max-width:900px){.mat{position:static}}
+.stage{aspect-ratio:1;border-radius:12px;overflow:hidden;background:radial-gradient(circle,#fff,var(--sand))}
+.stage.check{background:repeating-conic-gradient(#d9d4cc 0 25%,#f4f1ec 0 50%) 0 0/24px 24px}
+.stage canvas{width:100%;height:100%;display:block}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font-size:14px;color:var(--mut)}
+.meta b{color:var(--ink)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:12px}
+.box h2{font:700 17px/1.2 Georgia,serif;margin:0 0 8px}
+.row{display:flex;flex-wrap:wrap;gap:6px}
+button{font:600 14px system-ui,sans-serif;border:0;border-radius:9px;padding:10px 12px;min-height:44px;cursor:pointer;background:var(--sand);color:var(--ink)}
+button[aria-pressed=true]{background:var(--gold);color:#201c18}
+button:focus-visible{outline:3px solid #bf8d36;outline-offset:2px}button:disabled{opacity:.5;cursor:default}
+.go{background:#201c18;color:#fff}:root[data-theme=dark] .go{background:var(--gold);color:#201c18}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .go{background:var(--gold);color:#201c18}}
+.sw{width:44px;height:44px;border-radius:50%;padding:0;border:3px solid var(--card);outline:1px solid var(--line)}
+.sw[aria-pressed=true]{outline:3px solid var(--ink)}
+input[type=color]{width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:50%;background:none;cursor:pointer}
+.note{font-size:13px;color:var(--mut);margin:6px 0 0}
+.sheet h2{font:700 clamp(22px,3vw,30px)/1.1 Georgia,serif;margin:26px 0 6px}
+.cat{margin:16px 0}.cat h3{font-size:15px;margin:0 0 6px;display:flex;gap:8px;align-items:baseline}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.th{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;font-size:13px;text-align:center;cursor:pointer;min-height:44px;color:var(--ink)}
+.th canvas{width:100%;aspect-ratio:1;display:block;border-radius:8px;background:radial-gradient(circle,#fff,var(--sand))}
+.ok{color:var(--ok);font-weight:700}.bad{color:var(--bad);font-weight:700}
+.bar{height:6px;background:var(--sand);border-radius:3px;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .2s}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+/* v1.0.1 tap fix: no double-tap zoom (pinch-zoom still works), instant feedback */
+html{touch-action:manipulation;-webkit-text-size-adjust:100%}
+button,input,select,a,.th,#dee-btn,#dee-panel,#dee-panel *{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button,.th{-webkit-user-select:none;user-select:none}
+button:active,.th:active{transform:scale(.97)}
+#dee-panel input{font-size:16px}
+</style></head><body>
+<header><h1>D9 engine test bench</h1><span>3D woman · engine core-2.1 · CANDIDATE · approved parts only</span></header>
+<main>
+<p id="status">Loading the approved parts…</p><div class="bar"><i id="prog"></i></div>
+<div class="bench" id="bench" hidden>
+ <section class="mat"><div class="stage" id="stage"><canvas id="out" width="512" height="512" role="img" aria-label="Live sticker preview"></canvas></div>
+  <div class="meta"><span id="time"></span><button id="bgBtn" type="button">Show transparency</button><button id="rand" type="button">Random look</button></div></section>
+ <section id="controls"></section>
+</div>
+<section class="sheet" id="sheet" hidden>
+ <h2>Check every option</h2>
+ <p class="note">Renders each option with the rest of your current look and checks that it shows up and changes the picture. Tap any thumbnail to put it on the preview.</p>
+ <div class="row" style="margin-top:10px"><button class="go" id="runAll" type="button">Check every option</button><span id="sum" class="meta"></span></div>
+ <div id="results"></div>
+</section>
+<p class="note">This page draws stickers with a browser copy of the engine's layer and recolor maths. On 14 random looks it matched the Python engine's own 512 preview to under 1 colour level on average. Letters, words and backgrounds aren't on this bench yet.</p>
+</main>
+<script src="d9core.js?v=2.0.0"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const HANDS = {aka:'Alpha Kappa Alpha',apa:'Alpha Phi Alpha',dst:'Delta Sigma Theta',ipt:'Iota Phi Theta',kap:'Kappa Alpha Psi',opp:'Omega Psi Phi',pbs:'Phi Beta Sigma',sgr:'Sigma Gamma Rho',zpb:'Zeta Phi Beta'};
+const CATS = [['hair','Hair',true],['brows','Brows',false],['noses','Nose',false],['lips','Lips',false],['eyes','Eyes',false],['glasses','Glasses',true],['earrings','Earrings',true],['necklaces','Necklace',true],['outfit','Outfit',true,'Base top']];
+const OUTFIT_COLORS = [['Pink', '#f4a6c6'], ['Apple green', '#2e8b3d'], ['Crimson', '#9e1b32'], ['Cream', '#f3e6c4'], ['Royal blue', '#1f45a8'], ['Royal purple', '#5b2a86'], ['Old gold', '#c9a227'], ['White', '#f7f7f7'], ['Charcoal brown', '#4a3a30']];
+const nice = (cat, id) => { let s = id.replace(/^pilot-.*/, 'pilot').replace(new RegExp('^(' + cat.replace(/s$/, '') + 's?|brows|nose|lips|glasses|earrings|necklace)_?'), '').replace(/_/g, ' ');
+  if (!s) s = 'classic'; return s.charAt(0).toUpperCase() + s.slice(1); };
+let M, L = {model: null, parts: {}}, hands = {};
+const sel = {}, opt = {tone: 0, hairColor: null, outfitColor: null, hand: null, handMode: 'emoji'};
+const N = 512 * 512;
+async function layer(name) {
+  const get = async kind => { const r = await fetch('L/' + name + '-' + kind + '.png'); if (!r.ok) throw Error(name);
+    const bm = await createImageBitmap(await r.blob(), {premultiplyAlpha: 'none', colorSpaceConversion: 'none'});
+    const c = document.createElement('canvas'); c.width = c.height = 512; const x = c.getContext('2d', {willReadFrequently: true});
+    x.drawImage(bm, 0, 0); const d = x.getImageData(0, 0, 512, 512).data, o = new Uint8Array(N * 3);
+    for (let i = 0; i < N; i++) { o[i * 3] = d[i * 4]; o[i * 3 + 1] = d[i * 4 + 1]; o[i * 3 + 2] = d[i * 4 + 2]; } return o; };
+  const [c, m] = await Promise.all([get('c'), get('m')]); return {c, m};
+}
+function draw(canvas, pre) {
+  const S = canvas.width, x = canvas.getContext('2d'), img = x.createImageData(512, 512), d = img.data;
+  for (let i = 0, k = 0; i < N; i++, k += 4) { const a = pre[k + 3];
+    if (a > 0) { d[k] = Math.min(255, pre[k] / a * 255); d[k + 1] = Math.min(255, pre[k + 1] / a * 255); d[k + 2] = Math.min(255, pre[k + 2] / a * 255); } d[k + 3] = a * 255; }
+  if (S === 512) { x.putImageData(img, 0, 0); return; }
+  const t = document.createElement('canvas'); t.width = t.height = 512; t.getContext('2d').putImageData(img, 0, 0);
+  x.clearRect(0, 0, S, S); x.drawImage(t, 0, 0, S, S);
+}
+const handLayer = () => opt.hand ? hands[opt.hand + '-t' + (opt.tone || 0)] : null;
+function handOnly(h) { const o = new Float32Array(N * 4);
+  for (let i = 0; i < N; i++) { o[i * 4] = h.c[i * 3] / 255; o[i * 4 + 1] = h.c[i * 3 + 1] / 255; o[i * 4 + 2] = h.c[i * 3 + 2] / 255; o[i * 4 + 3] = h.m[i * 3] / 255; } return o; }
+function renderWith(s, o) { if (o.hand && o.handMode === 'emoji') return handOnly(hands[o.hand + '-t' + (o.tone || 0)]);
+  return D9Core.render(M, L, s, {tone: o.tone || null, hairColor: o.hairColor, outfitColor: s.outfit ? o.outfitColor : null, hand: o.hand ? hands[o.hand + '-t' + (o.tone || 0)] : null}); }
+let queued = false;
+function update() {   // v1.0.1: let the tapped button repaint first, then draw once per frame
+  if (queued) return; queued = true;
+  requestAnimationFrame(() => setTimeout(() => { queued = false;
+    const t = performance.now(); const pre = renderWith(sel, opt); draw($('out'), pre);
+    $('time').innerHTML = 'Drawn in <b>' + Math.round(performance.now() - t) + ' ms</b>'; }));
+}
+function group(title, items, current, on, swatch) {
+  const box = document.createElement('div'); box.className = 'box';
+  const h = document.createElement('h2'); h.textContent = title; box.append(h);
+  const row = document.createElement('div'); row.className = 'row'; box.append(row);
+  for (const [label, value, color] of items) {
+    const b = document.createElement('button'); b.type = 'button'; b.dataset.v = String(value);
+    if (swatch) { b.className = 'sw'; b.title = label; b.setAttribute('aria-label', label); b.style.background = color || 'conic-gradient(#222,#6a4329,#bbb,#222)'; }
+    else b.textContent = label;
+    b.setAttribute('aria-pressed', String(value === current()));
+    b.onclick = () => { on(value); for (const x of row.children) x.setAttribute('aria-pressed', String(x === b)); update(); };
+    row.append(b);
+  }
+  return box;
+}
+function controls() {
+  const c = $('controls'); c.replaceChildren();
+  c.append(group('Skin tone', [['Original', 0, '#bd805b'], ...Object.entries(M.tones).map(([k, v]) => ['Tone ' + k, +k, v])], () => opt.tone, v => opt.tone = v, true));
+  c.append(group('Hair colour', [['Original', null, null], ...Object.entries(M.hair_colors).map(([k, v]) => [k.charAt(0).toUpperCase() + k.slice(1), k, v])], () => opt.hairColor, v => opt.hairColor = v, true));
+  for (const [cat, title, none, noneLabel] of CATS) {
+    const items = (none ? [[noneLabel || 'None', null]] : []).concat(M.parts[cat].map(p => [nice(cat, p.id), p.id]));
+    c.append(group(title, items, () => sel[cat] ?? null, v => { if (v === null) delete sel[cat]; else sel[cat] = v; }));
+  }
+  c.append(group('Outfit colour', [['Original', null, null], ...OUTFIT_COLORS.map(([n, h]) => [n, h, h])], () => opt.outfitColor, v => opt.outfitColor = v, true));
+  { const g = c.lastElementChild, row = g.querySelector('.row'), pk = document.createElement('input');
+    pk.type = 'color'; pk.value = opt.outfitColor || '#9e1b32'; pk.title = 'Any colour'; pk.setAttribute('aria-label', 'Any outfit colour');
+    pk.oninput = () => { opt.outfitColor = pk.value; for (const x of row.children) if (x !== pk) x.setAttribute('aria-pressed', 'false'); update(); };
+    row.append(pk); const n = document.createElement('p'); n.className = 'note';
+    n.textContent = 'Colours the outfit you pick above and keeps its folds. The base top has no colour mask yet, so pick an outfit first.'; g.append(n); }
+  c.append(group('Hand-sign sticker', [['None', null], ...M.hands.map(h => [HANDS[h] || h, h])], () => opt.hand, v => opt.hand = v));
+  const hn = c.lastElementChild, n = document.createElement('p'); n.className = 'note';
+  n.textContent = 'Hand signs are their own stickers, not part of the character, so this shows the hands alone in the skin tone you picked. Random look leaves them off.';
+  hn.append(n);
+}
+// a check: the option draws, has coverage, and changes the picture vs. the baseline
+function diff(a, b) { let n = 0; for (let k = 0; k < a.length; k += 4) if (Math.abs(a[k] - b[k]) + Math.abs(a[k + 1] - b[k + 1]) + Math.abs(a[k + 2] - b[k + 2]) + Math.abs(a[k + 3] - b[k + 3]) > .04) n++; return n; }
+function coverage(p) { let n = 0; for (let k = 3; k < p.length; k += 4) if (p[k] > .5) n++; return n; }
+async function runAll() {
+  $('runAll').disabled = true; $('results').replaceChildren(); let ok = 0, bad = 0;
+  const tests = [];
+  const add = (title, label, s, o, base, apply) => tests.push({title, label, s, o, base, apply});
+  for (const [cat, title, none] of CATS) for (const p of M.parts[cat]) {
+    const s = {...sel, [cat]: p.id}, base = {...sel}; if (none) delete base[cat];
+    else base[cat] = (M.parts[cat].find(q => q.id !== p.id) || p).id;
+    add(title, nice(cat, p.id), s, {...opt}, none ? base : (M.parts[cat].length > 1 ? base : null), () => { sel[cat] = p.id; });
+  }
+  for (const k of Object.keys(M.tones)) add('Skin tone', 'Tone ' + k, {...sel}, {...opt, tone: +k}, {...sel}, () => { opt.tone = +k; });
+  const hs = {...sel, hair: sel.hair || M.parts.hair[0].id};
+  for (const k of Object.keys(M.hair_colors)) add('Hair colour', k.charAt(0).toUpperCase() + k.slice(1), hs, {...opt, hairColor: k}, hs, () => { sel.hair = hs.hair; opt.hairColor = k; });
+  const os = {...sel, outfit: sel.outfit || M.parts.outfit[0].id};
+  for (const [n, h] of OUTFIT_COLORS) add('Outfit colour', n, os, {...opt, outfitColor: h}, os, () => { sel.outfit = os.outfit; opt.outfitColor = h; });
+  for (const h of M.hands) add('Hand-sign stickers', HANDS[h] || h, {...sel}, {...opt, hand: h, handMode: 'emoji'}, null, () => { opt.hand = h; opt.handMode = 'emoji'; });
+  const blocks = {};
+  for (let i = 0; i < tests.length; i++) {
+    const t = tests[i];
+    if (!blocks[t.title]) { const d = document.createElement('div'); d.className = 'cat'; const h = document.createElement('h3'); h.textContent = t.title;
+      const s = document.createElement('div'); s.className = 'strip'; d.append(h, s); $('results').append(d); blocks[t.title] = {s, h, ok: 0, n: 0}; }
+    let pass = false, why = '';
+    try {
+      const pre = renderWith(t.s, t.o), cov = coverage(pre);
+      let baseO = {...t.o}; if (t.title === 'Skin tone') baseO.tone = 0; if (t.title === 'Hair colour') baseO.hairColor = null; if (t.title === 'Outfit colour') baseO.outfitColor = null; 
+      const changed = t.base ? diff(pre, renderWith(t.base, baseO)) : Infinity;
+      pass = cov > 20000 && changed > 30; why = !(cov > 20000) ? 'draws almost nothing' : changed > 30 ? '' : 'no visible change';
+      const th = document.createElement('button'); th.type = 'button'; th.className = 'th';
+      const cv = document.createElement('canvas'); cv.width = cv.height = 160; draw(cv, pre);
+      const lab = document.createElement('div'); lab.innerHTML = (pass ? '<span class="ok">✓</span> ' : '<span class="bad">✗</span> ');
+      lab.append(document.createTextNode(t.label + (why ? ' · ' + why : '')));
+      th.append(cv, lab); th.onclick = () => { t.apply(); controls(); update(); window.scrollTo({top: 0, behavior: 'smooth'}); };
+      blocks[t.title].s.append(th);
+    } catch (e) { why = 'error: ' + e.message; const p = document.createElement('p'); p.className = 'bad'; p.textContent = t.label + ' · ' + why; blocks[t.title].s.append(p); }
+    blocks[t.title].n++; if (pass) { ok++; blocks[t.title].ok++; } else bad++;
+    blocks[t.title].h.textContent = t.title + ' · ' + blocks[t.title].ok + ' of ' + blocks[t.title].n + ' working';
+    $('sum').textContent = ok + ' working, ' + bad + ' not working, ' + (tests.length - i - 1) + ' to go';
+    await new Promise(r => setTimeout(r));
+  }
+  $('sum').textContent = ok + ' of ' + tests.length + ' options working' + (bad ? ', ' + bad + ' not working' : '');
+  $('runAll').disabled = false;
+}
+async function boot() {
+  M = await (await fetch('layers.json')).json();
+  const names = [['model', M.model]];
+  for (const [cat, list] of Object.entries(M.parts)) for (const p of list) { names.push([cat + ':' + p.id, p.L]); if (p.B) names.push([cat + ':' + p.id + ':B', p.B]); }
+  for (const h of M.hands) for (let t = 0; t <= 6; t++) names.push(['hand:' + h + '-t' + t, 'hand-' + h + '-t' + t]);
+  let done = 0; const loaded = {};
+  const queue = names.slice();
+  await Promise.all(Array.from({length: 6}, async () => { while (queue.length) { const [k, n] = queue.shift(); loaded[k] = await layer(n); done++;
+    $('prog').style.width = (100 * done / names.length) + '%'; $('status').textContent = 'Loading the approved parts… ' + done + ' of ' + names.length; } }));
+  L.model = loaded.model;
+  for (const [cat, list] of Object.entries(M.parts)) { L.parts[cat] = {}; for (const p of list) L.parts[cat][p.id] = {L: loaded[cat + ':' + p.id], B: loaded[cat + ':' + p.id + ':B'] || null, pivot: p.pivot}; }
+  for (const h of M.hands) for (let t = 0; t <= 6; t++) hands[h + '-t' + t] = loaded['hand:' + h + '-t' + t];
+  const first = (cat, pref) => (M.parts[cat].find(p => p.id === pref) || M.parts[cat][0]).id;
+  sel.brows = first('brows', 'pilot-brows'); sel.noses = first('noses', 'pilot-nose'); sel.lips = first('lips', 'pilot-lips'); sel.eyes = first('eyes', 'pilot-eyes'); sel.hair = first('hair', 'wash_and_go');
+  const total = Object.values(M.parts).reduce((a, l) => a + l.length, 0);
+  $('status').textContent = total + ' approved parts and ' + M.hands.length + ' sign hands loaded. Engine ' + M.engine + '.';
+  $('bench').hidden = false; $('sheet').hidden = false; controls(); update();
+}
+$('bgBtn').onclick = () => { const on = $('stage').classList.toggle('check'); $('bgBtn').textContent = on ? 'Show plain mat' : 'Show transparency'; };
+$('rand').onclick = () => { const pick = a => a[Math.floor(Math.random() * a.length)];
+  for (const [cat, , none] of CATS) { const ids = M.parts[cat].map(p => p.id); if (none && Math.random() < .35) delete sel[cat]; else sel[cat] = pick(ids); }
+  opt.tone = pick([0, 1, 2, 3, 4, 5, 6]); opt.hairColor = pick([null, ...Object.keys(M.hair_colors)]); opt.outfitColor = pick([null, null, ...OUTFIT_COLORS.map(c => c[1])]); opt.hand = null; controls(); update(); };
+$('runAll').onclick = runAll;
+boot().catch(e => { $('status').textContent = 'Some parts did not load (' + e.message + '). Reload the page to try again.'; });
+}
+</script>
+</body></html>

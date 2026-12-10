@@ -1,0 +1,240 @@
+{
+ "size": 512,
+ "parts": {
+  "noses": [
+   {
+    "id": "nose_broad",
+    "L": "noses-nose_broad"
+   },
+   {
+    "id": "nose_button",
+    "L": "noses-nose_button"
+   },
+   {
+    "id": "nose_defined",
+    "L": "noses-nose_defined"
+   },
+   {
+    "id": "nose_narrow",
+    "L": "noses-nose_narrow"
+   },
+   {
+    "id": "nose_upturned",
+    "L": "noses-nose_upturned"
+   },
+   {
+    "id": "pilot-nose",
+    "L": "noses-pilot-nose"
+   }
+  ],
+  "lips": [
+   {
+    "id": "lips_cupid",
+    "L": "lips-lips_cupid"
+   },
+   {
+    "id": "lips_lower_full",
+    "L": "lips-lips_lower_full"
+   },
+   {
+    "id": "lips_round",
+    "L": "lips-lips_round"
+   },
+   {
+    "id": "lips_thin",
+    "L": "lips-lips_thin"
+   },
+   {
+    "id": "pilot-lips",
+    "L": "lips-pilot-lips"
+   }
+  ],
+  "eyes": [
+   {
+    "id": "pilot-eyes",
+    "L": "eyes-pilot-eyes"
+   }
+  ],
+  "brows": [
+   {
+    "id": "brows_angular",
+    "L": "brows-brows_angular"
+   },
+   {
+    "id": "brows_feathered",
+    "L": "brows-brows_feathered"
+   },
+   {
+    "id": "brows_flat",
+    "L": "brows-brows_flat"
+   },
+   {
+    "id": "brows_soft",
+    "L": "brows-brows_soft"
+   },
+   {
+    "id": "brows_straight",
+    "L": "brows-brows_straight"
+   },
+   {
+    "id": "pilot-brows",
+    "L": "brows-pilot-brows"
+   }
+  ],
+  "hair": [
+   {
+    "id": "loc_updo",
+    "L": "hair-loc_updo",
+    "pivot": "#2d2927",
+    "B": "hairback-loc_updo"
+   },
+   {
+    "id": "side_braid",
+    "L": "hair-side_braid",
+    "pivot": "#2d2927",
+    "B": "hairback-side_braid"
+   },
+   {
+    "id": "side_part_bob",
+    "L": "hair-side_part_bob",
+    "pivot": "#2d2927",
+    "B": "hairback-side_part_bob"
+   },
+   {
+    "id": "wash_and_go",
+    "L": "hair-wash_and_go",
+    "pivot": "#2d2927",
+    "B": "hairback-wash_and_go"
+   }
+  ],
+  "outfit": [
+   {
+    "id": "cardigan",
+    "L": "outfit-cardigan"
+   },
+   {
+    "id": "crewneck",
+    "L": "outfit-crewneck"
+   },
+   {
+    "id": "hoodie",
+    "L": "outfit-hoodie"
+   },
+   {
+    "id": "varsity",
+    "L": "outfit-varsity"
+   }
+  ],
+  "glasses": [
+   {
+    "id": "cat_eye",
+    "L": "glasses-cat_eye"
+   },
+   {
+    "id": "glasses",
+    "L": "glasses-glasses"
+   },
+   {
+    "id": "glasses_aviator",
+    "L": "glasses-glasses_aviator"
+   },
+   {
+    "id": "glasses_square",
+    "L": "glasses-glasses_square"
+   },
+   {
+    "id": "glasses_sunglasses",
+    "L": "glasses-glasses_sunglasses"
+   }
+  ],
+  "earrings": [
+   {
+    "id": "earrings",
+    "L": "earrings-earrings"
+   },
+   {
+    "id": "earrings_creole",
+    "L": "earrings-earrings_creole"
+   },
+   {
+    "id": "earrings_diamond",
+    "L": "earrings-earrings_diamond"
+   },
+   {
+    "id": "earrings_drop",
+    "L": "earrings-earrings_drop"
+   },
+   {
+    "id": "earrings_pearl",
+    "L": "earrings-earrings_pearl"
+   }
+  ],
+  "necklaces": [
+   {
+    "id": "necklace",
+    "L": "necklaces-necklace"
+   },
+   {
+    "id": "necklace_chain",
+    "L": "necklaces-necklace_chain"
+   },
+   {
+    "id": "necklace_pearl",
+    "L": "necklaces-necklace_pearl"
+   },
+   {
+    "id": "necklace_pendant",
+    "L": "necklaces-necklace_pendant"
+   },
+   {
+    "id": "necklace_silver",
+    "L": "necklaces-necklace_silver"
+   }
+  ]
+ },
+ "hands": [
+  "aka",
+  "apa",
+  "dst",
+  "ipt",
+  "kap",
+  "opp",
+  "pbs",
+  "sgr",
+  "zpb"
+ ],
+ "head_bbox": [
+  166.58373205741626,
+  102.48165869218501,
+  345.4162679425837,
+  305.81180223285486
+ ],
+ "pivots": {
+  "skin": "#bd805b",
+  "hair": "#4e4948"
+ },
+ "tones": {
+  "1": "#f4d9c3",
+  "2": "#e3b894",
+  "3": "#c98f68",
+  "4": "#a56d47",
+  "5": "#7b4d31",
+  "6": "#4d2e1f"
+ },
+ "hair_colors": {
+  "black": "#211a1a",
+  "soft black": "#352a2b",
+  "espresso": "#382620",
+  "dark brown": "#50352b",
+  "chestnut": "#704633",
+  "auburn": "#742f24",
+  "copper": "#a65433",
+  "honey": "#ae793c",
+  "blonde": "#cc9e65",
+  "platinum": "#dfd0bd",
+  "salt and pepper": "#8e817e",
+  "gray": "#9b9598"
+ },
+ "engine": "core-2.1.0-candidate",
+ "model": "model"
+}
