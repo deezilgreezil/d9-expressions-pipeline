@@ -1,0 +1,52 @@
+{
+ "id": "woman-outfit-zpb_blazer",
+ "attempt": 1,
+ "raw": "trackb/raw/woman-outfit-zpb_blazer-a1.jpg",
+ "registration": {
+  "matches": 754,
+  "inliers": 605,
+  "scale": 1.001,
+  "rot_deg": 0.111,
+  "tx": 0.5,
+  "ty": -0.74,
+  "resid_px_median": 0.818,
+  "method": "orb"
+ },
+ "issues": [],
+ "notes": [],
+ "purity": {
+  "changed_in_zone": 260079,
+  "changed_outside_zone": 2461,
+  "ratio_out_in": 0.009
+ },
+ "components_dropped_small": 0,
+ "old_garment_uncovered_px": 847,
+ "layers": [
+  {
+   "name": "woman-outfit-zpb_blazer",
+   "size": [
+    512,
+    512
+   ],
+   "alpha_px": 55882,
+   "opaque_px": 52506,
+   "bbox": [
+    78,
+    322,
+    433,
+    503
+   ],
+   "border_touch": false,
+   "white_left_px": 0,
+   "components": 1
+  }
+ ],
+ "files": {
+  "main": [
+   "/workspace/d9/sandbox/studio/L/woman-outfit-zpb_blazer-c.png",
+   "/workspace/d9/sandbox/studio/L/woman-outfit-zpb_blazer-m.png"
+  ]
+ },
+ "seconds": 2.0,
+ "auto_pass": true
+}

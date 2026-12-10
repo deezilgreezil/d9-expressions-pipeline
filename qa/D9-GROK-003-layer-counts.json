@@ -1,0 +1,23 @@
+{
+ "method": "A layer = one engine image pair (<name>-c.png colour + <name>-m.png mask), counted once by name. Each name is assigned to the character whose live manifest references it (layers.json = woman, layers-man.json = man): the model, every part L, every hair-back B and every expression part. The 9 sign hands x 7 tones are shared by both characters and counted once as \"shared\". PNG files = 2 x layers.",
+ "woman": 46,
+ "man": 80,
+ "shared_hands": 63,
+ "total_layers": 189,
+ "png_files": 378,
+ "files_on_mirror": 189,
+ "referenced_but_missing": [],
+ "on_mirror_not_referenced": [],
+ "woman_breakdown": {
+  "part_layers": 41,
+  "model": 1,
+  "hair_backs": 4
+ },
+ "man_breakdown": {
+  "model": 1,
+  "hair_backs": 1,
+  "expression_parts": 15,
+  "part_layers": 63
+ },
+ "correction": "D9-GROK-001 reported woman 52 / man 74; that split was wrong. Correct: woman 46 / man 80 (totals 189 layers / 378 PNGs unchanged)."
+}

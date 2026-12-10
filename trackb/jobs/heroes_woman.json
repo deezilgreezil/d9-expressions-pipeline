@@ -1,0 +1,156 @@
+[
+ {
+  "file": "hero__zpb__base__t0.png",
+  "state": {
+   "ch": "woman",
+   "tone": null,
+   "sel": {
+    "outfit": "gk_zpb_blazer",
+    "hair": "wash_and_go"
+   }
+  }
+ },
+ {
+  "file": "hero__zpb__base__t1.png",
+  "state": {
+   "ch": "woman",
+   "tone": "1",
+   "sel": {
+    "outfit": "gk_zpb_blazer",
+    "hair": "wash_and_go"
+   }
+  }
+ },
+ {
+  "file": "hero__zpb__base__t2.png",
+  "state": {
+   "ch": "woman",
+   "tone": "2",
+   "sel": {
+    "outfit": "gk_zpb_blazer",
+    "hair": "wash_and_go"
+   }
+  }
+ },
+ {
+  "file": "hero__zpb__base__t3.png",
+  "state": {
+   "ch": "woman",
+   "tone": "3",
+   "sel": {
+    "outfit": "gk_zpb_blazer",
+    "hair": "wash_and_go"
+   }
+  }
+ },
+ {
+  "file": "hero__zpb__base__t4.png",
+  "state": {
+   "ch": "woman",
+   "tone": "4",
+   "sel": {
+    "outfit": "gk_zpb_blazer",
+    "hair": "wash_and_go"
+   }
+  }
+ },
+ {
+  "file": "hero__zpb__base__t5.png",
+  "state": {
+   "ch": "woman",
+   "tone": "5",
+   "sel": {
+    "outfit": "gk_zpb_blazer",
+    "hair": "wash_and_go"
+   }
+  }
+ },
+ {
+  "file": "hero__zpb__base__t6.png",
+  "state": {
+   "ch": "woman",
+   "tone": "6",
+   "sel": {
+    "outfit": "gk_zpb_blazer",
+    "hair": "wash_and_go"
+   }
+  }
+ },
+ {
+  "file": "hero__sgr__base__t0.png",
+  "state": {
+   "ch": "woman",
+   "tone": null,
+   "sel": {
+    "outfit": "gk_sgr_cardigan",
+    "hair": "side_part_bob"
+   }
+  }
+ },
+ {
+  "file": "hero__sgr__base__t1.png",
+  "state": {
+   "ch": "woman",
+   "tone": "1",
+   "sel": {
+    "outfit": "gk_sgr_cardigan",
+    "hair": "side_part_bob"
+   }
+  }
+ },
+ {
+  "file": "hero__sgr__base__t2.png",
+  "state": {
+   "ch": "woman",
+   "tone": "2",
+   "sel": {
+    "outfit": "gk_sgr_cardigan",
+    "hair": "side_part_bob"
+   }
+  }
+ },
+ {
+  "file": "hero__sgr__base__t3.png",
+  "state": {
+   "ch": "woman",
+   "tone": "3",
+   "sel": {
+    "outfit": "gk_sgr_cardigan",
+    "hair": "side_part_bob"
+   }
+  }
+ },
+ {
+  "file": "hero__sgr__base__t4.png",
+  "state": {
+   "ch": "woman",
+   "tone": "4",
+   "sel": {
+    "outfit": "gk_sgr_cardigan",
+    "hair": "side_part_bob"
+   }
+  }
+ },
+ {
+  "file": "hero__sgr__base__t5.png",
+  "state": {
+   "ch": "woman",
+   "tone": "5",
+   "sel": {
+    "outfit": "gk_sgr_cardigan",
+    "hair": "side_part_bob"
+   }
+  }
+ },
+ {
+  "file": "hero__sgr__base__t6.png",
+  "state": {
+   "ch": "woman",
+   "tone": "6",
+   "sel": {
+    "outfit": "gk_sgr_cardigan",
+    "hair": "side_part_bob"
+   }
+  }
+ }
+]

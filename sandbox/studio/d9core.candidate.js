@@ -1,5 +1,6 @@
 // D9 engine core-2.1 + SANDBOX CANDIDATE PATCHES (d9core.candidate.js, Grok, 2026-12-10). NOT the live file.
 // Patch 1 (opt.suppress, default on): a headwear part may carry S, a hair-suppression layer (m.R = weight); hair front AND back alpha are scaled by (1 - S).
+// Patch 3 (hair_rule 'wrap'): see render(); per-hat S masks are data (one mask per hat, built by tools/pipeline/perhat.py).
 // Patch 2 (opt.skinSplit, default on): skin is recoloured on the skin-material share of each pixel's colour only, tracked per layer,
 //   instead of a blended weight skin*(1-hair) on the mixed colour. Removes the native-orange rim where hair/beard edges mix with skin.
 // Original header: D9 engine core-2.1, 512 preview port (CANDIDATE). Same layer order and recolor maths as
@@ -20,6 +21,11 @@ function render(M, L, sel, opt) {
   let supW = null;                        // hair suppression weights (patch 1)
   if (SUP && sel.headwear && L.parts.headwear && L.parts.headwear[sel.headwear] && L.parts.headwear[sel.headwear].S) {
     const sm = L.parts.headwear[sel.headwear].S.m; supW = new Float32Array(N); for (let i = 0; i < N; i++) supW[i] = sm[i * 3] / 255;
+    // Patch 3 (per-headwear hair rule, Dec 10 owner call): a headwear entry with hair_rule 'wrap' (durag, headwrap) uses its own
+    // contour mask only when the chosen hair is tagged length 'long' (locs, braids, twists hang below the wrap); any other hair is hidden.
+    const hw = (M.parts && M.parts.headwear || []).find(p => p.id === sel.headwear);
+    const hr = sel.hair ? (M.parts && M.parts.hair || []).find(p => p.id === sel.hair) : null;
+    if (hw && hw.hair_rule === 'wrap' && !(hr && hr.length === 'long')) supW.fill(1);
   }
   const rgba = new Float32Array(N * 4), skin = new Float32Array(N), hair = new Float32Array(N),
     cover = new Float32Array(N), brow = new Float32Array(N), body = new Float32Array(N), fab = new Float32Array(N);

@@ -1,0 +1,166 @@
+{
+ "method": "perhat_suppression(inset=12, edge_w=24, feather=3, slope=0.45 beside the hat) at 1254",
+ "man": {
+  "beanie": {
+   "x0": 432,
+   "x1": 818,
+   "lower_edge_left": 479.0,
+   "lower_edge_right": 476.5,
+   "lower_edge_min": 385.0,
+   "lower_edge_max": 483.0,
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-headwear-job3-batch1-2026-12-06/parts/beanie/headwear/delta.png",
+   "src_sha256": "69678093fc2f1ffddba7b8d24284ff43cd7c82183459aa808018d6dceae5439a",
+   "weight_px_1254": 644435,
+   "shared_weight_px_1254": 511632
+  },
+  "beret": {
+   "x0": 422,
+   "x1": 849,
+   "lower_edge_left": 415.5,
+   "lower_edge_right": 452.0,
+   "lower_edge_min": 375.0,
+   "lower_edge_max": 472.0,
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-headwear-job3-batch1-2026-12-06/parts/beret/headwear/delta.png",
+   "src_sha256": "9423ca22f910941f39ef7d31dc61b41661efa68308ce8fafd53dec2888c452ae",
+   "weight_px_1254": 592801,
+   "shared_weight_px_1254": 511632
+  },
+  "bucket": {
+   "x0": 371,
+   "x1": 872,
+   "lower_edge_left": 523.5,
+   "lower_edge_right": 523.5,
+   "lower_edge_min": 387.0,
+   "lower_edge_max": 532.0,
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-headwear-job3-batch1-2026-12-06/parts/bucket/headwear/delta.png",
+   "src_sha256": "3b207a1c9f9dc65a89ab8c149e4efdd88603348c28a2f5d86b5cafca345db514",
+   "weight_px_1254": 661169,
+   "shared_weight_px_1254": 511632
+  },
+  "cap": {
+   "x0": 442,
+   "x1": 809,
+   "lower_edge_left": 461.5,
+   "lower_edge_right": 462.5,
+   "lower_edge_min": 384.0,
+   "lower_edge_max": 476.0,
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-headwear-job3-batch1-2026-12-06/parts/cap/headwear/delta.png",
+   "src_sha256": "0c0c673fb4d0908793d45f0a71ea767183f1fd115f1a5fab4634e1cf974a3519",
+   "weight_px_1254": 634177,
+   "shared_weight_px_1254": 511632
+  },
+  "fedora": {
+   "x0": 355,
+   "x1": 890,
+   "lower_edge_left": 435.5,
+   "lower_edge_right": 433.5,
+   "lower_edge_min": 370.0,
+   "lower_edge_max": 478.0,
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-headwear-job3-batch1-2026-12-06/parts/fedora/headwear/delta.png",
+   "src_sha256": "48967b7f773fc6fb08a24d66f05b8f5536e2c2faecbb117730dcda11f168bbe2",
+   "weight_px_1254": 573371,
+   "shared_weight_px_1254": 511632
+  },
+  "flatcap": {
+   "x0": 430,
+   "x1": 818,
+   "lower_edge_left": 444.5,
+   "lower_edge_right": 462.5,
+   "lower_edge_min": 383.0,
+   "lower_edge_max": 470.0,
+   "src": "/workspace/d9/supplied/extracted/pool/man/raw/3d-man-headwear-job3-batch1-2026-12-06/parts/flatcap/headwear/delta.png",
+   "src_sha256": "86acfd240bab9f6c80bf6a8fec37c0e9b7e8c672b7dd3378ccba6726313d929f",
+   "weight_px_1254": 620807,
+   "shared_weight_px_1254": 511632
+  }
+ },
+ "woman_reissue": {
+  "beanie": {
+   "src": "D9-REISSUE-3d-woman-headwear-batch2-hats-only-2026-12-09.zip::parts/headwear/delta.png",
+   "src_sha256": "69050deb8cd50addfe560342f77a7e6c869dc3550b1dc03c9d05cfb5a95bb554",
+   "x0": 430,
+   "x1": 820,
+   "lower_edge_left": 502.0,
+   "lower_edge_right": 490.0,
+   "lower_edge_min": 359.0,
+   "lower_edge_max": 505.0,
+   "weight_px_1254": 651888,
+   "shared_weight_px_1254": 500346
+  },
+  "beret": {
+   "src": "D9-REISSUE-3d-woman-headwear-batch2-hats-only-2026-12-09.zip::parts/headwear_beret/delta.png",
+   "src_sha256": "5fbb56a4eb4df71946cb2f9477120c9407a23012e281da4b1b1bd337eb633f4c",
+   "x0": 376,
+   "x1": 828,
+   "lower_edge_left": 455.5,
+   "lower_edge_right": 428.0,
+   "lower_edge_min": 329.0,
+   "lower_edge_max": 492.0,
+   "weight_px_1254": 586295,
+   "shared_weight_px_1254": 500346
+  },
+  "bucket": {
+   "src": "D9-REISSUE-3d-woman-headwear-batch2-hats-only-2026-12-09.zip::parts/headwear_bucket/delta.png",
+   "src_sha256": "7ee9cbe3d7494cc2c2b931200a8490672ad258c10db0fdc9a17fc2776b20c669",
+   "x0": 351,
+   "x1": 900,
+   "lower_edge_left": 529.0,
+   "lower_edge_right": 531.0,
+   "lower_edge_min": 398.0,
+   "lower_edge_max": 540.0,
+   "weight_px_1254": 659627,
+   "shared_weight_px_1254": 500346
+  },
+  "cap": {
+   "src": "D9-REISSUE-3d-woman-headwear-batch2-hats-only-2026-12-09.zip::parts/headwear_cap/delta.png",
+   "src_sha256": "8c7c7921b5114abdc25cc3545bc675e3f582769e2f6420a75985496c2225c0ce",
+   "x0": 435,
+   "x1": 815,
+   "lower_edge_left": 463.0,
+   "lower_edge_right": 462.0,
+   "lower_edge_min": 382.0,
+   "lower_edge_max": 494.0,
+   "weight_px_1254": 633662,
+   "shared_weight_px_1254": 500346
+  },
+  "fedora": {
+   "src": "D9-REISSUE-3d-woman-headwear-batch2-hats-only-2026-12-09.zip::parts/headwear_fedora/delta.png",
+   "src_sha256": "a10857644b1995495d505d37b742333cddeab3a95315ed998037a840990cac12",
+   "x0": 345,
+   "x1": 895,
+   "lower_edge_left": 430.5,
+   "lower_edge_right": 431.0,
+   "lower_edge_min": 370.0,
+   "lower_edge_max": 486.0,
+   "weight_px_1254": 568931,
+   "shared_weight_px_1254": 500346
+  },
+  "shawl_bow": {
+   "src": "D9-REISSUE-3d-woman-headwear-batch2-hats-only-2026-12-09.zip::parts/shawl_bow/delta.png",
+   "src_sha256": "fc5ef253c110eaba65a4a3964a8258c256f229f5ff1de8875307b162a011a99f",
+   "note": "no suppression supplied (bow sits on top of the hair); none added"
+  }
+ },
+ "wrap": {
+  "durag": {
+   "x0": 443,
+   "x1": 809,
+   "lower_edge_left": 479.0,
+   "lower_edge_right": 482.5,
+   "lower_edge_min": 395.0,
+   "lower_edge_max": 490.0,
+   "weight_px_1254": 657823,
+   "rule": "wrap: contour mask when hair.length == long, else hide all hair"
+  },
+  "headwrap": {
+   "x0": 392,
+   "x1": 864,
+   "lower_edge_left": 485.0,
+   "lower_edge_right": 487.5,
+   "lower_edge_min": 287.0,
+   "lower_edge_max": 611.0,
+   "weight_px_1254": 627788,
+   "rule": "wrap: contour mask when hair.length == long, else hide all hair"
+  }
+ }
+}

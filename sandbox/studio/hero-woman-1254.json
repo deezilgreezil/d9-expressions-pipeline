@@ -1,0 +1,112 @@
+{
+ "size": 1254,
+ "character": "woman",
+ "model": "woman-model-1254",
+ "parts": {
+  "noses": [],
+  "lips": [],
+  "eyes": [],
+  "brows": [],
+  "hair": [
+   {
+    "id": "loc_updo",
+    "L": "woman-hair-loc_updo-1254",
+    "pivot": "#2d2927",
+    "status": "APPROVED (pool part, re-encoded at 1254 in the sandbox)"
+   },
+   {
+    "id": "side_braid",
+    "L": "woman-hair-side_braid-1254",
+    "pivot": "#2d2927",
+    "status": "APPROVED (pool part, re-encoded at 1254 in the sandbox)",
+    "B": "woman-hair-side_braid-back-1254"
+   },
+   {
+    "id": "side_part_bob",
+    "L": "woman-hair-side_part_bob-1254",
+    "pivot": "#2d2927",
+    "status": "APPROVED (pool part, re-encoded at 1254 in the sandbox)",
+    "B": "woman-hair-side_part_bob-back-1254"
+   },
+   {
+    "id": "wash_and_go",
+    "L": "woman-hair-wash_and_go-1254",
+    "pivot": "#2d2927",
+    "status": "APPROVED (pool part, re-encoded at 1254 in the sandbox)",
+    "B": "woman-hair-wash_and_go-back-1254"
+   }
+  ],
+  "outfit": [
+   {
+    "id": "gk_sgr_cardigan",
+    "L": "woman-outfit-sgr_cardigan-1254",
+    "status": "CANDIDATE",
+    "source": "grok-trackb"
+   },
+   {
+    "id": "gk_turtleneck",
+    "L": "woman-outfit-turtleneck-1254",
+    "status": "CANDIDATE",
+    "source": "grok-trackb"
+   },
+   {
+    "id": "gk_zpb_blazer",
+    "L": "woman-outfit-zpb_blazer-1254",
+    "status": "CANDIDATE",
+    "source": "grok-trackb"
+   }
+  ],
+  "glasses": [
+   {
+    "id": "gk_shades_cateye",
+    "L": "woman-glasses-shades_cateye-1254",
+    "status": "CANDIDATE",
+    "source": "grok-trackb"
+   }
+  ],
+  "earrings": [
+   {
+    "id": "gk_gold_hoops",
+    "L": "woman-earrings-gold_hoops-1254",
+    "status": "CANDIDATE",
+    "source": "grok-trackb"
+   }
+  ],
+  "necklaces": [],
+  "headwear": []
+ },
+ "head_bbox": [
+  408,
+  251,
+  846,
+  749
+ ],
+ "pivots": {
+  "skin": "#bd805b",
+  "hair": "#4e4948"
+ },
+ "tones": {
+  "1": "#f4d9c3",
+  "2": "#e3b894",
+  "3": "#c98f68",
+  "4": "#a56d47",
+  "5": "#7b4d31",
+  "6": "#4d2e1f"
+ },
+ "hair_colors": {
+  "black": "#211a1a",
+  "soft black": "#352a2b",
+  "espresso": "#382620",
+  "dark brown": "#50352b",
+  "chestnut": "#704633",
+  "auburn": "#742f24",
+  "copper": "#a65433",
+  "honey": "#ae793c",
+  "blonde": "#cc9e65",
+  "platinum": "#dfd0bd",
+  "salt and pepper": "#8e817e",
+  "gray": "#9b9598"
+ },
+ "engine": "core-2.1.0-candidate",
+ "sandbox": "Grok sandbox 1254 hero manifest (D9-GROK-003). Not for production."
+}

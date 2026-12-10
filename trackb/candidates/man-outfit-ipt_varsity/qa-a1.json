@@ -1,0 +1,52 @@
+{
+ "id": "man-outfit-ipt_varsity",
+ "attempt": 1,
+ "raw": "trackb/raw/man-outfit-ipt_varsity-a1.jpg",
+ "registration": {
+  "matches": 469,
+  "inliers": 404,
+  "scale": 0.9985,
+  "rot_deg": 0.048,
+  "tx": 1.53,
+  "ty": 0.88,
+  "resid_px_median": 0.719,
+  "method": "orb"
+ },
+ "issues": [],
+ "notes": [],
+ "purity": {
+  "changed_in_zone": 59087,
+  "changed_outside_zone": 5884,
+  "ratio_out_in": 0.1
+ },
+ "components_dropped_small": 0,
+ "old_garment_uncovered_px": 19,
+ "layers": [
+  {
+   "name": "man-outfit-ipt_varsity",
+   "size": [
+    512,
+    512
+   ],
+   "alpha_px": 67044,
+   "opaque_px": 64869,
+   "bbox": [
+    32,
+    328,
+    480,
+    501
+   ],
+   "border_touch": false,
+   "white_left_px": 0,
+   "components": 1
+  }
+ ],
+ "files": {
+  "main": [
+   "/workspace/d9/sandbox/studio/L/man-outfit-ipt_varsity-c.png",
+   "/workspace/d9/sandbox/studio/L/man-outfit-ipt_varsity-m.png"
+  ]
+ },
+ "seconds": 1.9,
+ "auto_pass": true
+}

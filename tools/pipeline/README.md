@@ -19,3 +19,10 @@ site, the live mirror, or any approved master. All outputs go to trackb/ and san
 To repeat a run: start python3 -m http.server 8765 in /workspace/d9, then run
 process.py for each raw, then manifest.py, render_candidates.py, compare_jobs.py, the render_engine.js runs, and qa_compare.py.
 Python: tools/pyenv/bin/python (a venv with opencv-python-headless and scipy, both free).
+
+## D9-GROK-003
+- perhat.py / perhat_jobs.py / perhat_qa.py: per-hat suppression masks, the 190-job before/after set and metrics (trackb/perhat/perhat_qa.json).
+- process.py honours D9_SPEC=<spec json> (phase1_heroes.json = the 6 missing-org hero garments).
+- hero_layers.py (1254 layers + woman hair-front residue cleaning), hero_jobs.py (90 jobs), sticker.py (words layer, die-cut, 1254/1024/512 exports, hero_qa.json; pass org ids to rerun a subset), hero_contact.py (sheets).
+- ../qa_harness.sh + ../a1_extras.py: Track A1 QA harness (reproducible; about 48 s).
+

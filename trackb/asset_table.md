@@ -12,4 +12,4 @@
 | woman-outfit-turtleneck | new clothing | 1 | 0.9999 / 0.854 (orb) | 0.227 | PASS | ACCEPT | Covers the template blazer fully (9 px uncovered); tints cleanly. |
 | woman-earrings-gold_hoops | new accessory | 1 | 0.9986 / 0.647 (orb) | 0.709 | PASS | ACCEPT | Clean. |
 | woman-expression-big_smile | woman expressions (none live) | 2 | 1.0 / 0.0 (ecc-silhouette) | 0.468 | PASS | ACCEPT | Attempt 1 REJECTED: generator resized the head (registration scale 0.979, outside 0.97-1.03 with poor residual; face drift 0.9x zone). Attempt 2 accepted; split into eyes + lips region slots. Residual: brows lighter at t6, small chin texture. |
-| hand-thumbs_up | new sign-hand gesture (tone-bake test) | 1 | n/a / n/a  | n/a | PASS | ACCEPT | Sign hand sticker, 7 tones baked with the engine's recolour maths; framing matched to hand-zpb (bbox 197-316 vs 191-315). |
+| hand-thumbs_up | (archived) | 1 | n/a | n/a | PASS | OUT OF SCOPE (owner, Dec 10) | Hands stay limited to the 9 org signs. Moved to trackb/archived/rejected/hand-thumbs_up/. |

@@ -59,9 +59,14 @@ Rule of precedence: the **supplied governing specs (supplied/specs/GROK-*.md) ov
 8. Brief "hand gestures" for characters vs Dec 10 ruling: sign hands are standalone stickers only.
 
 ## 5. Audit status (see qa/report.md, qa/classification.json)
-189 layers: likely-approved 106 (byte-identical to the APPROVED Dec 8 L pack), likely-approved but provenance to re-verify 69 (man layers, re-converted), unknown 11 (man lip-rim review ×10, stubble), defective 2 (both sunglasses: iris ghosting), incomplete 1 (empty hairback-loc_updo). System defects: headwear × hair, tone-edge seams, missing man back hair, 512-only export.
+189 layers (D9-GROK-003 wording; nothing here is an approval, which needs Muse QA + Deezil): matches-approved-pack 106 (byte-identical to the APPROVED Dec 8 L pack), matches-approved-pack-content 69 (man layers, re-encoded; provenance to re-verify), unknown 11 (man lip-rim review ×10, stubble), defective 2 (both sunglasses: iris ghosting), incomplete 1 (empty hairback-loc_updo). System defects: headwear × hair, tone-edge seams, missing man back hair, 512-only export. Corrected layer counts (qa/D9-GROK-003-layer-counts.json): woman 46 = 41 parts + model + 4 hair-backs; man 80 = 63 parts + model + 1 hair-back + 15 expression parts; plus 63 shared hand layers = 189 layers / 378 PNGs (D9-GROK-001's 52/74 split was wrong).
 
 ## 6. Decisions log
 - 2026-12-10: local repo created; production-baseline = live mirror + specs; grok-dev = tools and QA.
 - 2026-12-10: D9-GROK-001 delivered to Drive 06 (authorized by Deezil via the parent, t8u).
 - Engine changes stay sandbox-only CANDIDATE patches until Deezil approves.
+- 2026-12-10 (Deezil, widget answer via the parent): one hair-suppression mask per hat (all hats); durag and headwrap hide hair on top but long locs/braids hang below (short hair stays hidden); thumbs-up hand is out of scope: hands stay org signs only (archived to trackb/archived/rejected/hand-thumbs_up/, review.json verdict out_of_scope); do the Phase 1 hero stickers next.
+- 2026-12-10: D9-GROK-003 = Track A1 per Muse GROK-PROMPT-D9-GROK-003.md (QA harness tools/qa_harness.sh, audit, counts, generation log) + the four owner decisions above. Engine Patch 3 (wrap rule) and per-hat masks are sandbox CANDIDATE only.
+- 2026-12-10: hero stickers use Classic (Tinos Bold) Greek letters; the Collegiate Greek font is not supplied (labelled, not substituted silently). Woman hair FRONT deltas carry template-blazer residue; a sandbox-derived cleaned copy is used for 1254 heroes only (approved files untouched); approval needed.
+- 2026-12-10 4:15 PM CST (Deezil): Greek letters stay Classic serif (Tinos Bold); decided.
+- 2026-12-10: STOP POINT until next week. Handoff: deliveries/HANDOFF-2026-12-10-stop-point.md (done/mid-task/next steps). Nothing merged or deployed. D9-GROK-004 items (letters up, woman beret/fedora masks, woman expressions) not started.

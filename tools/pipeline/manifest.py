@@ -30,6 +30,22 @@ for a in spec['assets']:
         ent = {'eyes': ent['L'] + '-eyes', 'lips': ent['L'] + '-lips'}
         M.setdefault('candidate_expressions', {})['gk_' + a['variant']] = ent; cands.append({'id': 'gk_' + a['variant'], 'layers': ent, 'status': 'CANDIDATE', 'category': cat, 'character': a['character']}); continue
     M['parts'].setdefault(cat, []).append(ent); cands.append({**ent, 'category': cat, 'character': a['character']})
+# --- Dec 10 owner calls (D9-GROK-003): one mask per hat, wrap rule, long-hair tags ---------------------------------
+ph = json.load(open(TB / 'perhat/perhat.json')) if (TB / 'perhat/perhat.json').exists() else None
+LONG = {'man': {'long_locs', 'gk_shoulder_twists'}, 'woman': {'side_braid', 'gk_knotless_braids'}}   # hangs below the shoulders (has a back layer)
+if ph:
+    for p in out['man']['parts'].get('headwear', []):
+        if p['id'] in ph['man']: p['S_shared'] = p.get('S'); p['S'] = f'man-headwear-{p["id"]}-suphat'; p['mask'] = 'per-hat (own lower contour)'
+    for ch, v in (('man', 'durag'), ('woman', 'headwrap')):
+        for p in out[ch]['parts'].get('headwear', []):
+            if p['id'] == 'gk_' + v: p['S_shared'] = p.get('S'); p['S'] = f'{ch}-headwear-{v}-suphat'; p['hair_rule'] = 'wrap'
+    for nm, e in ph['woman_reissue'].items():
+        ent = {'id': 'rw_' + nm, 'L': f'woman-headwear-rw_{nm}', 'status': 'CANDIDATE', 'source': 'D9-REISSUE-3d-woman-headwear-batch2 (00 Specs, read-only; Track A wiring)'}
+        if 'weight_px_1254' in e: ent['S'] = f'woman-headwear-rw_{nm}-suphat'; ent['S_shared'] = f'woman-headwear-rw_{nm}-sup'; ent['mask'] = 'per-hat (own lower contour)'
+        out['woman']['parts'].setdefault('headwear', []).append(ent)
+    for ch in out:
+        for p in out[ch]['parts'].get('hair', []):
+            if p['id'] in LONG[ch]: p['length'] = 'long'
 for hid, r in review.items():   # sign hands are shared by both characters
     if hid.startswith('hand-') and r.get('verdict') == 'accept':
         for ch in out: out[ch].setdefault('hands', []).append('gk_' + hid[5:])

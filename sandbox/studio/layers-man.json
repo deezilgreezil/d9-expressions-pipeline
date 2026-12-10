@@ -153,45 +153,59 @@
    {
     "id": "beanie",
     "L": "man-headwear-beanie",
-    "S": "man-headwear-beanie-sup",
-    "trackA": "approved hair-suppression wired"
+    "S": "man-headwear-beanie-suphat",
+    "trackA": "approved hair-suppression wired",
+    "S_shared": "man-headwear-beanie-sup",
+    "mask": "per-hat (own lower contour)"
    },
    {
     "id": "beret",
     "L": "man-headwear-beret",
-    "S": "man-headwear-beret-sup",
-    "trackA": "approved hair-suppression wired"
+    "S": "man-headwear-beret-suphat",
+    "trackA": "approved hair-suppression wired",
+    "S_shared": "man-headwear-beret-sup",
+    "mask": "per-hat (own lower contour)"
    },
    {
     "id": "bucket",
     "L": "man-headwear-bucket",
-    "S": "man-headwear-bucket-sup",
-    "trackA": "approved hair-suppression wired"
+    "S": "man-headwear-bucket-suphat",
+    "trackA": "approved hair-suppression wired",
+    "S_shared": "man-headwear-bucket-sup",
+    "mask": "per-hat (own lower contour)"
    },
    {
     "id": "cap",
     "L": "man-headwear-cap",
-    "S": "man-headwear-cap-sup",
-    "trackA": "approved hair-suppression wired"
+    "S": "man-headwear-cap-suphat",
+    "trackA": "approved hair-suppression wired",
+    "S_shared": "man-headwear-cap-sup",
+    "mask": "per-hat (own lower contour)"
    },
    {
     "id": "fedora",
     "L": "man-headwear-fedora",
-    "S": "man-headwear-fedora-sup",
-    "trackA": "approved hair-suppression wired"
+    "S": "man-headwear-fedora-suphat",
+    "trackA": "approved hair-suppression wired",
+    "S_shared": "man-headwear-fedora-sup",
+    "mask": "per-hat (own lower contour)"
    },
    {
     "id": "flatcap",
     "L": "man-headwear-flatcap",
-    "S": "man-headwear-flatcap-sup",
-    "trackA": "approved hair-suppression wired"
+    "S": "man-headwear-flatcap-suphat",
+    "trackA": "approved hair-suppression wired",
+    "S_shared": "man-headwear-flatcap-sup",
+    "mask": "per-hat (own lower contour)"
    },
    {
     "id": "gk_durag",
     "L": "man-headwear-durag",
     "status": "CANDIDATE",
     "source": "grok-trackb",
-    "S": "man-headwear-durag-sup"
+    "S": "man-headwear-durag-suphat",
+    "S_shared": "man-headwear-durag-sup",
+    "hair_rule": "wrap"
    }
   ],
   "necklaces": [
@@ -273,7 +287,8 @@
     "L": "man-hair-long_locs",
     "pivot": "#4e4948",
     "B": "man-hair-long_locs-back",
-    "trackA": "approved back layer wired"
+    "trackA": "approved back layer wired",
+    "length": "long"
    },
    {
     "id": "short_twists",
@@ -291,7 +306,8 @@
     "status": "CANDIDATE",
     "source": "grok-trackb",
     "pivot": "#181310",
-    "B": "man-hair-shoulder_twists-back"
+    "B": "man-hair-shoulder_twists-back",
+    "length": "long"
    }
   ],
   "outfit": [
@@ -373,8 +389,7 @@
   "opp",
   "pbs",
   "sgr",
-  "zpb",
-  "gk_thumbs_up"
+  "zpb"
  ],
  "head_bbox": [
   167.80861244019138,

@@ -1,0 +1,4700 @@
+{
+ "method": {
+  "outline_px_1254": 14,
+  "pad_px_1254": 19,
+  "font": "tinos-greek-700-normal.woff2",
+  "collegiate_font": "NOT AVAILABLE (gap); Classic = Tinos Bold used"
+ },
+ "letters": {
+  "apa": {
+   "letters": "\u0391\u03a6\u0391",
+   "codepoints": [
+    "U+0391",
+    "U+03A6",
+    "U+0391"
+   ],
+   "glyphs_missing_in_font": []
+  },
+  "kap": {
+   "letters": "\u039a\u0391\u03a8",
+   "codepoints": [
+    "U+039A",
+    "U+0391",
+    "U+03A8"
+   ],
+   "glyphs_missing_in_font": []
+  },
+  "opp": {
+   "letters": "\u03a9\u03a8\u03a6",
+   "codepoints": [
+    "U+03A9",
+    "U+03A8",
+    "U+03A6"
+   ],
+   "glyphs_missing_in_font": []
+  },
+  "ipt": {
+   "letters": "\u0399\u03a6\u0398",
+   "codepoints": [
+    "U+0399",
+    "U+03A6",
+    "U+0398"
+   ],
+   "glyphs_missing_in_font": []
+  },
+  "zpb": {
+   "letters": "\u0396\u03a6\u0392",
+   "codepoints": [
+    "U+0396",
+    "U+03A6",
+    "U+0392"
+   ],
+   "glyphs_missing_in_font": []
+  },
+  "sgr": {
+   "letters": "\u03a3\u0393\u03a1",
+   "codepoints": [
+    "U+03A3",
+    "U+0393",
+    "U+03A1"
+   ],
+   "glyphs_missing_in_font": []
+  }
+ },
+ "stickers": {
+  "apa/base/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "apa/base/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 3,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "apa/base/t2": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "apa/base/t3": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "apa/base/t4": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "apa/base/t5": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "apa/base/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 3,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "apa/blink/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "apa/blink/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 4,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "apa/blink/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 4,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "apa/kiss/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "apa/kiss/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "apa/kiss/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "apa/laugh/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "apa/laugh/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 1,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "apa/laugh/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 1,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "apa/wink/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "apa/wink/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 2,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "apa/wink/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 3,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/base/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/base/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 3,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/base/t2": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/base/t3": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/base/t4": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/base/t5": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/base/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 3,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/blink/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/blink/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 4,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/blink/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 4,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/kiss/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/kiss/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/kiss/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/laugh/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/laugh/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 1,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/laugh/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 1,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/wink/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/wink/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 2,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "kap/wink/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 3,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 197
+  },
+  "opp/base/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "opp/base/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 3,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "opp/base/t2": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "opp/base/t3": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "opp/base/t4": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "opp/base/t5": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "opp/base/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 3,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "opp/blink/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "opp/blink/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 4,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "opp/blink/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 4,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "opp/kiss/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "opp/kiss/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "opp/kiss/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "opp/laugh/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "opp/laugh/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 1,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "opp/laugh/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 1,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "opp/wink/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "opp/wink/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 2,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "opp/wink/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 0,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 3,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 196
+  },
+  "ipt/base/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "ipt/base/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 3,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "ipt/base/t2": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "ipt/base/t3": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "ipt/base/t4": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "ipt/base/t5": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "ipt/base/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 3,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "ipt/blink/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "ipt/blink/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 4,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "ipt/blink/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 4,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "ipt/kiss/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "ipt/kiss/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "ipt/kiss/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "ipt/laugh/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "ipt/laugh/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 1,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "ipt/laugh/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 1,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "ipt/wink/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "ipt/wink/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 2,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "ipt/wink/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 3,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 98,
+    "stroke_px": 7,
+    "zone_px": [
+     373,
+     1107,
+     878,
+     1210
+    ]
+   },
+   "faint_px_dropped_outside_outline": 185
+  },
+  "zpb/base/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 17,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 68,
+    "stroke_px": 5,
+    "zone_px": [
+     417,
+     1132,
+     840,
+     1204
+    ]
+   },
+   "faint_px_dropped_outside_outline": 638
+  },
+  "zpb/base/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 17,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 68,
+    "stroke_px": 5,
+    "zone_px": [
+     417,
+     1132,
+     840,
+     1204
+    ]
+   },
+   "faint_px_dropped_outside_outline": 638
+  },
+  "zpb/base/t2": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 17,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 68,
+    "stroke_px": 5,
+    "zone_px": [
+     417,
+     1132,
+     840,
+     1204
+    ]
+   },
+   "faint_px_dropped_outside_outline": 638
+  },
+  "zpb/base/t3": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 17,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 68,
+    "stroke_px": 5,
+    "zone_px": [
+     417,
+     1132,
+     840,
+     1204
+    ]
+   },
+   "faint_px_dropped_outside_outline": 638
+  },
+  "zpb/base/t4": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 17,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 68,
+    "stroke_px": 5,
+    "zone_px": [
+     417,
+     1132,
+     840,
+     1204
+    ]
+   },
+   "faint_px_dropped_outside_outline": 638
+  },
+  "zpb/base/t5": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 17,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 68,
+    "stroke_px": 5,
+    "zone_px": [
+     417,
+     1132,
+     840,
+     1204
+    ]
+   },
+   "faint_px_dropped_outside_outline": 638
+  },
+  "zpb/base/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.89
+   },
+   "interior_holes_filled_by_diecut": 17,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 68,
+    "stroke_px": 5,
+    "zone_px": [
+     417,
+     1132,
+     840,
+     1204
+    ]
+   },
+   "faint_px_dropped_outside_outline": 638
+  },
+  "sgr/base/t0": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.6
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 68,
+    "stroke_px": 5,
+    "zone_px": [
+     417,
+     1132,
+     840,
+     1204
+    ]
+   },
+   "faint_px_dropped_outside_outline": 776
+  },
+  "sgr/base/t1": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.6
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 68,
+    "stroke_px": 5,
+    "zone_px": [
+     417,
+     1132,
+     840,
+     1204
+    ]
+   },
+   "faint_px_dropped_outside_outline": 776
+  },
+  "sgr/base/t2": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.6
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 68,
+    "stroke_px": 5,
+    "zone_px": [
+     417,
+     1132,
+     840,
+     1204
+    ]
+   },
+   "faint_px_dropped_outside_outline": 776
+  },
+  "sgr/base/t3": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.6
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 68,
+    "stroke_px": 5,
+    "zone_px": [
+     417,
+     1132,
+     840,
+     1204
+    ]
+   },
+   "faint_px_dropped_outside_outline": 776
+  },
+  "sgr/base/t4": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.6
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 68,
+    "stroke_px": 5,
+    "zone_px": [
+     417,
+     1132,
+     840,
+     1204
+    ]
+   },
+   "faint_px_dropped_outside_outline": 776
+  },
+  "sgr/base/t5": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.6
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 68,
+    "stroke_px": 5,
+    "zone_px": [
+     417,
+     1132,
+     840,
+     1204
+    ]
+   },
+   "faint_px_dropped_outside_outline": 776
+  },
+  "sgr/base/t6": {
+   "issues": [],
+   "char_touches_canvas_edge": {
+    "top": false,
+    "bottom": false,
+    "left": false,
+    "right": false
+   },
+   "outline_clipped_by_canvas": false,
+   "outline_width_px": {
+    "target": 14,
+    "min": 13.04,
+    "median": 13.6
+   },
+   "interior_holes_filled_by_diecut": 2,
+   "white_halo_px": 0,
+   "native_tone_leftover_px": 0,
+   "master_size": [
+    1254,
+    1254
+   ],
+   "master_mode": "RGBA",
+   "master_border_opaque_px": 0,
+   "master_transparent_corners": true,
+   "sticker_size": [
+    1024,
+    1024
+   ],
+   "sticker_mode": "RGBA",
+   "sticker_border_opaque_px": 0,
+   "sticker_transparent_corners": true,
+   "preview_size": [
+    512,
+    512
+   ],
+   "preview_mode": "RGBA",
+   "preview_border_opaque_px": 0,
+   "preview_transparent_corners": true,
+   "pass": true,
+   "words": {
+    "font": "tinos-greek-700-normal.woff2",
+    "size_px": 68,
+    "stroke_px": 5,
+    "zone_px": [
+     417,
+     1132,
+     840,
+     1204
+    ]
+   },
+   "faint_px_dropped_outside_outline": 776
+  }
+ }
+}

@@ -1,0 +1,250 @@
+{
+ "size": 1254,
+ "character": "man",
+ "model": "man-model-1254",
+ "parts": {
+  "brows": [
+   {
+    "id": "expr-blink",
+    "L": "man-expr-blink-brows-1254",
+    "status": "APPROVED (pool part)"
+   },
+   {
+    "id": "expr-kiss",
+    "L": "man-expr-kiss-brows-1254",
+    "status": "APPROVED (pool part)"
+   },
+   {
+    "id": "expr-laugh",
+    "L": "man-expr-laugh-brows-1254",
+    "status": "APPROVED (pool part)"
+   },
+   {
+    "id": "expr-smile",
+    "L": "man-expr-smile-brows-1254",
+    "status": "APPROVED (pool part)"
+   },
+   {
+    "id": "expr-wink",
+    "L": "man-expr-wink-brows-1254",
+    "status": "APPROVED (pool part)"
+   }
+  ],
+  "eyes": [
+   {
+    "id": "expr-blink",
+    "L": "man-expr-blink-eyes-1254",
+    "status": "APPROVED (pool part)"
+   },
+   {
+    "id": "expr-kiss",
+    "L": "man-expr-kiss-eyes-1254",
+    "status": "APPROVED (pool part)"
+   },
+   {
+    "id": "expr-laugh",
+    "L": "man-expr-laugh-eyes-1254",
+    "status": "APPROVED (pool part)"
+   },
+   {
+    "id": "expr-smile",
+    "L": "man-expr-smile-eyes-1254",
+    "status": "APPROVED (pool part)"
+   },
+   {
+    "id": "expr-wink",
+    "L": "man-expr-wink-eyes-1254",
+    "status": "APPROVED (pool part)"
+   }
+  ],
+  "noses": [],
+  "lips": [
+   {
+    "id": "expr-blink",
+    "L": "man-expr-blink-lips-1254",
+    "status": "APPROVED (pool part)"
+   },
+   {
+    "id": "expr-kiss",
+    "L": "man-expr-kiss-lips-1254",
+    "status": "APPROVED (pool part)"
+   },
+   {
+    "id": "expr-laugh",
+    "L": "man-expr-laugh-lips-1254",
+    "status": "APPROVED (pool part)"
+   },
+   {
+    "id": "expr-smile",
+    "L": "man-expr-smile-lips-1254",
+    "status": "APPROVED (pool part)"
+   },
+   {
+    "id": "expr-wink",
+    "L": "man-expr-wink-lips-1254",
+    "status": "APPROVED (pool part)"
+   }
+  ],
+  "glasses": [
+   {
+    "id": "gk_shades",
+    "L": "man-glasses-shades-1254",
+    "status": "CANDIDATE",
+    "source": "grok-trackb"
+   }
+  ],
+  "earrings": [],
+  "headwear": [],
+  "necklaces": [
+   {
+    "id": "gk_gold_rope",
+    "L": "man-necklaces-gold_rope-1254",
+    "status": "CANDIDATE",
+    "source": "grok-trackb"
+   }
+  ],
+  "hair": [
+   {
+    "id": "afro",
+    "L": "man-hair-afro-1254",
+    "pivot": "#4e4948",
+    "status": "APPROVED (pool part, re-encoded at 1254 in the sandbox)"
+   },
+   {
+    "id": "braid_back",
+    "L": "man-hair-braid_back-1254",
+    "pivot": "#4e4948",
+    "status": "APPROVED (pool part, re-encoded at 1254 in the sandbox)"
+   },
+   {
+    "id": "buzz",
+    "L": "man-hair-buzz-1254",
+    "pivot": "#4e4948",
+    "status": "APPROVED (pool part, re-encoded at 1254 in the sandbox)"
+   },
+   {
+    "id": "cornrows",
+    "L": "man-hair-cornrows-1254",
+    "pivot": "#4e4948",
+    "status": "APPROVED (pool part, re-encoded at 1254 in the sandbox)"
+   },
+   {
+    "id": "curly_top",
+    "L": "man-hair-curly_top-1254",
+    "pivot": "#4e4948",
+    "status": "APPROVED (pool part, re-encoded at 1254 in the sandbox)"
+   },
+   {
+    "id": "fade_waves",
+    "L": "man-hair-fade_waves-1254",
+    "pivot": "#4e4948",
+    "status": "APPROVED (pool part, re-encoded at 1254 in the sandbox)"
+   },
+   {
+    "id": "high_top",
+    "L": "man-hair-high_top-1254",
+    "pivot": "#4e4948",
+    "status": "APPROVED (pool part, re-encoded at 1254 in the sandbox)"
+   },
+   {
+    "id": "lineup",
+    "L": "man-hair-lineup-1254",
+    "pivot": "#4e4948",
+    "status": "APPROVED (pool part, re-encoded at 1254 in the sandbox)"
+   },
+   {
+    "id": "loc_bun",
+    "L": "man-hair-loc_bun-1254",
+    "pivot": "#4e4948",
+    "status": "APPROVED (pool part, re-encoded at 1254 in the sandbox)"
+   },
+   {
+    "id": "long_locs",
+    "L": "man-hair-long_locs-1254",
+    "pivot": "#4e4948",
+    "status": "APPROVED (pool part, re-encoded at 1254 in the sandbox)",
+    "B": "man-hair-long_locs-back-1254"
+   },
+   {
+    "id": "short_twists",
+    "L": "man-hair-short_twists-1254",
+    "pivot": "#4e4948",
+    "status": "APPROVED (pool part, re-encoded at 1254 in the sandbox)"
+   },
+   {
+    "id": "taper",
+    "L": "man-hair-taper-1254",
+    "pivot": "#4e4948",
+    "status": "APPROVED (pool part, re-encoded at 1254 in the sandbox)"
+   }
+  ],
+  "outfit": [
+   {
+    "id": "gk_apa_varsity",
+    "L": "man-outfit-apa_varsity-1254",
+    "status": "CANDIDATE",
+    "source": "grok-trackb"
+   },
+   {
+    "id": "gk_ipt_varsity",
+    "L": "man-outfit-ipt_varsity-1254",
+    "status": "CANDIDATE",
+    "source": "grok-trackb"
+   },
+   {
+    "id": "gk_kap_varsity",
+    "L": "man-outfit-kap_varsity-1254",
+    "status": "CANDIDATE",
+    "source": "grok-trackb"
+   },
+   {
+    "id": "gk_opp_varsity",
+    "L": "man-outfit-opp_varsity-1254",
+    "status": "CANDIDATE",
+    "source": "grok-trackb"
+   }
+  ],
+  "facial_hair": [
+   {
+    "id": "gk_chin_strap",
+    "L": "man-facial_hair-chin_strap-1254",
+    "status": "CANDIDATE",
+    "source": "grok-trackb"
+   }
+  ]
+ },
+ "head_bbox": [
+  411,
+  245,
+  839,
+  764
+ ],
+ "pivots": {
+  "skin": "#bd805b",
+  "hair": "#4e4948"
+ },
+ "tones": {
+  "1": "#f4d9c3",
+  "2": "#e3b894",
+  "3": "#c98f68",
+  "4": "#a56d47",
+  "5": "#7b4d31",
+  "6": "#4d2e1f"
+ },
+ "hair_colors": {
+  "black": "#211a1a",
+  "soft black": "#352a2b",
+  "espresso": "#382620",
+  "dark brown": "#50352b",
+  "chestnut": "#704633",
+  "auburn": "#742f24",
+  "copper": "#a65433",
+  "honey": "#ae793c",
+  "blonde": "#cc9e65",
+  "platinum": "#dfd0bd",
+  "salt and pepper": "#8e817e",
+  "gray": "#9b9598"
+ },
+ "engine": "core-2.1.0-candidate",
+ "sandbox": "Grok sandbox 1254 hero manifest (D9-GROK-003). Not for production."
+}

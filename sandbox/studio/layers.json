@@ -92,7 +92,8 @@
     "id": "side_braid",
     "L": "hair-side_braid",
     "pivot": "#2d2927",
-    "B": "hairback-side_braid"
+    "B": "hairback-side_braid",
+    "length": "long"
    },
    {
     "id": "side_part_bob",
@@ -119,7 +120,8 @@
     "status": "CANDIDATE",
     "source": "grok-trackb",
     "pivot": "#181411",
-    "B": "woman-hair-knotless_braids-back"
+    "B": "woman-hair-knotless_braids-back",
+    "length": "long"
    }
   ],
   "outfit": [
@@ -230,7 +232,60 @@
     "L": "woman-headwear-headwrap",
     "status": "CANDIDATE",
     "source": "grok-trackb",
-    "S": "woman-headwear-headwrap-sup"
+    "S": "woman-headwear-headwrap-suphat",
+    "S_shared": "woman-headwear-headwrap-sup",
+    "hair_rule": "wrap"
+   },
+   {
+    "id": "rw_beanie",
+    "L": "woman-headwear-rw_beanie",
+    "status": "CANDIDATE",
+    "source": "D9-REISSUE-3d-woman-headwear-batch2 (00 Specs, read-only; Track A wiring)",
+    "S": "woman-headwear-rw_beanie-suphat",
+    "S_shared": "woman-headwear-rw_beanie-sup",
+    "mask": "per-hat (own lower contour)"
+   },
+   {
+    "id": "rw_beret",
+    "L": "woman-headwear-rw_beret",
+    "status": "CANDIDATE",
+    "source": "D9-REISSUE-3d-woman-headwear-batch2 (00 Specs, read-only; Track A wiring)",
+    "S": "woman-headwear-rw_beret-suphat",
+    "S_shared": "woman-headwear-rw_beret-sup",
+    "mask": "per-hat (own lower contour)"
+   },
+   {
+    "id": "rw_bucket",
+    "L": "woman-headwear-rw_bucket",
+    "status": "CANDIDATE",
+    "source": "D9-REISSUE-3d-woman-headwear-batch2 (00 Specs, read-only; Track A wiring)",
+    "S": "woman-headwear-rw_bucket-suphat",
+    "S_shared": "woman-headwear-rw_bucket-sup",
+    "mask": "per-hat (own lower contour)"
+   },
+   {
+    "id": "rw_cap",
+    "L": "woman-headwear-rw_cap",
+    "status": "CANDIDATE",
+    "source": "D9-REISSUE-3d-woman-headwear-batch2 (00 Specs, read-only; Track A wiring)",
+    "S": "woman-headwear-rw_cap-suphat",
+    "S_shared": "woman-headwear-rw_cap-sup",
+    "mask": "per-hat (own lower contour)"
+   },
+   {
+    "id": "rw_fedora",
+    "L": "woman-headwear-rw_fedora",
+    "status": "CANDIDATE",
+    "source": "D9-REISSUE-3d-woman-headwear-batch2 (00 Specs, read-only; Track A wiring)",
+    "S": "woman-headwear-rw_fedora-suphat",
+    "S_shared": "woman-headwear-rw_fedora-sup",
+    "mask": "per-hat (own lower contour)"
+   },
+   {
+    "id": "rw_shawl_bow",
+    "L": "woman-headwear-rw_shawl_bow",
+    "status": "CANDIDATE",
+    "source": "D9-REISSUE-3d-woman-headwear-batch2 (00 Specs, read-only; Track A wiring)"
    }
   ]
  },
@@ -243,8 +298,7 @@
   "opp",
   "pbs",
   "sgr",
-  "zpb",
-  "gk_thumbs_up"
+  "zpb"
  ],
  "head_bbox": [
   166.58373205741626,

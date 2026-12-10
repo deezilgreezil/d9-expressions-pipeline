@@ -1,0 +1,42 @@
+<!doctype html><meta charset="utf-8"><title>D9 hero harness (1254, sandbox candidate engine)</title>
+<script src="../sandbox/studio/d9core.candidate.js"></script>
+<script>
+// D9-GROK-003: drives the sandbox engine copy (d9core.candidate.js, size-generic) at the 1254 master size.
+// Manifests: sandbox/studio/hero-<ch>-1254.json; layers: sandbox/studio/L1254/. Same layer order and recolour maths as the 512 studio.
+const BASE = '../sandbox/studio/';
+const cache = new Map();
+async function dec(url, S) {
+  const r = await fetch(url); if (!r.ok) throw new Error('missing ' + url);
+  const bm = await createImageBitmap(await r.blob(), {premultiplyAlpha: 'none', colorSpaceConversion: 'none'});
+  const c = new OffscreenCanvas(S, S), x = c.getContext('2d', {willReadFrequently: true}); x.drawImage(bm, 0, 0);
+  const d = x.getImageData(0, 0, S, S).data, N = S * S, o = new Uint8Array(N * 3);
+  for (let i = 0; i < N; i++) { o[i * 3] = d[i * 4]; o[i * 3 + 1] = d[i * 4 + 1]; o[i * 3 + 2] = d[i * 4 + 2]; }
+  return o;
+}
+async function layer(name, S) {
+  if (!cache.has(name)) cache.set(name, Promise.all([dec(BASE + 'L1254/' + name + '-c.png', S), dec(BASE + 'L1254/' + name + '-m.png', S)]).then(([c, m]) => ({c, m})));
+  return cache.get(name);
+}
+window.H = {
+  async init() {
+    this.MS = {};
+    for (const ch of ['woman', 'man']) this.MS[ch] = await (await fetch(BASE + 'hero-' + ch + '-1254.json')).json();
+    return Object.keys(this.MS);
+  },
+  async png(s) {
+    const M = this.MS[s.ch], S = M.size, N = S * S;
+    const Ls = {model: await layer(M.model, S), parts: {}}, sel = {};
+    for (const cat in M.parts) {
+      Ls.parts[cat] = {};
+      const id = s.sel && s.sel[cat]; if (!id) continue;
+      const p = M.parts[cat].find(q => q.id === id); if (!p) throw new Error('no part ' + cat + ':' + id);
+      sel[cat] = id; Ls.parts[cat][id] = {L: await layer(p.L, S), B: p.B ? await layer(p.B, S) : null, S: p.S ? await layer(p.S, S) : null, pivot: p.pivot};
+    }
+    const pre = D9Core.render(M, Ls, sel, {tone: s.tone || null, hairColor: s.hairColor || null, outfitColor: null, hand: null});
+    const img = new ImageData(S, S), d = img.data;
+    for (let k = 0, j = 0; j < N; j++, k += 4) { const a = pre[k + 3]; if (a > 0) { d[k] = Math.min(255, pre[k] / a * 255); d[k + 1] = Math.min(255, pre[k + 1] / a * 255); d[k + 2] = Math.min(255, pre[k + 2] / a * 255); } d[k + 3] = Math.round(a * 255); }
+    const c = document.createElement('canvas'); c.width = c.height = S; c.getContext('2d').putImageData(img, 0, 0);
+    return c.toDataURL('image/png');
+  }
+};
+</script>

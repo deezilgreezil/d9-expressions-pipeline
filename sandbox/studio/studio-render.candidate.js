@@ -36,6 +36,8 @@
   }
   function part(cat, id) { var l = M.parts[cat] || []; for (var i = 0; i < l.length; i++) if (l[i].id === id) return l[i]; return null; }
   function handName(s) { return 'hand-' + s.hand + '-t' + (s.tone || 0); }
+  // s.supMask === 'shared' selects the previous shared/suppress-all mask (S_shared) for before/after tests; default = the hat's own mask.
+  function sk(p, s) { return s && s.supMask === 'shared' && p.S_shared ? p.S_shared : p.S; }
   function use(s) { M = MS[s && s.ch] || MS.woman; }
   function needs(s) {
     use(s);
@@ -44,7 +46,7 @@
     for (var cat in M.parts) {
       var id = s.sel && s.sel[cat]; if (!id) continue;
       var p = part(cat, id); if (!p) continue;
-      n.push(p.L); if (p.B) n.push(p.B); if (p.S) n.push(p.S);
+      n.push(p.L); if (p.B) n.push(p.B); if (sk(p, s)) n.push(sk(p, s));
     }
     return n;
   }
@@ -59,7 +61,7 @@
       for (var cat in M.parts) {
         Ls.parts[cat] = {};
         var id = s.sel && s.sel[cat], p = id && part(cat, id);
-        if (p) { sel[cat] = id; Ls.parts[cat][id] = {L: ready.get(p.L), B: p.B ? ready.get(p.B) : null, S: p.S ? ready.get(p.S) : null, pivot: p.pivot}; }
+        if (p) { sel[cat] = id; Ls.parts[cat][id] = {L: ready.get(p.L), B: p.B ? ready.get(p.B) : null, S: sk(p, s) ? ready.get(sk(p, s)) : null, pivot: p.pivot}; }
       }
       pre = G.D9Core.render(M, Ls, sel, {tone: s.tone || null, hairColor: s.hairColor || null,
         outfitColor: sel.outfit ? (s.outfitColor || null) : null, hand: null, suppress: s.suppress, skinSplit: s.skinSplit});

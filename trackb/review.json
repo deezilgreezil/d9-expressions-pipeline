@@ -66,8 +66,15 @@
   ]
  },
  "hand-thumbs_up": {
-  "verdict": "accept",
+  "verdict": "out_of_scope",
   "attempt": 1,
-  "notes": "Sign hand sticker, 7 tones baked with the engine's recolour maths; framing matched to hand-zpb (bbox 197-316 vs 191-315)."
+  "notes": "Sign hand sticker, 7 tones baked with the engine's recolour maths; framing matched to hand-zpb (bbox 197-316 vs 191-315).",
+  "previous_verdict": "accept",
+  "decision": {
+   "date": "2026-12-10",
+   "by": "Deezil (owner, art-call answer t11s5)",
+   "ruling": "No, keep hands to the org signs only. General thumbs-up is out of Phase 1 scope.",
+   "action": "Removed from the candidate set and sandbox manifests; files kept under trackb/archived/rejected/hand-thumbs_up/."
+  }
  }
 }

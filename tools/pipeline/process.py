@@ -7,7 +7,7 @@ from common import *
 import cv2
 from scipy import ndimage as ndi
 
-SPEC = json.load(open(ROOT / 'tools/pipeline/spec/pilot.json'))
+SPEC = json.load(open(os.environ.get('D9_SPEC') or (ROOT / 'tools/pipeline/spec/pilot.json')))
 
 def zone_mask(ch, cat, shape):
     A = TEMPLATES[ch]['anchors']; H, W = shape

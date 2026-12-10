@@ -1,0 +1,40 @@
+{
+ "woman_model_vs_live512": {
+  "alpha": 0.0,
+  "skin": 0.068,
+  "fabric": 35.717
+ },
+ "man_model_vs_live512": {
+  "alpha": 0.13,
+  "skin": 0.225,
+  "fabric": 57.743
+ },
+ "woman_hair_clean_loc_updo": {
+  "restored_inside_hair": 0,
+  "residue_px_dropped": 0,
+  "low_hair_material": 0,
+  "small_disconnected": 0,
+  "garment_region_hair_px_kept": 0
+ },
+ "woman_hair_clean_side_braid": {
+  "restored_inside_hair": 3238,
+  "residue_px_dropped": 20340,
+  "low_hair_material": 20214,
+  "small_disconnected": 126,
+  "garment_region_hair_px_kept": 18445
+ },
+ "woman_hair_clean_side_part_bob": {
+  "restored_inside_hair": 3,
+  "residue_px_dropped": 22562,
+  "low_hair_material": 22119,
+  "small_disconnected": 443,
+  "garment_region_hair_px_kept": 518
+ },
+ "woman_hair_clean_wash_and_go": {
+  "restored_inside_hair": 0,
+  "residue_px_dropped": 7772,
+  "low_hair_material": 7770,
+  "small_disconnected": 2,
+  "garment_region_hair_px_kept": 2100
+ }
+}
